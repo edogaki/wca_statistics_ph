@@ -21,10 +21,10 @@ class Most4thPlaces < Statistic
         WHERE round_type.final = 1 AND global_pos = 4 AND best > 0
         GROUP BY person_id
         ORDER BY 4th_places_count DESC
-        LIMIT 100
       ) AS 4th_places_count_by_person
       JOIN persons person ON person.wca_id = 4th_places_count_by_person.wca_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       ORDER BY 4th_places_count DESC
+      LIMIT 100
     SQL
   end
 end

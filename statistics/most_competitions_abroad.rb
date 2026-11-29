@@ -23,10 +23,10 @@ class MostCompetitionsAbroad < Statistic
             NOT IN ('XA', 'XE', 'XF', 'XM', 'XN', 'XO', 'XS', 'XW')
         GROUP BY person_id
         ORDER BY competitions_abroad DESC
-        LIMIT 100
       ) AS person_ids_with_competitions_abroad
       JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       ORDER BY competitions_abroad DESC
+      LIMIT 100
     SQL
   end
 end
