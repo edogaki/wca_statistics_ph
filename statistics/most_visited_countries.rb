@@ -23,7 +23,7 @@ class MostVisitedCountries < Statistic
         ORDER BY visited_countries DESC
         LIMIT 100
       ) AS visited_countries_by_person
-      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       ORDER BY visited_countries DESC
     SQL
   end

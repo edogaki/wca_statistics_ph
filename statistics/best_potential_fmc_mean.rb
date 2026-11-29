@@ -25,7 +25,7 @@ class BestPotentialFmcMean < Statistic
         WHERE event_id = '333fm'
         GROUP BY competition_id, round_type_id
       ) AS best_attempts_by_competition_and_round
-      JOIN competitions competition ON competition.id = competition_id
+      JOIN competitions competition ON competition.id = competition_id AND competition.country_id = 'Philippines'
       WHERE LEAST(best1, best2, best3) IS NOT NULL
       ORDER BY mean
       LIMIT 100

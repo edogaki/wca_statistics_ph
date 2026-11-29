@@ -27,7 +27,7 @@ class BestSingleCountingIntoAverage < GroupedStatistic
         GROUP BY result_id
       ) attempts
       JOIN results ON results.id = attempts.result_id
-      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       JOIN competitions competition ON competition.id = competition_id
       WHERE format_id = 'a'
     SQL

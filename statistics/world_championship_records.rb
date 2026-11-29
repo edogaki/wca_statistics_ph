@@ -19,7 +19,7 @@ class WorldChampionshipRecords < GroupedStatistic
         best single,
         average
       FROM results
-      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       JOIN competitions competition ON competition.id = competition_id
       JOIN countries country ON country.id = person.country_id
       JOIN championships ON championships.competition_id = results.competition_id

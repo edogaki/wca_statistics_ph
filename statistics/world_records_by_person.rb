@@ -19,7 +19,7 @@ class WorldRecordsByPerson < Statistic
         WHERE regional_single_record = 'WR' OR regional_average_record = 'WR'
         GROUP BY person_id
       ) AS wrs_count_by_person
-      JOIN persons person ON person.wca_id = person_id AND sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND sub_id = 1 AND person.country_id = 'Philippines'
       ORDER BY wrs_count DESC, person.name
     SQL
   end

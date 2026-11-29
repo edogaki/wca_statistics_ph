@@ -17,7 +17,7 @@ class MostFrequentResults < GroupedStatistic
         ra.value
       FROM results
       JOIN result_attempts ra ON ra.result_id = results.id
-      WHERE event_id != '333mbo'
+      WHERE event_id != '333mbo' AND results.country_id = 'Philippines'
     SQL
   end
 

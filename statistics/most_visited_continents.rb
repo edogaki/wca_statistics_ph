@@ -22,7 +22,7 @@ class MostVisitedContinents < Statistic
         GROUP BY person_id
         HAVING visited_continents >= 4
       ) AS people_with_visited_continents
-      JOIN persons person ON person.wca_id = person_id AND sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND sub_id = 1 AND person.country_id = 'Philippines'
       ORDER BY visited_continents DESC
     SQL
   end

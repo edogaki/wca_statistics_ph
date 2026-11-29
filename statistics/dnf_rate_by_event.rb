@@ -14,7 +14,7 @@ class DnfRateByEvent < Statistic
         SUM(CASE WHEN ra.value = -1 THEN 1 ELSE 0 END) dnfs,
         SUM(CASE WHEN ra.value != -2 THEN 1 ELSE 0 END) attempts
       FROM results
-      JOIN result_attempts ra ON ra.result_id = results.id
+      JOIN result_attempts ra ON ra.result_id = results.id AND results.country_id = 'Philippines'
       GROUP BY event_id
     SQL
   end

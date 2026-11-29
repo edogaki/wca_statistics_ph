@@ -25,7 +25,7 @@ class ShortestTimeToAchieveSolvesMilestone < GroupedStatistic
         JOIN result_attempts attempt ON attempt.result_id = result.id
         GROUP BY result.competition_id, result.person_id
       ) completed_counts
-      JOIN persons person ON person.wca_id = completed_counts.person_id AND person.sub_id = 1
+      JOIN persons person ON person.wca_id = completed_counts.person_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       JOIN competitions competition ON competition.id = completed_counts.competition_id
     SQL
   end

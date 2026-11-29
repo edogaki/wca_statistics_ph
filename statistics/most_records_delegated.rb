@@ -73,7 +73,7 @@ FROM (
   GROUP BY delegate_id
 ) stats
 JOIN users u ON u.id = stats.delegate_id
-JOIN persons person ON person.wca_id = u.wca_id AND person.sub_id = 1
+JOIN persons person ON person.wca_id = u.wca_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
 ORDER BY total_records DESC
 LIMIT 100
     SQL

@@ -29,7 +29,7 @@ class WorldChampionshipPodiumsByPerson < Statistic
           AND championship_type = 'world'
         GROUP BY person_id
       ) AS medals_by_country
-      JOIN persons person ON person.wca_id = person_id AND sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND sub_id = 1, AND person.country_id = 'Philippines'
       WHERE gold_medals + silver_medals + bronze_medals > 0
       ORDER BY gold_medals DESC, silver_medals DESC, bronze_medals DESC, person.name
     SQL

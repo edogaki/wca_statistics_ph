@@ -13,7 +13,7 @@ class BestFirstSingle < BestFirst
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
         ra.value
       FROM results
-      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       JOIN competitions competition ON competition.id = competition_id
       JOIN round_types round_type ON round_type.id = round_type_id
       JOIN result_attempts ra ON ra.result_id = results.id AND ra.attempt_number = 1

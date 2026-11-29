@@ -22,7 +22,7 @@ class Rankings < GroupedStatistic
         CONCAT('[', competition.cell_name, '](https://www.worldcubeassociation.org/competitions/', competition.id, ')') competition_link,
         country.name country
       FROM results
-      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
+      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1 AND person.country_id = 'Philippines'
       JOIN countries country ON country.id = person.country_id
       JOIN competitions competition ON competition.id = competition_id
       JOIN LATERAL (

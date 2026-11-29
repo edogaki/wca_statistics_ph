@@ -14,7 +14,7 @@ class NamePartsCount < Statistic
         country.name country_name
       FROM persons person
       JOIN countries country ON country.id = country_id
-      WHERE sub_id = 1
+      WHERE sub_id = 1 AND person.country_id = 'Philippines'
     SQL
   end
 
@@ -33,7 +33,7 @@ class NamePartsCount < Statistic
             "#{country} *(#{percent} %)*"
           end
           .join(', ')
-        [parts_count, people.count, countries]
+        [parts_count, people.count]
       end
       .sort_by!(&:first)
   end

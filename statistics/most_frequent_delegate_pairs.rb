@@ -47,9 +47,11 @@ FROM (
     JOIN persons p1
         ON p1.wca_id = u1.wca_id
        AND p1.sub_id = 1
+       AND p1.country_id = 'Philippines'
     JOIN persons p2
         ON p2.wca_id = u2.wca_id
        AND p2.sub_id = 1
+       AND p2.country_id = 'Philippines'
     JOIN competitions c
         ON c.id = cd1.competition_id
     WHERE c.start_date < CURDATE()
