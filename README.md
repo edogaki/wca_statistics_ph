@@ -2,13 +2,17 @@
 
 A tool simplifying creation and formatting of various cubing-related statistics.
 Travis CI automatically builds and pushes the statistics to GitHub Pages
-and they are accessible [here](https://jonatanklosko.github.io/wca_statistics).
+and they are accessible [here](https://edogaki.github.io/wca_statistics_ph).
+
+This is a fork of Jonatan Kłosko's [repo](https://github.com/jonatanklosko/wca_statistics/).
+
+Results are filtered to only include PH competitors/results/competitions, whichever one is relevant to the statistic.
 
 ## Getting started
 
 Requirements: Ruby and MySQL.
 
-- Clone the repository and cd into it: `git clone https://github.com/jonatanklosko/wca_statistics.git && cd wca_statistics`
+- Clone the repository and cd into it: `git clone https://github.com/edogaki/wca_statistics_ph.git && cd wca_statistics`
 - Install third party dependencies: `bundle`
 - Run the initialization script: `bin/init.rb`
 - If necessary edit the `database.yml` file in the project root directory. It is created by the initialization script and is not stored in the git.

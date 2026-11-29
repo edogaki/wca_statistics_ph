@@ -2,6 +2,7 @@ require_relative "../../core/grouped_statistic"
 require_relative "../../core/events"
 require_relative "../../core/solve_time"
 
+
 class Rankings < GroupedStatistic
   def initialize(title:, note:, condition:)
     @condition = condition
