@@ -29,7 +29,7 @@ build_pages() {
     done <<< "$changed_statistic_files"
   fi
   bin/compute_index.rb
-  github_repo_slug="${GITHUB_REPOSITORY:-jonatanklosko/wca_statistics}"
+  github_repo_slug="${GITHUB_REPOSITORY:-edogaki/wca_statistics_ph}"
   github_corner_template_html=$(cat bin/templates/github_corner.html)
   github_corner_html="${github_corner_template_html/"<<<GITHUB_REPO_SLUG>>>"/$github_repo_slug}"
   grep --files-without-match "github-corner" build/* | while read -r file; do
