@@ -1,12 +1,12 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
 | 170 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
-| 77 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) |
+| 80 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) |
 | 74 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 65 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) |
 | 62 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) |
@@ -28,8 +28,8 @@
 | 30 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
 | 29 | [Jasper Lee Marbella](https://www.worldcubeassociation.org/persons/2016MARB01) |
 | 28 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) |
+| 28 | [Gabriel Angelo V. Hilado](https://www.worldcubeassociation.org/persons/2022HILA02) |
 | 27 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) |
-| 27 | [Gabriel Angelo V. Hilado](https://www.worldcubeassociation.org/persons/2022HILA02) |
 | 26 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
 | 25 | [Wonder Dygico](https://www.worldcubeassociation.org/persons/2012DYGI01) |
 | 24 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
@@ -55,6 +55,7 @@
 | 15 | [Marc Arvinson J. Padilla](https://www.worldcubeassociation.org/persons/2022PADI02) |
 | 14 | [Leigh Anne Nijel Guibani](https://www.worldcubeassociation.org/persons/2018GUIB01) |
 | 14 | [Savion Romeo Matula](https://www.worldcubeassociation.org/persons/2019MATU03) |
+| 14 | [Inna Perez](https://www.worldcubeassociation.org/persons/2024PERE03) |
 | 14 | [James Benedict Cañares](https://www.worldcubeassociation.org/persons/2007CANA01) |
 | 14 | [Moses Elijah San Pascual](https://www.worldcubeassociation.org/persons/2012PASC01) |
 | 13 | [Glenn Mark Salgado](https://www.worldcubeassociation.org/persons/2012SALG01) |
@@ -62,7 +63,6 @@
 | 13 | [Lance Enzo Yap](https://www.worldcubeassociation.org/persons/2018YAPL01) |
 | 13 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) |
 | 13 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) |
-| 13 | [Inna Perez](https://www.worldcubeassociation.org/persons/2024PERE03) |
 | 12 | [Karl Dickon Terez](https://www.worldcubeassociation.org/persons/2011TERE01) |
 | 12 | [Albert Philip Bulao](https://www.worldcubeassociation.org/persons/2015BULA02) |
 | 12 | [Daryll Ben Relatorres](https://www.worldcubeassociation.org/persons/2016RELA02) |

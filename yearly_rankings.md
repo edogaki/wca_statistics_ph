@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -83,7 +83,7 @@
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
-| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **22.23** | Philippines | [Cebu New Year Open 2026](https://www.worldcubeassociation.org/competitions/CebuNewYearOpen2026) | 27.02, 23.09, 20.40, 22.49, 21.12 |
+| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **21.88** | Philippines | [Bago Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BagoSpeedcubingOpen2026) | 22.29, 21.80, 21.62, 20.71, 22.22 |
 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | **23.25** | Philippines | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 27.91, 24.42, 22.14, 20.52, 23.18 |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **25.47** | Philippines | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026) | 25.24, 25.44, 28.45, 24.94, 25.74 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **25.50** | Philippines | [Makati Speedcubing Open VII 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenVII2026) | 24.65, 22.40, 25.22, 28.18, 26.62 |
@@ -99,7 +99,7 @@
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **38.49** | Philippines | [GANCUBE Pi Day Pampanga 2026](https://www.worldcubeassociation.org/competitions/GANCUBEPiDayPampanga2026) | 47.45, 44.52, 45.75, 42.57, 38.49 |
-| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **45.46** | Philippines | [Visayas Championship 2026](https://www.worldcubeassociation.org/competitions/VisayasChampionship2026) | 45.74, 52.82, 55.58, 50.01, 45.46 |
+| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **43.65** | Philippines | [Bago Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BagoSpeedcubingOpen2026) | 56.03, 1:02.03, 54.14, 43.65, 59.58 |
 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **46.17** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 47.44, 57.75, 46.17, 48.85, 50.68 |
 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | **47.43** | Philippines | [Summer Speedcubin' Negros 2026](https://www.worldcubeassociation.org/competitions/SummertimeSpeedcubinNegros2026) | 53.17, 51.11, 47.43, 54.15, 56.85 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **47.52** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 47.52, 52.20, 53.59, 54.63, 57.71 |
@@ -196,8 +196,8 @@
 | [Miguel Iñigo O. Valenzuela](https://www.worldcubeassociation.org/persons/2023VALE38) | **28.95** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | DNF, 28.95, DNF, DNF, 41.48 |
 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **30.54** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 30.54, 59.80, DNF, 48.84, 38.78 |
 | [Rehan Cedrick L. Pascor](https://www.worldcubeassociation.org/persons/2026PASC05) | **31.32** | Philippines | [Brilliant Big Blind Orlando 2026](https://www.worldcubeassociation.org/competitions/BrilliantBigBlindOrlando2026) | DNF, DNF, 31.32, DNF, DNF |
+| [Bea Alexandra Marie Flores](https://www.worldcubeassociation.org/persons/2019FLOR12) | **35.72** | Philippines | [Bago Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BagoSpeedcubingOpen2026) | 1:26.67, 35.72, DNF, 1:39.77, DNF |
 | [Earl Bien D. Celestino](https://www.worldcubeassociation.org/persons/2019CELE01) | **37.08** | Philippines | [3x3x3 Cubes Only in Timog 2026](https://www.worldcubeassociation.org/competitions/3x3x3CubesOnlyinTimog2026) | 45.86, DNF, 37.08, DNF, 1:14.52 |
-| [Marc Jason L. Laresma](https://www.worldcubeassociation.org/persons/2023LARE01) | **37.39** | Philippines | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026) | 53.81, DNF, 46.48, 37.39, 1:22.50 |
 
 ### 3x3x3 Blindfolded - Average
 
@@ -311,8 +311,8 @@
 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | **1.18** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 3.15, 2.32, 2.22, 1.18, 2.49 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | **1.25** | Philippines | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026) | 2.13, 2.37, 1.25, DNF, 3.35 |
 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | **1.31** | Philippines | [Cavite Open XIII 2026](https://www.worldcubeassociation.org/competitions/CaviteOpenXIII2026) | 3.70, 1.31, 5.46, 3.90, 2.49 |
+| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **1.32** | Philippines | [Bago Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BagoSpeedcubingOpen2026) | 1.32, 3.33, 4.23, 3.00, 6.27 |
 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) | **1.33** | Philippines | [MnM Cube Cup Malolos 2026](https://www.worldcubeassociation.org/competitions/MnMCubeCup2026) | 6.60, 2.59, 6.58, 3.38, 1.33 |
-| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **1.47** | Philippines | [Summer Speedcubin' Negros 2026](https://www.worldcubeassociation.org/competitions/SummertimeSpeedcubinNegros2026) | 3.99, 1.47, 5.91, 5.02, 3.42 |
 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | **1.49** | Philippines | [Algorithms in Antipolo IV 2026](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIV2026) | 2.30, 1.49, 1.68, 2.75, DNF |
 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) | **1.51** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 2.20, 1.51, 3.05, 2.41, 3.44 |
 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | **1.53** | Philippines | [South Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2026) | 3.12, 2.70, 1.53, 2.97, 2.39 |
@@ -429,7 +429,7 @@
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Marc Jason L. Laresma](https://www.worldcubeassociation.org/persons/2023LARE01) | **3:36.72** | Philippines | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026) | DNF, DNF, 3:36.72 |
-| [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | **5:01.78** | Philippines | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026) | 6:47.02, 5:37.46, 5:01.78 |
+| [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | **4:45.76** | Philippines | [Forget Nothing Redondo 2026](https://www.worldcubeassociation.org/competitions/ForgetNothingRedondoBeach2026) | 4:45.76, DNF, DNF |
 | [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) | **5:05.54** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | DNF, 5:05.54, DNF |
 | [John Axel B. Gordo](https://www.worldcubeassociation.org/persons/2023GORD04) | **5:05.71** | Philippines | [Greenwoods BigBlind&Beyond 2026](https://www.worldcubeassociation.org/competitions/GBBB2026) | 5:24.37, 5:05.71, DNF |
 | [Earl Bien D. Celestino](https://www.worldcubeassociation.org/persons/2019CELE01) | **5:49.19** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 5:49.19, DNF, DNF |
@@ -467,8 +467,8 @@
 | [Gabriel Angelo V. Hilado](https://www.worldcubeassociation.org/persons/2022HILA02) | **10/10 51:56** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 10/10 51:56 |
 | [Julshz Lopez](https://www.worldcubeassociation.org/persons/2016LOPE20) | **8/9 52:12** | Philippines | [Tagum City Open 2026](https://www.worldcubeassociation.org/competitions/TagumCityOpen2026) | 8/9 52:12 |
 | [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | **6/6 18:50** | Philippines | [UCSD PBQ 2026](https://www.worldcubeassociation.org/competitions/UCSDPBQ2026) | 6/6 18:50, 6/6 25:59 |
+| [Rafael Daniella Gabinete](https://www.worldcubeassociation.org/persons/2022GABI01) | **7/8 49:38** | Philippines | [Thankscubing Quiet NY 2026](https://www.worldcubeassociation.org/competitions/ThankscubingQuietNY2026) | 7/8 49:38 |
 | [Surewynn Larga](https://www.worldcubeassociation.org/persons/2026LARG03) | **5/5 23:37** | Philippines | [3x3x3 Cubes Only in Timog 2026](https://www.worldcubeassociation.org/competitions/3x3x3CubesOnlyinTimog2026) | 5/5 23:37 |
-| [Rafael Daniella Gabinete](https://www.worldcubeassociation.org/persons/2022GABI01) | **6/7 56:16** | Philippines | [NY Big & Quiet Championship 2026](https://www.worldcubeassociation.org/competitions/NYBigQuietChampionship2026) | DNF, 6/7 56:16 |
 | [Angelo Sarinas](https://www.worldcubeassociation.org/persons/2023SARI01) | **4/4 26:16** | Philippines | [3x3x3 Cubes Only in Timog 2026](https://www.worldcubeassociation.org/competitions/3x3x3CubesOnlyinTimog2026) | 4/4 26:16 |
 | [Jethro Lance De Leon](https://www.worldcubeassociation.org/persons/2025LEON16) | **4/4 36:28** | Philippines | [Legazpi Multi Days 2026](https://www.worldcubeassociation.org/competitions/LegazpiMultiDays2026) | DNF, 4/4 36:28 |
 

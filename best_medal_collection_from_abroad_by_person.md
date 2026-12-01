@@ -1,7 +1,7 @@
 ## Best medal collection from abroad by person
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 | Person | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |
@@ -25,8 +25,8 @@
 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | **1** | 3 | 1 | 5 |
 | [James Sangil](https://www.worldcubeassociation.org/persons/2008SANG03) | **1** | 1 | 1 | 3 |
 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | **1** | 1 | 0 | 2 |
+| [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | **1** | 0 | 2 | 3 |
 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | **1** | 0 | 1 | 2 |
-| [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | **1** | 0 | 1 | 2 |
 | [Perry Nathaniel Gonzales](https://www.worldcubeassociation.org/persons/2017GONZ39) | **1** | 0 | 1 | 2 |
 | [Kian Ezekiel Castigador](https://www.worldcubeassociation.org/persons/2023CAST24) | **1** | 0 | 0 | 1 |
 | [Adel Mosallami](https://www.worldcubeassociation.org/persons/2018MOSA01) | **0** | 3 | 1 | 4 |
@@ -39,6 +39,7 @@
 | [Dexter Estolonio](https://www.worldcubeassociation.org/persons/2011ESTO01) | **0** | 1 | 0 | 1 |
 | [Francis Ezekiel Fernandez](https://www.worldcubeassociation.org/persons/2025FERN03) | **0** | 1 | 0 | 1 |
 | [Nicholas De Leon](https://www.worldcubeassociation.org/persons/2015LEON04) | **0** | 1 | 0 | 1 |
+| [Rafael Daniella Gabinete](https://www.worldcubeassociation.org/persons/2022GABI01) | **0** | 1 | 0 | 1 |
 | [Ruben dela Peña](https://www.worldcubeassociation.org/persons/2013PENA04) | **0** | 1 | 0 | 1 |
 | [Matteo Ortiz](https://www.worldcubeassociation.org/persons/2018ORTI07) | **0** | 0 | 4 | 4 |
 | [Caleb Flaviano](https://www.worldcubeassociation.org/persons/2022FLAV01) | **0** | 0 | 3 | 3 |

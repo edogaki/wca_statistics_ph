@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals are taken into account.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Rubik's Cube
@@ -193,11 +193,11 @@
 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) | 2.76 | **3.83** | [Temecula Valley BTS 2026](https://www.worldcubeassociation.org/competitions/TemeculaValleyBackToSchool2026/results/all#eskewb_f) | 5 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 2.54 | **3.85** | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026/results/all#eskewb_c) | 4 |
 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 2.56 | **3.95** | [Singapore Championship 2025](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2025/results/all#eskewb_f) | 6 |
+| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | 2.91 | **3.95** | [Bago Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BagoSpeedcubingOpen2026/results/all#eskewb_c) | 4 |
 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) | 3.48 | **3.99** | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/all#eskewb_c) | 4 |
 | [Cielo Beatriz P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL03) | 3.22 | **4.06** | [Cavite Side Events Open 2025](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2025/results/all#eskewb_c) | 4 |
 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | 3.46 | **4.07** | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/all#eskewb_c) | 5 |
 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 3.71 | **4.07** | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026/results/all#eskewb_c) | 5 |
-| [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | 3.39 | **4.09** | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026/results/all#eskewb_f) | 4 |
 
 ### Square-1
 
@@ -241,8 +241,8 @@
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **31:52.00** | DNF | [Lights Out Diliman 2024](https://www.worldcubeassociation.org/competitions/LightsOutDiliman2024/results/all#e555bf_f) | 5 |
 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | **32:58.00** | DNF | [Please Be Quiet Luzon 2024](https://www.worldcubeassociation.org/competitions/PleaseBeQuietLuzon2024/results/all#e555bf_f) | 4 |
 | [Juan Miguel C. Manalo](https://www.worldcubeassociation.org/persons/2024MANA05) | **44:24.00** | DNF | [Luzon Multi-Mega Madness 2025](https://www.worldcubeassociation.org/competitions/LuzonMultiMegaMadness2025/results/all#e555bf_f) | 8 |
+| [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | **DNF** | DNF | [Forget Nothing Redondo 2026](https://www.worldcubeassociation.org/competitions/ForgetNothingRedondoBeach2026/results/all#e555bf_f) | 7 |
 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) | **DNF** | DNF | [Greenwoods Summer Overtime 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsSummerOvertime2026/results/all#e555bf_f) | 4 |
-| [Earl Bien D. Celestino](https://www.worldcubeassociation.org/persons/2019CELE01) | **DNF** | DNF | [Greenwoods Summer Overtime 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsSummerOvertime2026/results/all#e555bf_f) | 4 |
 
 ### 3x3x3 Multi-Blind
 

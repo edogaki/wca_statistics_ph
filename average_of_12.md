@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Rubik's Cube
@@ -188,9 +188,9 @@
 | ---: | :--- | :--- |
 | 2.96 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 2.62, 3.13, 2.15, 2.72, 3.93, 4.14, 2.33, 3.26, 1.97, 3.66, 3.05, 2.77 |
 | 3.12 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | 4.09, 3.06, 2.80, 3.06, 4.73, 3.82, 2.90, 2.95, 2.87, 2.42, 2.92, 2.74 |
+| 3.14 | [Alfonso Gabriel Gavan](https://www.worldcubeassociation.org/persons/2024GAVA01) | 4.01, 4.28, 1.77, 3.04, 5.80, 3.15, 1.93, 2.99, 3.62, 3.32, 2.17, 2.93 |
 | 3.18 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | 3.61, 3.27, 3.29, 4.10, 3.30, 3.55, 2.50, 1.80, 2.39, 3.16, 4.07, 2.68 |
 | 3.24 | [Kenneth Carlos](https://www.worldcubeassociation.org/persons/2016CARL11) | 2.99, 3.25, 3.83, 2.45, 2.40, 3.90, 3.43, 2.68, 2.84, 6.06, 2.59, 4.46 |
-| 3.24 | [Alfonso Gabriel Gavan](https://www.worldcubeassociation.org/persons/2024GAVA01) | 2.57, 2.30, 3.90, 4.04, 8.48, 2.36, 3.40, 3.51, 2.85, 2.59, 3.61, 3.52 |
 | 3.39 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 3.78, 2.85, 3.09, 2.67, 4.32, 2.79, 3.13, 3.26, 4.48, 4.06, 3.68, 2.94 |
 | 3.44 | [Kirby Jay Caragan](https://www.worldcubeassociation.org/persons/2017CARA04) | 2.87, 5.96, 4.60, 3.91, 2.85, 3.26, 2.82, 3.56, 2.92, 4.04, 2.84, 3.58 |
 | 3.49 | [Inna Perez](https://www.worldcubeassociation.org/persons/2024PERE03) | 4.13, 2.93, 3.58, 3.89, 3.00, 6.36, 4.04, 3.26, 3.42, 3.05, 3.53, 3.03 |

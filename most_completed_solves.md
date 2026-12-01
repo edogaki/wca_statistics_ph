@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Competition
@@ -36,8 +36,8 @@
 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **6504** | 6544 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **6038** | 6204 |
 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **5003** | 5102 |
+| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **4508** | 4574 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **4501** | 4633 |
-| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **4446** | 4509 |
 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | **3730** | 3795 |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **3689** | 3738 |
 | [John Edison Ubaldo (ᜇ᜔ᜌᜓ︀ᜈ᜔ ᜁᜇᜒᜐᜓ︀ᜈ᜔ ᜂᜊᜎ᜔ᜇᜓ︀)](https://www.worldcubeassociation.org/persons/2010UBAL01) | **3500** | 3789 |
@@ -57,8 +57,8 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Philippines | **537331** | 557739 |
-| United States | **12411** | 12849 |
+| Philippines | **538528** | 558973 |
+| United States | **12437** | 12888 |
 | New Zealand | **3349** | 3501 |
 | Singapore | **2745** | 2864 |
 | United Arab Emirates | **2171** | 2240 |
@@ -72,9 +72,9 @@
 | Italy | **290** | 304 |
 | Chinese Taipei | **279** | 291 |
 | France | **266** | 276 |
+| United Kingdom | **233** | 241 |
 | Hong Kong, China | **232** | 240 |
 | Spain | **228** | 240 |
-| United Kingdom | **223** | 231 |
 | China | **200** | 215 |
 | Bahrain | **196** | 200 |
 
@@ -82,10 +82,10 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Asia | **546681** | 567457 |
-| North America | **14418** | 14937 |
+| Asia | **547878** | 568691 |
+| North America | **14444** | 14976 |
 | Oceania | **5370** | 5577 |
-| Europe | **1761** | 1825 |
+| Europe | **1771** | 1835 |
 | Multiple Continents | **54** | 71 |
 | South America | **5** | 5 |
 
@@ -95,7 +95,7 @@
 | :--- | ---: | ---: |
 | 2024 | **100792** | 104445 |
 | 2025 | **83114** | 86133 |
-| 2026 | **75985** | 78621 |
+| 2026 | **77218** | 79904 |
 | 2023 | **64893** | 67009 |
 | 2017 | **47116** | 49016 |
 | 2018 | **44774** | 46448 |
@@ -118,26 +118,26 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **192743** | 196327 |
-| 2x2x2 Cube | **91421** | 93489 |
-| Pyraminx | **56043** | 57376 |
-| 3x3x3 One-Handed | **55887** | 57558 |
-| 4x4x4 Cube | **50658** | 52059 |
-| Skewb | **36233** | 37023 |
-| 5x5x5 Cube | **26490** | 26962 |
-| Clock | **17548** | 20056 |
-| Megaminx | **15100** | 15496 |
+| 3x3x3 Cube | **193273** | 196870 |
+| 2x2x2 Cube | **91649** | 93719 |
+| Pyraminx | **56132** | 57466 |
+| 3x3x3 One-Handed | **55988** | 57663 |
+| 4x4x4 Cube | **50738** | 52141 |
+| Skewb | **36288** | 37078 |
+| 5x5x5 Cube | **26515** | 26987 |
+| Clock | **17607** | 20123 |
+| Megaminx | **15137** | 15533 |
 | Square-1 | **9395** | 9703 |
 | 6x6x6 Cube | **5150** | 5274 |
 | 7x7x7 Cube | **5028** | 5168 |
-| 3x3x3 Blindfolded | **2797** | 7753 |
+| 3x3x3 Blindfolded | **2822** | 7793 |
 | 3x3x3 Fewest Moves | **1311** | 1817 |
 | 3x3x3 With Feet | **1014** | 1101 |
 | Magic | **676** | 855 |
-| 3x3x3 Multi-Blind | **331** | 649 |
+| 3x3x3 Multi-Blind | **334** | 652 |
 | Master Magic | **228** | 240 |
-| 4x4x4 Blindfolded | **159** | 618 |
-| 5x5x5 Blindfolded | **68** | 328 |
+| 4x4x4 Blindfolded | **160** | 621 |
+| 5x5x5 Blindfolded | **68** | 331 |
 
 
 <a href="https://github.com/edogaki/wca_statistics_ph" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

@@ -1,7 +1,7 @@
 ## Best first average
 
 *Note: In other words, it's the best average done when participating for the first time in the given event.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Rubik's Cube
@@ -32,7 +32,7 @@
 | 3.47 | [Jason Luis C. Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ97) |
 | 3.59 | [Warren Joseph D. Domingo](https://www.worldcubeassociation.org/persons/2023DOMI20) |
 | 3.65 | [Bon Simon](https://www.worldcubeassociation.org/persons/2026SIMO12) |
-| 3.68 | [Matthew Liam D. Melocoton](https://www.worldcubeassociation.org/persons/2023MELO08) |
+| 3.68 | [Evan Diaz](https://www.worldcubeassociation.org/persons/2023DIAZ52) |
 
 ### 4x4x4 Cube
 

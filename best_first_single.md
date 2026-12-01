@@ -1,7 +1,7 @@
 ## Best first single
 
 *Note: In other words, it's the best first time done when participating for the first time in the given event.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Rubik's Cube
@@ -119,8 +119,8 @@
 | 31 | [Jem Poon](https://www.worldcubeassociation.org/persons/2018POON02) |
 | 32 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) |
 | 32 | [Joshua David Tan](https://www.worldcubeassociation.org/persons/2020TANJ01) |
-| 33 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 33 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
+| 33 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 34 | [Michael Bernard A. Santos](https://www.worldcubeassociation.org/persons/2023SANT46) |
 | 35 | [Martin Angelo Damasin](https://www.worldcubeassociation.org/persons/2019DAMA02) |
 
@@ -166,8 +166,8 @@
 | 4.38 | [Phoebe Andrei Quan](https://www.worldcubeassociation.org/persons/2017QUAN23) |
 | 4.46 | [Edwin D. Montenegro Jr.](https://www.worldcubeassociation.org/persons/2024JRED01) |
 | 4.55 | [Xander Louis Gasparillo](https://www.worldcubeassociation.org/persons/2016GASP04) |
+| 4.67 | [Sergs Orbita](https://www.worldcubeassociation.org/persons/2026ORBI01) |
 | 4.68 | [Ross Anthony Dizon Javier](https://www.worldcubeassociation.org/persons/2023JAVI01) |
-| 4.70 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
 
 ### Rubik's Clock
 
@@ -193,8 +193,8 @@
 | 3.94 | [Rafael Judiel De Guzman](https://www.worldcubeassociation.org/persons/2017GUZM06) |
 | 4.09 | [Bien Dranreb Gablines](https://www.worldcubeassociation.org/persons/2023GABL01) |
 | 4.19 | [Jhon Zedrick Fontanilla](https://www.worldcubeassociation.org/persons/2019FONT02) |
-| 4.66 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) |
 | 4.66 | [Keith Liam H. Rasco](https://www.worldcubeassociation.org/persons/2022RASC01) |
+| 4.66 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) |
 | 4.76 | [Jan Jeffrie G. Salloman](https://www.worldcubeassociation.org/persons/2024SALL01) |
 | 4.87 | [Joaquin Vicente De Larrazabal](https://www.worldcubeassociation.org/persons/2018LARR01) |
 | 4.90 | [Ralph Justine Villarico](https://www.worldcubeassociation.org/persons/2023VILL12) |
