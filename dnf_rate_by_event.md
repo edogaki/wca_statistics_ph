@@ -1,6 +1,6 @@
 ## DNF rate by event
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | DNF rate | Event | DNFs | Attempts |
 | ---: | :--- | ---: | ---: |
