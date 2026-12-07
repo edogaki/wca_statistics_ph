@@ -1,7 +1,7 @@
 ## Longest competitions path
 
 *Note: Calculated as the sum of direct distance between subsequent competitions.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Person | Distance |
 | :--- | ---: |
@@ -62,7 +62,7 @@
 | [Armax Zander Guevara](https://www.worldcubeassociation.org/persons/2023GUEV06) | 17 378 km |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 17 158 km |
 | [Cel Adriane Lalo](https://www.worldcubeassociation.org/persons/2012LALO01) | 17 150 km |
-| [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | 16 590 km |
+| [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) | 16 615 km |
 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | 15 848 km |
 | [David Cris Delos Reyes](https://www.worldcubeassociation.org/persons/2015REYE10) | 15 515 km |
 | [Ace Djun T. Aguirre Jr.](https://www.worldcubeassociation.org/persons/2016JRAC01) | 15 127 km |

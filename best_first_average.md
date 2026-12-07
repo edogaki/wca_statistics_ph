@@ -1,7 +1,7 @@
 ## Best first average
 
 *Note: In other words, it's the best average done when participating for the first time in the given event.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Rubik's Cube
@@ -32,7 +32,7 @@
 | 3.47 | [Jason Luis C. Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ97) |
 | 3.59 | [Warren Joseph D. Domingo](https://www.worldcubeassociation.org/persons/2023DOMI20) |
 | 3.65 | [Bon Simon](https://www.worldcubeassociation.org/persons/2026SIMO12) |
-| 3.68 | [Evan Diaz](https://www.worldcubeassociation.org/persons/2023DIAZ52) |
+| 3.68 | [Matthew Liam D. Melocoton](https://www.worldcubeassociation.org/persons/2023MELO08) |
 
 ### 4x4x4 Cube
 
@@ -163,8 +163,8 @@
 | 5.20 | [Victor Villa](https://www.worldcubeassociation.org/persons/2018VILL10) |
 | 5.55 | [Ross Anthony Dizon Javier](https://www.worldcubeassociation.org/persons/2023JAVI01) |
 | 5.74 | [Zaniel Timothy Durin](https://www.worldcubeassociation.org/persons/2023DURI03) |
-| 5.86 | [Sean Gomez Narral](https://www.worldcubeassociation.org/persons/2026NARR02) |
 | 5.86 | [Francesca Sofia Francisco](https://www.worldcubeassociation.org/persons/2023FRAN31) |
+| 5.86 | [Sean Gomez Narral](https://www.worldcubeassociation.org/persons/2026NARR02) |
 | 5.89 | [Franklin Tober James Dulay](https://www.worldcubeassociation.org/persons/2017DULA01) |
 | 5.94 | [Emanuel Capule](https://www.worldcubeassociation.org/persons/2017CAPU01) |
 | 5.97 | [Jhian Francis Padron](https://www.worldcubeassociation.org/persons/2019PADR02) |

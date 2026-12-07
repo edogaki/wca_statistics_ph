@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -32,6 +32,7 @@
 | 7 | [Ralph Dominic](https://www.worldcubeassociation.org/persons/2025DOMI07) |
 | 7 | [Chloe Jalijali](https://www.worldcubeassociation.org/persons/2018JALI01) |
 | 7 | [Julian Von Tatad](https://www.worldcubeassociation.org/persons/2018TATA01) |
+| 7 | [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) |
 | 7 | [Kayden Macapinlac](https://www.worldcubeassociation.org/persons/2024MACA01) |
 | 7 | [Mikail Drake Geo Gnilo](https://www.worldcubeassociation.org/persons/2022GNIL02) |
 | 7 | [Lorin Jaia De Castro](https://www.worldcubeassociation.org/persons/2025CAST02) |
@@ -43,7 +44,6 @@
 | 6 | [Docdoc Aaron Tan](https://www.worldcubeassociation.org/persons/2024TAND05) |
 | 6 | [Perry Nathaniel Gonzales](https://www.worldcubeassociation.org/persons/2017GONZ39) |
 | 6 | [John Hermiel Catacutan](https://www.worldcubeassociation.org/persons/2023CATA04) |
-| 6 | [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) |
 | 6 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) |
 | 6 | [Ethan Andrew O. Pineda](https://www.worldcubeassociation.org/persons/2020PINE02) |
 | 6 | [Franklin Posadas](https://www.worldcubeassociation.org/persons/2022POSA01) |

@@ -7,7 +7,7 @@
       Here we use α = 0.8, meaning that the average emphasizes last ~5 results
       (weight of results older than 5 is around 1/3 in total and decreases quickly for particular results).
       People with less than 5 averages are ignored (as there's not much data to base on).*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Rubik's Cube
@@ -60,8 +60,8 @@
 | 8.74 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 8.77 | [Mark Luigi Huyaban](https://www.worldcubeassociation.org/persons/2016HUYA02) |
 | 8.78 | [Justine Aaron Villostas](https://www.worldcubeassociation.org/persons/2017VILL04) |
-| 8.80 | [Noah Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
 | 8.80 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
+| 8.80 | [Noah Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
 | 8.81 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) |
 | 8.82 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) |
 
@@ -72,8 +72,8 @@
 | 1.55 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) |
 | 1.92 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) |
 | 1.95 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) |
-| 2.04 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
 | 2.04 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 2.04 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
 | 2.21 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) |
 | 2.23 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 2.30 | [Khayll Paolo Sandukan](https://www.worldcubeassociation.org/persons/2018SAND07) |
@@ -95,8 +95,8 @@
 | 2.97 | [Bearwin Jairus Jovellanos Cruz](https://www.worldcubeassociation.org/persons/2019CRUZ03) |
 | 2.97 | [Mahonri Mradz Toledo](https://www.worldcubeassociation.org/persons/2024TOLE12) |
 | 3.01 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) |
-| 3.03 | [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) |
 | 3.03 | [Jan Martin Villostas](https://www.worldcubeassociation.org/persons/2017VILL03) |
+| 3.03 | [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) |
 | 3.04 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) |
 | 3.09 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) |
 | 3.10 | [Genesis Vertudez](https://www.worldcubeassociation.org/persons/2014VERT01) |
@@ -108,17 +108,17 @@
 | 3.24 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) |
 | 3.29 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) |
 | 3.30 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
-| 3.36 | [Lester Doyugan Jr.](https://www.worldcubeassociation.org/persons/2015DOYU01) |
 | 3.36 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
+| 3.36 | [Lester Doyugan Jr.](https://www.worldcubeassociation.org/persons/2015DOYU01) |
 | 3.42 | [Phil Patrick F. Isidro](https://www.worldcubeassociation.org/persons/2016ISID01) |
 | 3.44 | [Robstark Aldrei Ensomo](https://www.worldcubeassociation.org/persons/2024ENSO01) |
 | 3.45 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
 | 3.46 | [Junrho Pauchano](https://www.worldcubeassociation.org/persons/2018PAUC01) |
 | 3.47 | [France Bautista](https://www.worldcubeassociation.org/persons/2018BAUT02) |
 | 3.53 | [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) |
+| 3.58 | [Angelo Lenard Herrera](https://www.worldcubeassociation.org/persons/2022HERE03) |
 | 3.58 | [Skyeler Calaguas Valdez](https://www.worldcubeassociation.org/persons/2024VALD02) |
 | 3.58 | [Earl Joven Suyo](https://www.worldcubeassociation.org/persons/2019SUYO01) |
-| 3.58 | [Angelo Lenard Herrera](https://www.worldcubeassociation.org/persons/2022HERE03) |
 
 ### 4x4x4 Cube
 
