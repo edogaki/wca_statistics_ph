@@ -1,7 +1,7 @@
 ## Best first single
 
 *Note: In other words, it's the best first time done when participating for the first time in the given event.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### Rubik's Cube
@@ -193,8 +193,8 @@
 | 3.94 | [Rafael Judiel De Guzman](https://www.worldcubeassociation.org/persons/2017GUZM06) |
 | 4.09 | [Bien Dranreb Gablines](https://www.worldcubeassociation.org/persons/2023GABL01) |
 | 4.19 | [Jhon Zedrick Fontanilla](https://www.worldcubeassociation.org/persons/2019FONT02) |
-| 4.66 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) |
 | 4.66 | [Keith Liam H. Rasco](https://www.worldcubeassociation.org/persons/2022RASC01) |
+| 4.66 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) |
 | 4.76 | [Jan Jeffrie G. Salloman](https://www.worldcubeassociation.org/persons/2024SALL01) |
 | 4.87 | [Joaquin Vicente De Larrazabal](https://www.worldcubeassociation.org/persons/2018LARR01) |
 | 4.90 | [Ralph Justine Villarico](https://www.worldcubeassociation.org/persons/2023VILL12) |
@@ -210,8 +210,8 @@
 | 14.68 | [Angelo Lenard Herrera](https://www.worldcubeassociation.org/persons/2022HERE03) |
 | 15.04 | [Ralph Justine Villarico](https://www.worldcubeassociation.org/persons/2023VILL12) |
 | 15.10 | [Rigil Carolino](https://www.worldcubeassociation.org/persons/2023CARO02) |
-| 15.40 | [Andrew Daniel C. Mauring](https://www.worldcubeassociation.org/persons/2025MAUR01) |
 | 15.40 | [Evangel Flomentira](https://www.worldcubeassociation.org/persons/2019FLOM01) |
+| 15.40 | [Andrew Daniel C. Mauring](https://www.worldcubeassociation.org/persons/2025MAUR01) |
 | 17.79 | [Joseph Manuel A. Cagape](https://www.worldcubeassociation.org/persons/2017CAGA02) |
 
 ### 4x4x4 Blindfolded

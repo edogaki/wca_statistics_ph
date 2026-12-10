@@ -1,6 +1,6 @@
 ## Most solves before getting a successful BLD attempt
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### 3x3x3 Blindfolded
@@ -9,24 +9,24 @@
 | ---: | :--- |
 | 23 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
 | 16 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) |
-| 13 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
 | 13 | [Neil Joseph D. Prudencio](https://www.worldcubeassociation.org/persons/2016DPRU01) |
+| 13 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
 | 12 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) |
-| 11 | [Cyrez Ronquillo](https://www.worldcubeassociation.org/persons/2013RONQ01) |
 | 11 | [Carlo Nicolai Abana](https://www.worldcubeassociation.org/persons/2008ABAN01) |
+| 11 | [Cyrez Ronquillo](https://www.worldcubeassociation.org/persons/2013RONQ01) |
+| 10 | [Keenie Jel Cabahug](https://www.worldcubeassociation.org/persons/2008JELB01) |
 | 10 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) |
 | 10 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
-| 10 | [Keenie Jel Cabahug](https://www.worldcubeassociation.org/persons/2008JELB01) |
 | 9 | [Vincent Macalino](https://www.worldcubeassociation.org/persons/2016MACA03) |
 | 9 | [Earl Bien D. Celestino](https://www.worldcubeassociation.org/persons/2019CELE01) |
+| 8 | [Smrz Dancel](https://www.worldcubeassociation.org/persons/2015DANC02) |
 | 8 | [John Michael Mendoza](https://www.worldcubeassociation.org/persons/2012MEND02) |
 | 8 | [John Gabriel Uy](https://www.worldcubeassociation.org/persons/2016UYJO01) |
-| 8 | [Smrz Dancel](https://www.worldcubeassociation.org/persons/2015DANC02) |
-| 7 | [Michael Bon Jaime](https://www.worldcubeassociation.org/persons/2012JAIM02) |
 | 7 | [Ace Djun T. Aguirre Jr.](https://www.worldcubeassociation.org/persons/2016JRAC01) |
-| 7 | [Jhong Manangan](https://www.worldcubeassociation.org/persons/2012MANA04) |
-| 7 | [Cevero Muji Bermas](https://www.worldcubeassociation.org/persons/2024BERM02) |
 | 7 | [Justin Andrew Dee](https://www.worldcubeassociation.org/persons/2015DEEJ02) |
+| 7 | [Jhong Manangan](https://www.worldcubeassociation.org/persons/2012MANA04) |
+| 7 | [Michael Bon Jaime](https://www.worldcubeassociation.org/persons/2012JAIM02) |
+| 7 | [Cevero Muji Bermas](https://www.worldcubeassociation.org/persons/2024BERM02) |
 
 ### 4x4x4 Blindfolded
 

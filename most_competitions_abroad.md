@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -32,6 +32,7 @@
 | 7 | [Ralph Dominic](https://www.worldcubeassociation.org/persons/2025DOMI07) |
 | 7 | [Chloe Jalijali](https://www.worldcubeassociation.org/persons/2018JALI01) |
 | 7 | [Julian Von Tatad](https://www.worldcubeassociation.org/persons/2018TATA01) |
+| 7 | [Nathan Adriel Pablico Briones](https://www.worldcubeassociation.org/persons/2022BRIO02) |
 | 7 | [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) |
 | 7 | [Kayden Macapinlac](https://www.worldcubeassociation.org/persons/2024MACA01) |
 | 7 | [Mikail Drake Geo Gnilo](https://www.worldcubeassociation.org/persons/2022GNIL02) |
@@ -40,7 +41,6 @@
 | 6 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) |
 | 6 | [Christian De Jesus Jr.](https://www.worldcubeassociation.org/persons/2023JESU08) |
 | 6 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) |
-| 6 | [Nathan Adriel Pablico Briones](https://www.worldcubeassociation.org/persons/2022BRIO02) |
 | 6 | [Docdoc Aaron Tan](https://www.worldcubeassociation.org/persons/2024TAND05) |
 | 6 | [Perry Nathaniel Gonzales](https://www.worldcubeassociation.org/persons/2017GONZ39) |
 | 6 | [John Hermiel Catacutan](https://www.worldcubeassociation.org/persons/2023CATA04) |

@@ -1,6 +1,6 @@
 ## Best single counting into an average of 5
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 
 ### Rubik's Cube
@@ -146,8 +146,8 @@
 | 6.97 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026/results/by_person#2016LAYU01) |
 | 7.52 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/by_person#2016AQUI02) |
 | 7.53 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026/results/by_person#2016AQUI02) |
-| 7.70 | [Earl Joven Suyo](https://www.worldcubeassociation.org/persons/2019SUYO01) | [Clash of Cubers III Davao 2025](https://www.worldcubeassociation.org/competitions/ClashofCubersIIIDavao2025/results/by_person#2019SUYO01) |
 | 7.70 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026/results/by_person#2016AQUI02) |
+| 7.70 | [Earl Joven Suyo](https://www.worldcubeassociation.org/persons/2019SUYO01) | [Clash of Cubers III Davao 2025](https://www.worldcubeassociation.org/competitions/ClashofCubersIIIDavao2025/results/by_person#2019SUYO01) |
 | 7.79 | [Sean Zowie Cuaresma](https://www.worldcubeassociation.org/persons/2018CUAR02) | [GreenwoODDs 2026](https://www.worldcubeassociation.org/competitions/GreenwoODDs2026/results/by_person#2018CUAR02) |
 | 7.96 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | [GAN Los Baños Open 2026](https://www.worldcubeassociation.org/competitions/LosBanosSpeedcubingOpen2026/results/by_person#2016AQUI02) |
 | 7.97 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/by_person#2016AQUI02) |

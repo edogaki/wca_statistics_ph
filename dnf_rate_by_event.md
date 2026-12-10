@@ -1,12 +1,12 @@
 ## DNF rate by event
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | DNF rate | Event | DNFs | Attempts |
 | ---: | :--- | ---: | ---: |
 | 79.46 % | 5x5x5 Blindfolded | 263 | 331 |
 | 74.24 % | 4x4x4 Blindfolded | 461 | 621 |
-| 63.88 % | 3x3x3 Blindfolded | 4996 | 7821 |
+| 63.87 % | 3x3x3 Blindfolded | 4997 | 7824 |
 | 55.00 % | Rubik's Cube: Multiple blind old style | 11 | 20 |
 | 48.77 % | 3x3x3 Multi-Blind | 318 | 652 |
 | 27.96 % | 3x3x3 Fewest Moves | 513 | 1835 |
@@ -14,7 +14,7 @@
 | 12.49 % | Rubik's Clock | 2537 | 20316 |
 | 7.90 % | 3x3x3 With Feet | 87 | 1101 |
 | 5.00 % | Master Magic | 12 | 240 |
-| 3.16 % | Square-1 | 315 | 9958 |
+| 3.16 % | Square-1 | 315 | 9968 |
 | 2.90 % | 3x3x3 One-Handed | 1682 | 57979 |
 | 2.75 % | 7x7x7 Cube | 143 | 5195 |
 | 2.70 % | 4x4x4 Cube | 1420 | 52519 |
@@ -22,7 +22,7 @@
 | 2.39 % | 6x6x6 Cube | 127 | 5320 |
 | 2.32 % | Pyraminx | 1343 | 57966 |
 | 2.20 % | 2x2x2 Cube | 2078 | 94284 |
-| 2.12 % | Skewb | 793 | 37369 |
+| 2.12 % | Skewb | 793 | 37374 |
 | 1.83 % | Rubik's Cube | 3623 | 198340 |
 | 1.74 % | 5x5x5 Cube | 473 | 27169 |
 
