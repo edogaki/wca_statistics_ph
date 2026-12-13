@@ -1,7 +1,7 @@
 ## Best first average
 
 *Note: In other words, it's the best average done when participating for the first time in the given event.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube
@@ -44,7 +44,7 @@
 | 33.82 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) |
 | 34.28 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
 | 35.11 | [Kherwin Jay Caluya](https://www.worldcubeassociation.org/persons/2025CALU02) |
-| 35.96 | [Noah Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
+| 35.96 | [Enna Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
 | 36.28 | [Prince Andrew M. Requiero](https://www.worldcubeassociation.org/persons/2025REQU02) |
 | 37.02 | [Shopin U. Usop](https://www.worldcubeassociation.org/persons/2025USOP01) |
 | 37.77 | [Leonard Cabral](https://www.worldcubeassociation.org/persons/2018CABR01) |
@@ -53,6 +53,7 @@
 
 | First average | Person |
 | ---: | :--- |
+| 1:00.98 | [CJ Garon](https://www.worldcubeassociation.org/persons/2026GARO01) |
 | 1:05.51 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) |
 | 1:05.75 | [Lanz Noa A. Bernaldo](https://www.worldcubeassociation.org/persons/2025BERN04) |
 | 1:05.96 | [Horeb Reyes Jaquias](https://www.worldcubeassociation.org/persons/2025JAQU01) |
@@ -62,7 +63,6 @@
 | 1:09.99 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) |
 | 1:11.20 | [Julian Miguel Bata](https://www.worldcubeassociation.org/persons/2017BATA02) |
 | 1:12.54 | [Joshua Diacamus](https://www.worldcubeassociation.org/persons/2019DIAC01) |
-| 1:14.16 | [Shopin U. Usop](https://www.worldcubeassociation.org/persons/2025USOP01) |
 
 ### 6x6x6 Cube
 
@@ -163,8 +163,8 @@
 | 5.20 | [Victor Villa](https://www.worldcubeassociation.org/persons/2018VILL10) |
 | 5.55 | [Ross Anthony Dizon Javier](https://www.worldcubeassociation.org/persons/2023JAVI01) |
 | 5.74 | [Zaniel Timothy Durin](https://www.worldcubeassociation.org/persons/2023DURI03) |
-| 5.86 | [Sean Gomez Narral](https://www.worldcubeassociation.org/persons/2026NARR02) |
 | 5.86 | [Francesca Sofia Francisco](https://www.worldcubeassociation.org/persons/2023FRAN31) |
+| 5.86 | [Sean Gomez Narral](https://www.worldcubeassociation.org/persons/2026NARR02) |
 | 5.89 | [Franklin Tober James Dulay](https://www.worldcubeassociation.org/persons/2017DULA01) |
 | 5.94 | [Emanuel Capule](https://www.worldcubeassociation.org/persons/2017CAPU01) |
 | 5.97 | [Jhian Francis Padron](https://www.worldcubeassociation.org/persons/2019PADR02) |

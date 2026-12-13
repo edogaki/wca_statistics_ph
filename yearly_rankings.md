@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -69,8 +69,8 @@
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **18.96** | Philippines | [Cube-bers in Iloilo 2026](https://www.worldcubeassociation.org/competitions/CubebersinIloilo2026) | 20.42, 18.96, 25.56, 25.30, 27.24 |
+| [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **20.15** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 25.40, 28.49, 27.31, 20.15, 25.37 |
 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | **20.52** | Philippines | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 27.91, 24.42, 22.14, 20.52, 23.18 |
-| [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **21.62** | Philippines | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026) | 26.78, 24.02, 26.68, 21.62, 33.22 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **22.06** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 27.26, 26.74, 23.89, 22.06, 34.11 |
 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **23.70** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 32.00, 29.22, 31.22, 32.56, 23.70 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **23.75** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 33.80, 38.28, 34.83, 23.75, 34.73 |
@@ -98,16 +98,16 @@
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
-| [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **38.49** | Philippines | [GANCUBE Pi Day Pampanga 2026](https://www.worldcubeassociation.org/competitions/GANCUBEPiDayPampanga2026) | 47.45, 44.52, 45.75, 42.57, 38.49 |
+| [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **38.27** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 44.21, 38.27, 44.58, 43.98, 45.57 |
 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **43.65** | Philippines | [Bago Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BagoSpeedcubingOpen2026) | 56.03, 1:02.03, 54.14, 43.65, 59.58 |
 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **46.17** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 47.44, 57.75, 46.17, 48.85, 50.68 |
 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | **47.43** | Philippines | [Summer Speedcubin' Negros 2026](https://www.worldcubeassociation.org/competitions/SummertimeSpeedcubinNegros2026) | 53.17, 51.11, 47.43, 54.15, 56.85 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **47.52** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 47.52, 52.20, 53.59, 54.63, 57.71 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **47.52** | Philippines | [Makati Open VIII 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenVIII2026) | 47.52, 1:03.14, 56.53, 53.81, 50.43 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | **49.39** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 1:05.44, 55.90, 58.86, 49.39, 1:04.29 |
+| [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | **49.83** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 52.44, 55.40, 56.56, 56.34, 49.83 |
 | [Marc Arvinson J. Padilla](https://www.worldcubeassociation.org/persons/2022PADI02) | **50.29** | Philippines | [Elyu Cube Clash III 2026](https://www.worldcubeassociation.org/competitions/ElyuCubeClashIII2026) | 54.50, 1:00.36, 59.89, 50.29, 1:00.23 |
 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | **50.56** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 56.07, 1:00.72, 1:02.53, 1:00.36, 50.56 |
-| [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **50.93** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 50.93, 58.57, 1:30.64, 55.63, 1:02.54 |
 
 ### 5x5x5 Cube - Average
 
@@ -120,9 +120,9 @@
 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | **52.81** | Philippines | [Summer Speedcubin' Negros 2026](https://www.worldcubeassociation.org/competitions/SummertimeSpeedcubinNegros2026) | 53.17, 51.11, 47.43, 54.15, 56.85 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | **52.93** | Philippines | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026) | 49.91, 54.61, 53.14, 51.04, 1:05.73 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **53.59** | Philippines | [Makati Open VIII 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenVIII2026) | 47.52, 1:03.14, 56.53, 53.81, 50.43 |
+| [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | **54.47** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 50.58, 1:01.25, 56.54, 53.35, 53.51 |
 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | **54.74** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 1:01.07, 50.90, 57.75, 51.70, 54.76 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **54.84** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 50.93, 55.88, 59.82, 53.38, 55.26 |
-| [Mark Aeron Santos](https://www.worldcubeassociation.org/persons/2017SANT67) | **58.14** | Philippines | [GANCUBE Pi Day Pampanga 2026](https://www.worldcubeassociation.org/competitions/GANCUBEPiDayPampanga2026) | 1:00.68, 53.78, 59.52, 1:06.63, 54.23 |
 
 ### 6x6x6 Cube - Single
 
@@ -130,14 +130,14 @@
 | :--- | ---: | :--- | :--- | :--- |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **1:10.01** | Philippines | [Jenra Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/JenraCubingSummer2026) | 1:10.01, 1:14.47, 1:14.24 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **1:25.76** | Philippines | [Jenra Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/JenraCubingSummer2026) | 1:36.64, 1:35.47, 1:25.76 |
+| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **1:28.89** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:28.89, 1:49.14, 1:41.70 |
+| [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | **1:30.51** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:34.90, 1:51.56, 1:30.51 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **1:31.26** | Philippines | [Las Piñas Open IV 2026](https://www.worldcubeassociation.org/competitions/LasPinasSpeedcubingOpenIV2026) | 1:42.10, 1:52.11, 1:31.26 |
 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **1:31.72** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 1:31.72, 1:41.77, 1:38.06 |
-| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **1:32.71** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 1:36.89, 1:39.43, 1:32.71 |
 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **1:37.84** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 1:43.97, 1:49.48, 1:37.84 |
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **1:39.51** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 1:48.15, 1:48.38, 1:39.51 |
+| [Jhon Leinard M. Agcaoili](https://www.worldcubeassociation.org/persons/2023AGCA01) | **1:40.35** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:46.56, 1:59.25, 1:40.35 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | **1:42.70** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 1:42.70, 2:16.32, 2:00.46 |
-| [Albert Philip Bulao](https://www.worldcubeassociation.org/persons/2015BULA02) | **1:42.82** | Philippines | [Tagum City Open 2026](https://www.worldcubeassociation.org/competitions/TagumCityOpen2026) | 2:02.58, 1:57.09, 1:42.82 |
-| [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) | **1:45.45** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 1:53.94, 2:04.42, 1:45.45 |
 
 ### 6x6x6 Cube - Average
 
@@ -145,35 +145,36 @@
 | :--- | ---: | :--- | :--- | :--- |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **1:12.91** | Philippines | [Jenra Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/JenraCubingSummer2026) | 1:10.01, 1:14.47, 1:14.24 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **1:32.62** | Philippines | [Jenra Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/JenraCubingSummer2026) | 1:36.64, 1:35.47, 1:25.76 |
+| [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | **1:33.20** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:33.68, 1:32.97, 1:32.94 |
 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **1:35.85** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 1:33.57, 1:38.26, 1:35.73 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **1:36.34** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 1:36.89, 1:39.43, 1:32.71 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **1:41.82** | Philippines | [Las Piñas Open IV 2026](https://www.worldcubeassociation.org/competitions/LasPinasSpeedcubingOpenIV2026) | 1:42.10, 1:52.11, 1:31.26 |
 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **1:43.76** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 1:43.97, 1:49.48, 1:37.84 |
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **1:45.35** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 1:48.15, 1:48.38, 1:39.51 |
-| [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **1:52.22** | Philippines | [Jenra Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/JenraCubingSummer2026) | 1:47.32, 2:01.45, 1:47.89 |
-| [Albert Philip Bulao](https://www.worldcubeassociation.org/persons/2015BULA02) | **1:54.16** | Philippines | [Tagum City Open 2026](https://www.worldcubeassociation.org/competitions/TagumCityOpen2026) | 2:02.58, 1:57.09, 1:42.82 |
-| [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) | **1:54.60** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 1:53.94, 2:04.42, 1:45.45 |
+| [Jhon Leinard M. Agcaoili](https://www.worldcubeassociation.org/persons/2023AGCA01) | **1:47.00** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:40.81, 1:49.76, 1:50.44 |
+| [Juan Alfonso Magtibay](https://www.worldcubeassociation.org/persons/2024MAGT03) | **1:52.14** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:49.01, 1:51.20, 1:56.22 |
 
 ### 7x7x7 Cube - Single
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **1:46.31** | Philippines | [GANCUBE Pi Day Pampanga 2026](https://www.worldcubeassociation.org/competitions/GANCUBEPiDayPampanga2026) | 1:49.23, 1:55.44, 1:46.31 |
+| [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | **1:59.21** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:59.21, 2:27.39, 2:07.43 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **2:06.82** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 2:06.82, 2:36.00, 2:18.21 |
-| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **2:12.94** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 2:34.79, 2:36.11, 2:12.94 |
+| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **2:10.50** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 2:28.73, 2:34.22, 2:10.50 |
 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **2:15.19** | Philippines | [MnM Cube Cup Malolos 2026](https://www.worldcubeassociation.org/competitions/MnMCubeCup2026) | 2:28.90, 2:15.19, 2:28.42 |
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **2:25.40** | Philippines | [Makati Open VIII 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenVIII2026) | 2:25.40, 2:42.64, 2:45.41 |
 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **2:36.65** | Philippines | [MnM Cube Cup Malolos 2026](https://www.worldcubeassociation.org/competitions/MnMCubeCup2026) | 2:53.36, 2:36.65, 2:42.83 |
+| [Jhon Leinard M. Agcaoili](https://www.worldcubeassociation.org/persons/2023AGCA01) | **2:38.74** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 2:38.74, 2:53.25, 2:43.96 |
 | [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) | **2:40.39** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 2:45.52, 2:40.39, 2:43.93 |
 | [Albert Philip Bulao](https://www.worldcubeassociation.org/persons/2015BULA02) | **2:40.64** | Philippines | [Tagum City Open 2026](https://www.worldcubeassociation.org/competitions/TagumCityOpen2026) | 2:47.60, 2:40.64, 2:46.51 |
-| [Kim Gumboc](https://www.worldcubeassociation.org/persons/2026GUMB03) | **2:43.87** | Philippines | [Makati Heroes Speedcubing 2026](https://www.worldcubeassociation.org/competitions/MakatiHeroesSpeedcubing2026) | 3:12.72, 2:43.87, 2:50.77 |
-| [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **2:46.59** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 3:21.77, 2:46.59, 2:50.72 |
 
 ### 7x7x7 Cube - Average
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **1:50.33** | Philippines | [GANCUBE Pi Day Pampanga 2026](https://www.worldcubeassociation.org/competitions/GANCUBEPiDayPampanga2026) | 1:49.23, 1:55.44, 1:46.31 |
+| [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | **2:11.34** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:59.21, 2:27.39, 2:07.43 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **2:16.41** | Philippines | [Jenra Cubing Summer 2026](https://www.worldcubeassociation.org/competitions/JenraCubingSummer2026) | 2:16.67, 2:12.81, 2:19.74 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **2:21.86** | Philippines | [GAN Negros Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANNegrosSpeedcubingOpen2026) | 2:20.85, 2:17.91, 2:26.81 |
 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **2:24.17** | Philippines | [MnM Cube Cup Malolos 2026](https://www.worldcubeassociation.org/competitions/MnMCubeCup2026) | 2:28.90, 2:15.19, 2:28.42 |
@@ -181,8 +182,7 @@
 | [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) | **2:43.28** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 2:45.52, 2:40.39, 2:43.93 |
 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **2:44.28** | Philippines | [MnM Cube Cup Malolos 2026](https://www.worldcubeassociation.org/competitions/MnMCubeCup2026) | 2:53.36, 2:36.65, 2:42.83 |
 | [Albert Philip Bulao](https://www.worldcubeassociation.org/persons/2015BULA02) | **2:44.92** | Philippines | [Tagum City Open 2026](https://www.worldcubeassociation.org/competitions/TagumCityOpen2026) | 2:47.60, 2:40.64, 2:46.51 |
-| [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **2:50.57** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 2:47.05, 2:51.43, 2:53.24 |
-| [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **2:51.32** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 2:55.75, 2:49.02, 2:49.20 |
+| [Jhon Leinard M. Agcaoili](https://www.worldcubeassociation.org/persons/2023AGCA01) | **2:45.32** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 2:38.74, 2:53.25, 2:43.96 |
 
 ### 3x3x3 Blindfolded - Single
 

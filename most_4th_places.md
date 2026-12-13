@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
@@ -24,7 +24,7 @@
 | 35 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) |
 | 34 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 33 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) |
-| 31 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) |
+| 32 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) |
 | 30 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
 | 29 | [Jasper Lee Marbella](https://www.worldcubeassociation.org/persons/2016MARB01) |
 | 28 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) |

@@ -1,6 +1,6 @@
 ## Best single counting into an average of 5
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube
@@ -28,10 +28,10 @@
 | 1.12 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowToCubeinLaguna2026/results/by_person#2023CERT01) |
 | 1.15 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | [MassKara Cubing Festival 2026](https://www.worldcubeassociation.org/competitions/MassKaraCubingFestival2026/results/by_person#2023WONG12) |
 | 1.15 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026/results/by_person#2023MAGA09) |
-| 1.16 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026/results/by_person#2017WONG01) |
 | 1.16 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Cavite Speedcubing Open XI 2025](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXI2025/results/by_person#2023MAGA09) |
+| 1.16 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026/results/by_person#2017WONG01) |
 | 1.16 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Makati Speedcubing Open IX 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenIX2026/results/by_person#2023MAGA09) |
-| 1.20 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026/results/by_person#2017WONG01) |
+| 1.20 | [Khayll Paolo Sandukan](https://www.worldcubeassociation.org/persons/2018SAND07) | [Tagum City Open 2025](https://www.worldcubeassociation.org/competitions/TagumCityOpen2025/results/by_person#2018SAND07) |
 
 ### 4x4x4 Cube
 

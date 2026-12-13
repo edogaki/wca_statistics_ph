@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube
@@ -32,7 +32,7 @@
 | 1.56 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 1.20, 2.53, 1.55, 1.81, 1.31 |
 | 1.57 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | 4.25, 1.39, 1.62, 1.54, 1.55 |
 | 1.60 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 0.82, 1.86, 1.40, 3.07, 1.55 |
-| 1.66 | [Aaron Josh C. Wong](https://www.worldcubeassociation.org/persons/2023WONG11) | 1.63, 6.54, 1.59, 1.64, 1.71 |
+| 1.62 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 1.50, 1.58, 2.54, 1.77, 1.23 |
 
 ### 4x4x4 Cube
 
@@ -85,7 +85,7 @@
 | ---: | :--- | :--- |
 | 1:54.47 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | 1:58.73, 1:59.27, 1:49.23, 1:55.44, 1:46.31 |
 | 2:09.67 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | 2:07.76, 2:21.59, 2:06.58, 2:02.74, 2:14.68 |
-| 2:13.89 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | 2:19.22, 2:15.38, 2:16.34, 2:08.41, 2:09.96 |
+| 2:11.57 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | 2:16.34, 2:08.41, 2:09.96, 2:27.40, 2:04.67 |
 | 2:20.94 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | 2:22.99, 2:16.78, 2:41.40, 2:21.17, 2:18.65 |
 | 2:21.59 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | 2:24.57, 2:23.27, 2:15.99, 2:22.63, 2:18.88 |
 | 2:24.85 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | 2:18.46, 2:43.60, 2:26.69, 2:29.41, 2:17.40 |

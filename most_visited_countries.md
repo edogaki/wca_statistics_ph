@@ -1,6 +1,6 @@
 ## Most visited countries
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | Countries | Person |
 | ---: | :--- |
@@ -56,13 +56,13 @@
 | 2 | [Francis Ezekiel Fernandez](https://www.worldcubeassociation.org/persons/2025FERN03) |
 | 2 | [Brent Balce](https://www.worldcubeassociation.org/persons/2024BALC02) |
 | 2 | [Aadhi Ishrael G. Gurav](https://www.worldcubeassociation.org/persons/2025GURA03) |
-| 2 | [Zia Dizon](https://www.worldcubeassociation.org/persons/2025DIZO01) |
-| 2 | [Cody Lorenzo Francisco](https://www.worldcubeassociation.org/persons/2024FRAN31) |
-| 2 | [Ram Travis Gabriel Nicdao Guerrero](https://www.worldcubeassociation.org/persons/2025GUER07) |
-| 2 | [Zeus Kian N. Fajardo](https://www.worldcubeassociation.org/persons/2026FAJA01) |
 | 2 | [Manu Banawan](https://www.worldcubeassociation.org/persons/2026BANA03) |
-| 2 | [Uriel Francis Espiritu](https://www.worldcubeassociation.org/persons/2026ESPI03) |
+| 2 | [Zeus Kian N. Fajardo](https://www.worldcubeassociation.org/persons/2026FAJA01) |
+| 2 | [Ram Travis Gabriel Nicdao Guerrero](https://www.worldcubeassociation.org/persons/2025GUER07) |
+| 2 | [Cody Lorenzo Francisco](https://www.worldcubeassociation.org/persons/2024FRAN31) |
+| 2 | [Zia Dizon](https://www.worldcubeassociation.org/persons/2025DIZO01) |
 | 2 | [Edwin D. Montenegro Jr.](https://www.worldcubeassociation.org/persons/2024JRED01) |
+| 2 | [Uriel Francis Espiritu](https://www.worldcubeassociation.org/persons/2026ESPI03) |
 | 2 | [Raymund Allan P. del Socorro](https://www.worldcubeassociation.org/persons/2024SOCO01) |
 | 2 | [Ruben dela Peña](https://www.worldcubeassociation.org/persons/2013PENA04) |
 | 2 | [James Benedict Cañares](https://www.worldcubeassociation.org/persons/2007CANA01) |

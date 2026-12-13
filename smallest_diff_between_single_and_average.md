@@ -1,7 +1,7 @@
 ## Smallest difference between a single and an average
 
 *Note: FMC is ignored because values are integers, thus it's likely to get the same single and average.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube
@@ -70,6 +70,7 @@
 | ---: | :--- | ---: | ---: | :--- |
 | 0.08 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 1:54.38 | 1:54.46 | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025/results/by_person#2010VILL03) |
 | 0.12 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | 2:02.77 | 2:02.89 | [Turn 'N Solve Bataan 2024](https://www.worldcubeassociation.org/competitions/TurnNSolveBataan2024/results/by_person#2012REYE04) |
+| 0.26 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | 1:32.94 | 1:33.20 | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026/results/by_person#2016NAGU02) |
 | 0.28 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | 2:04.68 | 2:04.96 | [Philippine Championship 2019](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2019/results/by_person#2017LIMJ02) |
 | 0.32 | [Andrew Thomas Salazar Pacilan](https://www.worldcubeassociation.org/persons/2022PACI02) | 2:42.32 | 2:42.64 | [Mira Labs in Bacolod 2025](https://www.worldcubeassociation.org/competitions/MiraLabsinBacolod2025/results/by_person#2022PACI02) |
 | 0.32 | [Michael Angelo Zafra](https://www.worldcubeassociation.org/persons/2008ZAFR01) | 3:46.09 | 3:46.41 | [PBCO 2015](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2015/results/by_person#2008ZAFR01) |
@@ -77,7 +78,6 @@
 | 0.38 | [Jem Poon](https://www.worldcubeassociation.org/persons/2018POON02) | 2:45.62 | 2:46.00 | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/by_person#2018POON02) |
 | 0.39 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | 1:54.40 | 1:54.79 | [Baguio City Open 2023](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2023/results/by_person#2012QUIB01) |
 | 0.47 | [Dexter Estolonio](https://www.worldcubeassociation.org/persons/2011ESTO01) | 3:39.27 | 3:39.74 | [Marikina City Open 2013](https://www.worldcubeassociation.org/competitions/MarikinaCityOpen2013/results/by_person#2011ESTO01) |
-| 0.48 | [Julian Miguel Bata](https://www.worldcubeassociation.org/persons/2017BATA02) | 2:30.04 | 2:30.52 | [Mira Labs in Bacolod 2025](https://www.worldcubeassociation.org/competitions/MiraLabsinBacolod2025/results/by_person#2017BATA02) |
 
 ### 7x7x7 Cube
 

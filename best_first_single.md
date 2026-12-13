@@ -1,7 +1,7 @@
 ## Best first single
 
 *Note: In other words, it's the best first time done when participating for the first time in the given event.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube
@@ -47,12 +47,13 @@
 | 36.10 | [Leonard Cabral](https://www.worldcubeassociation.org/persons/2018CABR01) |
 | 37.09 | [Prince Andrew M. Requiero](https://www.worldcubeassociation.org/persons/2025REQU02) |
 | 37.53 | [Kherwin Jay Caluya](https://www.worldcubeassociation.org/persons/2025CALU02) |
-| 37.97 | [Noah Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
+| 37.97 | [Enna Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
 
 ### 5x5x5 Cube
 
 | First single | Person |
 | ---: | :--- |
+| 1:02.35 | [CJ Garon](https://www.worldcubeassociation.org/persons/2026GARO01) |
 | 1:03.62 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) |
 | 1:04.46 | [Lanz Noa A. Bernaldo](https://www.worldcubeassociation.org/persons/2025BERN04) |
 | 1:06.85 | [Horeb Reyes Jaquias](https://www.worldcubeassociation.org/persons/2025JAQU01) |
@@ -62,7 +63,6 @@
 | 1:09.66 | [Joshua Diacamus](https://www.worldcubeassociation.org/persons/2019DIAC01) |
 | 1:11.03 | [Robin Joriz Calara Villanueva](https://www.worldcubeassociation.org/persons/2025VILL50) |
 | 1:11.60 | [Kim Gumboc](https://www.worldcubeassociation.org/persons/2026GUMB03) |
-| 1:14.79 | [Carlos Joseph Ong](https://www.worldcubeassociation.org/persons/2023ONGC01) |
 
 ### 6x6x6 Cube
 
@@ -130,7 +130,7 @@
 | ---: | :--- |
 | 11.15 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
 | 11.64 | [Alexander Rey C. Alejandro](https://www.worldcubeassociation.org/persons/2025ALEJ01) |
-| 13.88 | [Noah Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
+| 13.88 | [Enna Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
 | 14.19 | [Zyx Orcine](https://www.worldcubeassociation.org/persons/2015ORCI01) |
 | 14.86 | [Xyruss Gatchalian](https://www.worldcubeassociation.org/persons/2019GATC01) |
 | 15.08 | [Gwynne Mangcucang](https://www.worldcubeassociation.org/persons/2026MANG07) |

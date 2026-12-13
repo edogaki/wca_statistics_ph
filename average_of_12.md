@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube
@@ -43,9 +43,9 @@
 | 25.24 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | 22.08, 26.78, 23.86, 25.26, 29.14, 22.41, 29.56, 23.50, 27.33, 24.30, 25.87, 23.92 |
 | 26.54 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 25.35, 28.14, 25.49, 27.26, 26.74, 23.89, 22.06, 34.11, 29.88, 26.19, 27.46, 25.01 |
 | 28.86 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | 24.57, 30.89, 31.86, 27.77, 29.47, 30.89, 33.08, 25.31, 27.91, 30.01, 26.39, 28.11 |
+| 29.25 | [CJ Garon](https://www.worldcubeassociation.org/persons/2026GARO01) | 28.27, 29.46, 34.09, 26.38, 24.12, 29.85, 31.16, 28.58, 31.88, 26.86, 32.79, 27.23 |
 | 29.38 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | 29.16, 28.87, 24.84, 29.45, 30.16, 35.66, 32.35, 26.51, 29.43, 33.20, 29.66, 24.97 |
 | 29.56 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) | 30.58, 28.51, 27.71, 34.19, 30.87, 34.05, 28.41, 27.81, 29.05, 27.74, 28.68, 29.85 |
-| 29.75 | [CJ Garon](https://www.worldcubeassociation.org/persons/2026GARO01) | 28.03, 29.23, 27.02, 33.20, 26.36, 35.44, DNF, 28.27, 29.46, 34.09, 26.38, 24.12 |
 | 29.83 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | 29.11, 36.64, 32.07, 31.61, 30.65, 30.45, 27.89, 27.66, 28.08, 30.26, 30.54, 26.84 |
 | 30.10 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) | 26.14, 26.00, 30.26, 26.47, 32.81, 28.57, 28.91, 32.00, 31.18, 32.60, 34.59, 32.08 |
 
@@ -71,7 +71,7 @@
 | 1:18.60 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | 1:10.01, 1:14.47, 1:14.24, 1:15.14, 1:19.91, 1:16.83, 1:28.47, 1:24.90, 1:17.95, 1:24.88, 1:18.64, 1:19.05 |
 | 1:30.71 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | 1:21.37, 1:32.62, 1:28.15, 1:30.60, 1:49.48, 1:25.12, 1:33.49, 1:31.25, 1:29.43, 1:29.24, 1:35.88, 1:31.36 |
 | 1:34.46 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | 1:27.51, 1:34.85, 1:32.69, 1:36.18, 1:31.57, 1:37.03, 1:32.66, 1:41.56, 1:33.04, 1:38.44, 1:35.21, 1:32.90 |
-| 1:35.08 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | 1:34.80, 1:44.60, 1:27.02, 1:29.92, 1:34.22, 1:37.36, 1:40.41, 1:37.94, 1:35.49, 1:44.21, 1:28.64, 1:27.85 |
+| 1:35.02 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | 1:24.92, 1:31.31, 1:45.29, 1:33.47, 1:40.34, 1:34.83, 1:33.68, 1:32.97, 1:32.94, 1:34.90, 1:51.56, 1:30.51 |
 | 1:38.73 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | 1:48.27, 1:34.32, 1:45.74, 1:45.74, 1:32.46, 1:41.63, 1:31.72, 1:41.77, 1:38.06, 1:33.57, 1:38.26, 1:35.73 |
 | 1:39.71 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | 1:36.89, 1:39.43, 1:32.71, 1:37.98, 1:39.98, 1:36.11, 2:04.36, 1:45.18, 1:47.70, 1:34.39, 1:40.51, 1:38.94 |
 | 1:42.67 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | 1:44.97, 1:47.89, 1:38.35, 1:53.89, 1:38.01, 1:39.31, 1:49.08, 1:36.12, 1:46.96, 1:37.44, 1:48.60, 1:33.45 |
@@ -85,7 +85,7 @@
 | ---: | :--- | :--- |
 | 1:58.36 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | 2:05.13, 1:57.67, 1:58.73, 1:59.27, 1:49.23, 1:55.44, 1:46.31, 1:59.71, 1:58.78, 2:16.73, 1:58.48, 2:01.14 |
 | 2:13.60 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | 2:06.58, 2:02.74, 2:14.68, 2:18.08, 2:25.35, 2:23.59, 2:09.48, 2:42.63, 2:01.82, 2:08.32, 2:13.59, 2:13.63 |
-| 2:22.99 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | 2:18.38, 2:28.28, 2:30.92, 2:50.38, 2:28.98, 2:30.23, 2:32.22, 2:19.22, 2:15.38, 2:16.34, 2:08.41, 2:09.96 |
+| 2:16.16 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | 2:15.38, 2:16.34, 2:08.41, 2:09.96, 2:27.40, 2:04.67, 2:27.98, 2:25.53, 1:59.21, 2:27.39, 2:07.43, 2:19.04 |
 | 2:24.21 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | 2:20.24, 2:20.85, 2:17.91, 2:26.81, 2:37.43, 2:30.17, 2:25.84, 2:22.99, 2:16.78, 2:41.40, 2:21.17, 2:18.65 |
 | 2:25.48 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | 2:27.70, 2:31.25, 2:27.49, 2:28.41, 2:27.39, 2:32.82, 2:23.25, 2:24.57, 2:23.27, 2:15.99, 2:22.63, 2:18.88 |
 | 2:30.50 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | 2:21.18, 2:18.46, 2:43.60, 2:26.69, 2:29.41, 2:17.40, 2:36.63, 2:33.93, 2:20.79, 2:46.45, 2:34.33, 2:40.01 |
