@@ -1,13 +1,13 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
-| 170 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
+| 171 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 80 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) |
-| 74 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
+| 75 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 65 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) |
 | 62 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) |
 | 54 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
@@ -22,7 +22,7 @@
 | 39 | [Kirby Jay Caragan](https://www.worldcubeassociation.org/persons/2017CARA04) |
 | 36 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 35 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) |
-| 34 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 35 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 33 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) |
 | 32 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) |
 | 30 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |

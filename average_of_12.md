@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Rubik's Cube
@@ -160,8 +160,8 @@
 | 2.20 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) | 1.70, 1.74, 2.28, 2.72, 1.94, 2.93, 1.56, 1.52, 2.38, 2.34, 4.59, 2.40 |
 | 2.26 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 1.99, 2.62, 2.85, 2.22, 1.86, 2.18, 2.00, DNF, 1.96, 1.53, 2.75, 2.13 |
 | 2.27 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | 2.38, 3.35, 2.56, 1.66, 2.00, 2.68, 2.11, 2.68, 2.69, 2.30, 1.49, 1.68 |
+| 2.55 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 3.84, 2.49, 1.91, 1.98, 3.08, 2.43, 2.55, 2.70, 3.39, 2.51, 1.99, 2.37 |
 | 2.59 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | 2.40, 2.71, 2.95, 2.58, 2.60, 3.15, 2.32, 2.22, 1.18, 2.49, 2.72, 2.86 |
-| 2.59 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 2.05, 1.69, 3.43, 3.30, 3.84, 2.49, 1.91, 1.98, 3.08, 2.43, 2.55, 2.70 |
 | 2.71 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) | 3.08, 3.26, 2.04, 3.78, 2.49, 2.67, 1.74, 2.28, 2.40, 2.55, 5.52, 2.51 |
 | 2.78 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) | 2.61, 2.81, 2.89, 1.83, 3.02, 6.99, 1.95, 3.76, 1.65, 2.81, 2.58, 3.56 |
 | 2.91 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | 3.03, 4.12, 2.49, 2.90, 3.50, 2.27, 2.36, 3.73, 3.76, 2.60, 2.40, 2.33 |

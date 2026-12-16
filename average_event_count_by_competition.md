@@ -1,7 +1,7 @@
 ## Average event count by competition
 
 *Note: In other words, average number of events competitors participated in.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Competition | Average event count | Competitors | Country |
 | :--- | ---: | ---: | :--- |
@@ -77,8 +77,8 @@
 | [Cebu Summer Open 2024](https://www.worldcubeassociation.org/competitions/CebuSummerOpen2024) | 4.70 | 43 | Philippines |
 | [Cebu Open 2017](https://www.worldcubeassociation.org/competitions/CebuOpen2017) | 4.69 | 59 | Philippines |
 | [Philippines Open 2009](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2009) | 4.67 | 58 | Philippines |
-| [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009) | 4.67 | 45 | Philippines |
 | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009) | 4.67 | 36 | Philippines |
+| [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009) | 4.67 | 45 | Philippines |
 | [Visayas Championship 2017](https://www.worldcubeassociation.org/competitions/VisayasChampionship2017) | 4.66 | 74 | Philippines |
 | [South Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2026) | 4.66 | 93 | Philippines |
 | [Luisita Speedcubing Open 2018](https://www.worldcubeassociation.org/competitions/LuisitaSpeedcubingOpen2018) | 4.66 | 29 | Philippines |

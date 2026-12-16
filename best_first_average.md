@@ -1,7 +1,7 @@
 ## Best first average
 
 *Note: In other words, it's the best average done when participating for the first time in the given event.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Rubik's Cube
@@ -17,7 +17,7 @@
 | 9.28 | [Gavriel Johann Arcilla](https://www.worldcubeassociation.org/persons/2023ARCI02) |
 | 9.29 | [Stacy Nicole Viray Mabalot](https://www.worldcubeassociation.org/persons/2023MABA01) |
 | 9.33 | [Rensie B. Casacop](https://www.worldcubeassociation.org/persons/2026CASA09) |
-| 9.45 | [Lanz Noa A. Bernaldo](https://www.worldcubeassociation.org/persons/2025BERN04) |
+| 9.38 | [King Yvo Ballos](https://www.worldcubeassociation.org/persons/2026BALL06) |
 
 ### 2x2x2 Cube
 
@@ -149,10 +149,10 @@
 | 58.47 | [Ralph Justine Villarico](https://www.worldcubeassociation.org/persons/2023VILL12) |
 | 58.68 | [Armax Zander Guevara](https://www.worldcubeassociation.org/persons/2023GUEV06) |
 | 1:00.77 | [Caleb Flaviano](https://www.worldcubeassociation.org/persons/2022FLAV01) |
+| 1:02.10 | [Elijandre Calara Emnil](https://www.worldcubeassociation.org/persons/2026EMNI01) |
 | 1:02.51 | [Crysky Ralph R. Sapitula](https://www.worldcubeassociation.org/persons/2024SAPI01) |
 | 1:03.70 | [Lundrin Achas](https://www.worldcubeassociation.org/persons/2018ACHA01) |
 | 1:04.09 | [Kiefer Hernandez](https://www.worldcubeassociation.org/persons/2024HERN14) |
-| 1:05.20 | [Christian Anthony B. Cubio](https://www.worldcubeassociation.org/persons/2024CUBI01) |
 
 ### Pyraminx
 
@@ -163,8 +163,8 @@
 | 5.20 | [Victor Villa](https://www.worldcubeassociation.org/persons/2018VILL10) |
 | 5.55 | [Ross Anthony Dizon Javier](https://www.worldcubeassociation.org/persons/2023JAVI01) |
 | 5.74 | [Zaniel Timothy Durin](https://www.worldcubeassociation.org/persons/2023DURI03) |
-| 5.86 | [Sean Gomez Narral](https://www.worldcubeassociation.org/persons/2026NARR02) |
 | 5.86 | [Francesca Sofia Francisco](https://www.worldcubeassociation.org/persons/2023FRAN31) |
+| 5.86 | [Sean Gomez Narral](https://www.worldcubeassociation.org/persons/2026NARR02) |
 | 5.89 | [Franklin Tober James Dulay](https://www.worldcubeassociation.org/persons/2017DULA01) |
 | 5.94 | [Emanuel Capule](https://www.worldcubeassociation.org/persons/2017CAPU01) |
 | 5.97 | [Jhian Francis Padron](https://www.worldcubeassociation.org/persons/2019PADR02) |

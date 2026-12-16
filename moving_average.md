@@ -7,7 +7,7 @@
       Here we use α = 0.8, meaning that the average emphasizes last ~5 results
       (weight of results older than 5 is around 1/3 in total and decreases quickly for particular results).
       People with less than 5 averages are ignored (as there's not much data to base on).*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Rubik's Cube
@@ -17,20 +17,20 @@
 | 5.75 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) |
 | 6.16 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) |
 | 6.36 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) |
-| 6.37 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 6.39 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) |
+| 6.44 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 6.59 | [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) |
 | 6.76 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) |
 | 7.22 | [Dylan Yosef O. Valenzuela](https://www.worldcubeassociation.org/persons/2023VALE37) |
 | 7.28 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
-| 7.47 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 7.76 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) |
 | 7.80 | [Kherwin Jay Caluya](https://www.worldcubeassociation.org/persons/2025CALU02) |
 | 7.84 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) |
 | 7.86 | [Alexander Rey C. Alejandro](https://www.worldcubeassociation.org/persons/2025ALEJ01) |
-| 7.89 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) |
 | 7.89 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
+| 7.89 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) |
 | 7.96 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
+| 7.98 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 7.98 | [Francis Ezekiel Fernandez](https://www.worldcubeassociation.org/persons/2025FERN03) |
 | 8.05 | [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) |
 | 8.06 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) |
@@ -44,26 +44,26 @@
 | 8.26 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
 | 8.26 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) |
 | 8.27 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
-| 8.37 | [John Michael Chua](https://www.worldcubeassociation.org/persons/2022CHUA03) |
 | 8.43 | [CJ Garon](https://www.worldcubeassociation.org/persons/2026GARO01) |
 | 8.43 | [Sean Zowie Cuaresma](https://www.worldcubeassociation.org/persons/2018CUAR02) |
 | 8.43 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) |
 | 8.51 | [Dwight Anthonie R. Mactal](https://www.worldcubeassociation.org/persons/2023MACT01) |
 | 8.57 | [Khayll Paolo Sandukan](https://www.worldcubeassociation.org/persons/2018SAND07) |
 | 8.57 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) |
-| 8.57 | [Xavier De Vera](https://www.worldcubeassociation.org/persons/2018VERA06) |
 | 8.61 | [Jan Martin Villostas](https://www.worldcubeassociation.org/persons/2017VILL03) |
 | 8.67 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) |
 | 8.69 | [Phil Patrick F. Isidro](https://www.worldcubeassociation.org/persons/2016ISID01) |
 | 8.71 | [Jaybee Montecillo](https://www.worldcubeassociation.org/persons/2016MONT09) |
+| 8.72 | [John Michael Chua](https://www.worldcubeassociation.org/persons/2022CHUA03) |
 | 8.73 | [Ken Erick A. Caceres](https://www.worldcubeassociation.org/persons/2024CACE05) |
 | 8.74 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 8.77 | [Mark Luigi Huyaban](https://www.worldcubeassociation.org/persons/2016HUYA02) |
 | 8.78 | [Justine Aaron Villostas](https://www.worldcubeassociation.org/persons/2017VILL04) |
-| 8.80 | [Enna Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
 | 8.80 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
+| 8.80 | [Enna Gabriel Domingo](https://www.worldcubeassociation.org/persons/2024DOMI03) |
 | 8.81 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) |
 | 8.82 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) |
+| 8.85 | [Caleb Valenzuela](https://www.worldcubeassociation.org/persons/2022VALE15) |
 
 ### 2x2x2 Cube
 
@@ -71,11 +71,11 @@
 | ---: | :--- |
 | 1.55 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) |
 | 1.92 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) |
-| 1.96 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) |
-| 2.04 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 1.95 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) |
+| 2.02 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 2.04 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
+| 2.11 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 2.21 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) |
-| 2.23 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 2.30 | [Khayll Paolo Sandukan](https://www.worldcubeassociation.org/persons/2018SAND07) |
 | 2.38 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) |
 | 2.52 | [Gabriel Gaza](https://www.worldcubeassociation.org/persons/2017GAZA01) |
@@ -83,20 +83,20 @@
 | 2.73 | [Caleb Valenzuela](https://www.worldcubeassociation.org/persons/2022VALE15) |
 | 2.76 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
 | 2.78 | [Luke Dawson Chik](https://www.worldcubeassociation.org/persons/2024CHIK02) |
-| 2.85 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) |
 | 2.85 | [Ralph Danielle P. Amparo](https://www.worldcubeassociation.org/persons/2017AMPA03) |
+| 2.85 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) |
 | 2.86 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) |
 | 2.89 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 2.92 | [Aaron Josh C. Wong](https://www.worldcubeassociation.org/persons/2023WONG11) |
 | 2.94 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
 | 2.95 | [John Hermiel Catacutan](https://www.worldcubeassociation.org/persons/2023CATA04) |
-| 2.96 | [Sebastian Silva](https://www.worldcubeassociation.org/persons/2022SILV18) |
 | 2.96 | [Jamila Raine C. Espiritu](https://www.worldcubeassociation.org/persons/2018ESPI05) |
+| 2.96 | [Sebastian Silva](https://www.worldcubeassociation.org/persons/2022SILV18) |
 | 2.97 | [Mahonri Mradz Toledo](https://www.worldcubeassociation.org/persons/2024TOLE12) |
 | 2.97 | [Bearwin Jairus Jovellanos Cruz](https://www.worldcubeassociation.org/persons/2019CRUZ03) |
 | 3.01 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) |
-| 3.03 | [Jan Martin Villostas](https://www.worldcubeassociation.org/persons/2017VILL03) |
 | 3.03 | [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) |
+| 3.03 | [Jan Martin Villostas](https://www.worldcubeassociation.org/persons/2017VILL03) |
 | 3.04 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) |
 | 3.09 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) |
 | 3.10 | [Genesis Vertudez](https://www.worldcubeassociation.org/persons/2014VERT01) |
@@ -107,9 +107,9 @@
 | 3.24 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) |
 | 3.29 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) |
 | 3.30 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
+| 3.30 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 3.34 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) |
 | 3.36 | [Lester Doyugan Jr.](https://www.worldcubeassociation.org/persons/2015DOYU01) |
-| 3.36 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 3.42 | [Phil Patrick F. Isidro](https://www.worldcubeassociation.org/persons/2016ISID01) |
 | 3.44 | [Robstark Aldrei Ensomo](https://www.worldcubeassociation.org/persons/2024ENSO01) |
 | 3.45 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
@@ -117,8 +117,8 @@
 | 3.47 | [France Bautista](https://www.worldcubeassociation.org/persons/2018BAUT02) |
 | 3.53 | [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) |
 | 3.58 | [Skyeler Calaguas Valdez](https://www.worldcubeassociation.org/persons/2024VALD02) |
-| 3.58 | [Earl Joven Suyo](https://www.worldcubeassociation.org/persons/2019SUYO01) |
 | 3.58 | [Angelo Lenard Herrera](https://www.worldcubeassociation.org/persons/2022HERE03) |
+| 3.58 | [Earl Joven Suyo](https://www.worldcubeassociation.org/persons/2019SUYO01) |
 
 ### 4x4x4 Cube
 
@@ -184,7 +184,7 @@
 | 51.82 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) |
 | 53.63 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) |
 | 53.74 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
-| 54.81 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
+| 54.93 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 55.07 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) |
 | 56.72 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 56.81 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
@@ -198,7 +198,7 @@
 | 1:00.79 | [Jhon Leinard M. Agcaoili](https://www.worldcubeassociation.org/persons/2023AGCA01) |
 | 1:01.34 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) |
 | 1:01.42 | [Nevign Angelique Besas](https://www.worldcubeassociation.org/persons/2018BESA02) |
-| 1:01.54 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
+| 1:01.56 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 1:02.16 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
 | 1:02.20 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) |
 | 1:03.50 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
@@ -226,9 +226,9 @@
 | 1:11.01 | [Giovanni Sy](https://www.worldcubeassociation.org/persons/2015SYGI01) |
 | 1:11.57 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) |
 | 1:12.21 | [Kiefer Hernandez](https://www.worldcubeassociation.org/persons/2024HERN14) |
+| 1:12.24 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 1:12.55 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) |
-| 1:12.83 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
-| 1:13.02 | [Jan Martin Villostas](https://www.worldcubeassociation.org/persons/2017VILL03) |
+| 1:12.61 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
 
 ### 6x6x6 Cube
 
@@ -295,15 +295,15 @@
 | 2:28.75 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) |
 | 2:30.96 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) |
 | 2:35.29 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) |
-| 2:46.23 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
+| 2:47.00 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 2:50.57 | [Cairon Sumadchat](https://www.worldcubeassociation.org/persons/2017SUMA03) |
-| 2:54.68 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
+| 2:54.06 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
 | 2:54.73 | [Albert Philip Bulao](https://www.worldcubeassociation.org/persons/2015BULA02) |
 | 2:56.95 | [Nevign Angelique Besas](https://www.worldcubeassociation.org/persons/2018BESA02) |
 | 2:57.15 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 2:57.61 | [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) |
 | 2:59.58 | [Ace Djun T. Aguirre Jr.](https://www.worldcubeassociation.org/persons/2016JRAC01) |
-| 3:01.90 | [Cel Adriane Lalo](https://www.worldcubeassociation.org/persons/2012LALO01) |
+| 3:00.94 | [Cel Adriane Lalo](https://www.worldcubeassociation.org/persons/2012LALO01) |
 | 3:02.00 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
 | 3:04.56 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) |
 | 3:04.97 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
@@ -311,13 +311,13 @@
 | 3:10.44 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) |
 | 3:12.26 | [Mark Aeron Santos](https://www.worldcubeassociation.org/persons/2017SANT67) |
 | 3:13.60 | [Stephen Christopher Suba](https://www.worldcubeassociation.org/persons/2014SUBA02) |
-| 3:16.09 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 3:14.03 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 3:17.95 | [Fergus Matthew Austria](https://www.worldcubeassociation.org/persons/2022AUST03) |
 | 3:18.69 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 3:19.42 | [Nathaniel Ortega](https://www.worldcubeassociation.org/persons/2015ORTE02) |
 | 3:19.73 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) |
 | 3:24.70 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) |
-| 3:27.03 | [Smrz Dancel](https://www.worldcubeassociation.org/persons/2015DANC02) |
+| 3:29.16 | [Smrz Dancel](https://www.worldcubeassociation.org/persons/2015DANC02) |
 | 3:33.81 | [Clyde Dencer Tutor](https://www.worldcubeassociation.org/persons/2016TUTO01) |
 | 3:36.31 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) |
 | 3:37.31 | [Carlos Joseph Ong](https://www.worldcubeassociation.org/persons/2023ONGC01) |
@@ -370,8 +370,8 @@
 | 11.61 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) |
 | 11.71 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
 | 11.83 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) |
-| 12.20 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) |
 | 12.20 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) |
+| 12.20 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) |
 | 12.81 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 12.96 | [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) |
 | 13.07 | [Alexander Rey C. Alejandro](https://www.worldcubeassociation.org/persons/2025ALEJ01) |
@@ -392,8 +392,8 @@
 | 15.25 | [Renz Alexander Lumban](https://www.worldcubeassociation.org/persons/2012LUMB01) |
 | 15.41 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) |
 | 15.45 | [Carl Ashley Cortes](https://www.worldcubeassociation.org/persons/2018CORT04) |
-| 15.48 | [Kherwin Jay Caluya](https://www.worldcubeassociation.org/persons/2025CALU02) |
 | 15.48 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) |
+| 15.48 | [Kherwin Jay Caluya](https://www.worldcubeassociation.org/persons/2025CALU02) |
 | 15.55 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 15.63 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) |
 | 15.67 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
@@ -425,7 +425,7 @@
 | 48.04 | [Enika Aubrey Maninang](https://www.worldcubeassociation.org/persons/2017MANI04) |
 | 49.00 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 49.08 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) |
-| 50.89 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
+| 50.30 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 51.68 | [Julian Miguel Bata](https://www.worldcubeassociation.org/persons/2017BATA02) |
 | 52.31 | [Karl Martin Montealto](https://www.worldcubeassociation.org/persons/2023MONT11) |
 | 52.73 | [Ace Djun T. Aguirre Jr.](https://www.worldcubeassociation.org/persons/2016JRAC01) |
@@ -447,14 +447,14 @@
 | 58.36 | [Sean Zowie Cuaresma](https://www.worldcubeassociation.org/persons/2018CUAR02) |
 | 58.97 | [Daryl Aliben](https://www.worldcubeassociation.org/persons/2017ALIB02) |
 | 59.14 | [Denmark Sonn E. Taneo](https://www.worldcubeassociation.org/persons/2016TANE02) |
+| 1:00.87 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
+| 1:01.16 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 1:01.33 | [Kenneth Carlos](https://www.worldcubeassociation.org/persons/2016CARL11) |
 | 1:01.55 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
-| 1:01.97 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 1:02.48 | [Dominic Hutalla](https://www.worldcubeassociation.org/persons/2024HUTA01) |
 | 1:03.03 | [Nevign Angelique Besas](https://www.worldcubeassociation.org/persons/2018BESA02) |
 | 1:03.25 | [Jhon Miller Sumatra](https://www.worldcubeassociation.org/persons/2023SUMA02) |
 | 1:03.39 | [Ralph Justine Villarico](https://www.worldcubeassociation.org/persons/2023VILL12) |
-| 1:03.44 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 1:03.81 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) |
 | 1:03.99 | [Alyssa Belle Yu](https://www.worldcubeassociation.org/persons/2016YUAL01) |
 | 1:04.44 | [Kherwin Jay Caluya](https://www.worldcubeassociation.org/persons/2025CALU02) |
@@ -474,10 +474,10 @@
 | ---: | :--- |
 | 2.58 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
 | 2.62 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) |
-| 2.65 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) |
 | 2.67 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) |
 | 2.81 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) |
-| 3.02 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 2.82 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) |
+| 3.08 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 3.13 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) |
 | 3.38 | [Craig Luke Jimeno](https://www.worldcubeassociation.org/persons/2017JIME15) |
 | 3.53 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
@@ -489,7 +489,7 @@
 | 4.03 | [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) |
 | 4.22 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) |
 | 4.29 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) |
-| 4.31 | [Nikolai Harvey Sy Zipagan](https://www.worldcubeassociation.org/persons/2017ZIPA01) |
+| 4.33 | [Nikolai Harvey Sy Zipagan](https://www.worldcubeassociation.org/persons/2017ZIPA01) |
 | 4.36 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) |
 | 4.36 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) |
 | 4.37 | [Keith Liam H. Rasco](https://www.worldcubeassociation.org/persons/2022RASC01) |
@@ -508,12 +508,12 @@
 | 4.91 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
 | 4.95 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) |
 | 5.03 | [Junrho Pauchano](https://www.worldcubeassociation.org/persons/2018PAUC01) |
-| 5.08 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) |
 | 5.08 | [Jayden Allen T. Dee](https://www.worldcubeassociation.org/persons/2022DEEJ01) |
+| 5.08 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) |
 | 5.12 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) |
-| 5.22 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
-| 5.26 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
+| 5.18 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 5.29 | [Michael Angelo Zafra](https://www.worldcubeassociation.org/persons/2008ZAFR01) |
+| 5.34 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 5.39 | [John Brix Acero](https://www.worldcubeassociation.org/persons/2016ACER01) |
 | 5.44 | [Cyrez Ronquillo](https://www.worldcubeassociation.org/persons/2013RONQ01) |
 | 5.47 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) |
@@ -587,14 +587,14 @@
 | 3.70 | [Alfonso Gabriel Gavan](https://www.worldcubeassociation.org/persons/2024GAVA01) |
 | 3.73 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) |
 | 3.74 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) |
-| 3.86 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 3.82 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 3.96 | [Kenneth Carlos](https://www.worldcubeassociation.org/persons/2016CARL11) |
 | 4.08 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) |
 | 4.19 | [Inna Perez](https://www.worldcubeassociation.org/persons/2024PERE03) |
 | 4.32 | [Dylan Arteims N. Fernandez](https://www.worldcubeassociation.org/persons/2022FERN27) |
 | 4.44 | [Aaron Josh C. Wong](https://www.worldcubeassociation.org/persons/2023WONG11) |
-| 4.45 | [Cielo Beatriz P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL03) |
 | 4.45 | [Ayra Aiesha N. Negrillo](https://www.worldcubeassociation.org/persons/2019NEGR02) |
+| 4.45 | [Cielo Beatriz P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL03) |
 | 4.56 | [Elmer Joseph Cutin](https://www.worldcubeassociation.org/persons/2016CUTI01) |
 | 4.69 | [Ace Djun T. Aguirre Jr.](https://www.worldcubeassociation.org/persons/2016JRAC01) |
 | 4.80 | [Kym Vyn Dating](https://www.worldcubeassociation.org/persons/2017DATI01) |
@@ -611,23 +611,23 @@
 | 5.17 | [Jasper Lee Marbella](https://www.worldcubeassociation.org/persons/2016MARB01) |
 | 5.21 | [Cyrez Ronquillo](https://www.worldcubeassociation.org/persons/2013RONQ01) |
 | 5.23 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
+| 5.31 | [Lawrence Benedict N. Sison](https://www.worldcubeassociation.org/persons/2024SISO01) |
 | 5.40 | [Alejandro Jonela III](https://www.worldcubeassociation.org/persons/2017JONE09) |
 | 5.45 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
-| 5.48 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 5.55 | [Jhazmine Lacsamana](https://www.worldcubeassociation.org/persons/2024LACS01) |
-| 5.56 | [Lawrence Benedict N. Sison](https://www.worldcubeassociation.org/persons/2024SISO01) |
+| 5.55 | [Carl Angelo Araya](https://www.worldcubeassociation.org/persons/2025ARAY02) |
+| 5.59 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 5.72 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) |
-| 5.76 | [Hiroyuki Iriyama](https://www.worldcubeassociation.org/persons/2018IRIY01) |
 | 5.76 | [Simon Peter Reyes](https://www.worldcubeassociation.org/persons/2018REYE05) |
+| 5.76 | [Hiroyuki Iriyama](https://www.worldcubeassociation.org/persons/2018IRIY01) |
 | 5.82 | [Briley C. Fandiñola](https://www.worldcubeassociation.org/persons/2023FAND03) |
 | 5.88 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) |
 | 5.89 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) |
 | 5.91 | [Savion Romeo Matula](https://www.worldcubeassociation.org/persons/2019MATU03) |
 | 5.95 | [France Bautista](https://www.worldcubeassociation.org/persons/2018BAUT02) |
-| 5.97 | [Carl Angelo Araya](https://www.worldcubeassociation.org/persons/2025ARAY02) |
 | 6.01 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) |
-| 6.03 | [Cedric Julius Lim](https://www.worldcubeassociation.org/persons/2018LIMC01) |
 | 6.03 | [Sean Zowie Cuaresma](https://www.worldcubeassociation.org/persons/2018CUAR02) |
+| 6.03 | [Cedric Julius Lim](https://www.worldcubeassociation.org/persons/2018LIMC01) |
 | 6.07 | [Karl Sebastien Haw](https://www.worldcubeassociation.org/persons/2023HAWK03) |
 | 6.12 | [Bella Shanell Clementir Frial](https://www.worldcubeassociation.org/persons/2023FRIA01) |
 | 6.15 | [Leigh Anne Nijel Guibani](https://www.worldcubeassociation.org/persons/2018GUIB01) |

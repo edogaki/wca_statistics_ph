@@ -1,6 +1,6 @@
 ## Most visited countries
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Countries | Person |
 | ---: | :--- |
@@ -48,17 +48,17 @@
 | 3 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) |
 | 3 | [Bran Misashi Ornido](https://www.worldcubeassociation.org/persons/2022ORNI01) |
 | 3 | [Iñigo Zachary Enrile](https://www.worldcubeassociation.org/persons/2022ENRI05) |
-| 3 | [Lorin Jaia De Castro](https://www.worldcubeassociation.org/persons/2025CAST02) |
 | 3 | [Lyron Joshua De Castro](https://www.worldcubeassociation.org/persons/2024CAST99) |
-| 2 | [William Jacob Tacusalme](https://www.worldcubeassociation.org/persons/2025TACU01) |
-| 2 | [Gabrielle Timothy Dimaculangan Javier](https://www.worldcubeassociation.org/persons/2025JAVI01) |
-| 2 | [Mateo Domini Lubuguin](https://www.worldcubeassociation.org/persons/2025LUBU01) |
-| 2 | [Francis Ezekiel Fernandez](https://www.worldcubeassociation.org/persons/2025FERN03) |
-| 2 | [Brent Balce](https://www.worldcubeassociation.org/persons/2024BALC02) |
+| 3 | [Lorin Jaia De Castro](https://www.worldcubeassociation.org/persons/2025CAST02) |
 | 2 | [Aadhi Ishrael G. Gurav](https://www.worldcubeassociation.org/persons/2025GURA03) |
 | 2 | [Manu Banawan](https://www.worldcubeassociation.org/persons/2026BANA03) |
 | 2 | [Zeus Kian N. Fajardo](https://www.worldcubeassociation.org/persons/2026FAJA01) |
+| 2 | [William Jacob Tacusalme](https://www.worldcubeassociation.org/persons/2025TACU01) |
 | 2 | [Ram Travis Gabriel Nicdao Guerrero](https://www.worldcubeassociation.org/persons/2025GUER07) |
+| 2 | [Gabrielle Timothy Dimaculangan Javier](https://www.worldcubeassociation.org/persons/2025JAVI01) |
+| 2 | [Brent Balce](https://www.worldcubeassociation.org/persons/2024BALC02) |
+| 2 | [Francis Ezekiel Fernandez](https://www.worldcubeassociation.org/persons/2025FERN03) |
+| 2 | [Mateo Domini Lubuguin](https://www.worldcubeassociation.org/persons/2025LUBU01) |
 | 2 | [Cody Lorenzo Francisco](https://www.worldcubeassociation.org/persons/2024FRAN31) |
 | 2 | [Zia Dizon](https://www.worldcubeassociation.org/persons/2025DIZO01) |
 | 2 | [Edwin D. Montenegro Jr.](https://www.worldcubeassociation.org/persons/2024JRED01) |

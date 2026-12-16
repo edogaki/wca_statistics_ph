@@ -1,7 +1,7 @@
 ## Most competitions before winning
 
 *Note: Only those competitions count, which held the given event.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Rubik's Cube
@@ -209,8 +209,8 @@
 | 11 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | [Side Fest in Smile City 2023](https://www.worldcubeassociation.org/competitions/SideFestinSmileCity2023) |
 | 11 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Algorithms in Antipolo 2023](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipolo2023) |
 | 10 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026) |
-| 10 | [Lorenzo Franco Kasilag](https://www.worldcubeassociation.org/persons/2016KASI01) | [CaMaNaVa Open 2018](https://www.worldcubeassociation.org/competitions/CaMaNaVaOpen2018) |
 | 10 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | [Philippine Championship 2019](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2019) |
+| 10 | [Lorenzo Franco Kasilag](https://www.worldcubeassociation.org/persons/2016KASI01) | [CaMaNaVa Open 2018](https://www.worldcubeassociation.org/competitions/CaMaNaVaOpen2018) |
 | 7 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | [Kyub sa Hapon Masskara 2024](https://www.worldcubeassociation.org/competitions/KyubsaHaponMasskara2024) |
 | 6 | [John Paul Custodio](https://www.worldcubeassociation.org/persons/2008CUST01) | [Baguio City Open 2015](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2015) |
 

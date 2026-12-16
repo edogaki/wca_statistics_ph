@@ -1,12 +1,12 @@
 ## Most finals
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Finals | Person |
 | ---: | :--- |
-| 1386 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
-| 750 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
-| 732 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
+| 1392 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
+| 755 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
+| 739 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 649 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) |
 | 587 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) |
 | 538 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) |
@@ -15,7 +15,7 @@
 | 436 | [Kirby Jay Caragan](https://www.worldcubeassociation.org/persons/2017CARA04) |
 | 412 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) |
 | 408 | [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) |
-| 395 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 402 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 388 | [Ace Djun T. Aguirre Jr.](https://www.worldcubeassociation.org/persons/2016JRAC01) |
 | 383 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) |
 | 375 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) |
@@ -38,8 +38,8 @@
 | 269 | [Nicole Jnus Macalalad](https://www.worldcubeassociation.org/persons/2018MACA02) |
 | 269 | [John Paul Custodio](https://www.worldcubeassociation.org/persons/2008CUST01) |
 | 262 | [Kenneth Carlos](https://www.worldcubeassociation.org/persons/2016CARL11) |
+| 247 | [Cel Adriane Lalo](https://www.worldcubeassociation.org/persons/2012LALO01) |
 | 244 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
-| 243 | [Cel Adriane Lalo](https://www.worldcubeassociation.org/persons/2012LALO01) |
 | 242 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) |
 | 237 | [Michael Angelo Zafra](https://www.worldcubeassociation.org/persons/2008ZAFR01) |
 | 231 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) |
@@ -49,11 +49,11 @@
 | 224 | [Gabriel Angelo V. Hilado](https://www.worldcubeassociation.org/persons/2022HILA02) |
 | 221 | [Savion Romeo Matula](https://www.worldcubeassociation.org/persons/2019MATU03) |
 | 215 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) |
-| 210 | [Moses Elijah San Pascual](https://www.worldcubeassociation.org/persons/2012PASC01) |
 | 210 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) |
+| 210 | [Moses Elijah San Pascual](https://www.worldcubeassociation.org/persons/2012PASC01) |
 | 209 | [Earl Bien D. Celestino](https://www.worldcubeassociation.org/persons/2019CELE01) |
+| 199 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) |
 | 196 | [Jasper Lee Marbella](https://www.worldcubeassociation.org/persons/2016MARB01) |
-| 195 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) |
 | 192 | [Ethan Francis Jagonio](https://www.worldcubeassociation.org/persons/2022JAGO03) |
 | 188 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) |
 | 181 | [Justin Andrew Dee](https://www.worldcubeassociation.org/persons/2015DEEJ02) |
@@ -74,29 +74,29 @@
 | 148 | [Carlo Nicolai Abana](https://www.worldcubeassociation.org/persons/2008ABAN01) |
 | 145 | [Giovanni Sy](https://www.worldcubeassociation.org/persons/2015SYGI01) |
 | 145 | [Alexis Margaret Magtibay](https://www.worldcubeassociation.org/persons/2016MAGT01) |
-| 145 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) |
 | 145 | [Juan Miguel C. Manalo](https://www.worldcubeassociation.org/persons/2024MANA05) |
+| 145 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) |
 | 144 | [Marvin Llaneta](https://www.worldcubeassociation.org/persons/2009LLAN01) |
-| 142 | [Xavier De Vera](https://www.worldcubeassociation.org/persons/2018VERA06) |
+| 143 | [Xavier De Vera](https://www.worldcubeassociation.org/persons/2018VERA06) |
 | 140 | [Nicole Santos](https://www.worldcubeassociation.org/persons/2023SANT45) |
 | 139 | [Anne Gwyneth P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL02) |
-| 138 | [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) |
 | 138 | [Cielo Beatriz P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL03) |
+| 138 | [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) |
 | 134 | [Edrian Oralde Tepait](https://www.worldcubeassociation.org/persons/2012TEPA01) |
-| 132 | [Gibran Kwan](https://www.worldcubeassociation.org/persons/2019KWAN01) |
+| 134 | [Gibran Kwan](https://www.worldcubeassociation.org/persons/2019KWAN01) |
+| 133 | [Smrz Dancel](https://www.worldcubeassociation.org/persons/2015DANC02) |
 | 132 | [Carlos Joseph Ong](https://www.worldcubeassociation.org/persons/2023ONGC01) |
 | 131 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) |
 | 131 | [Alyssa Belle Yu](https://www.worldcubeassociation.org/persons/2016YUAL01) |
-| 129 | [Ethan Gabriel R. Lao](https://www.worldcubeassociation.org/persons/2016LAOE01) |
-| 129 | [James Benedict Cañares](https://www.worldcubeassociation.org/persons/2007CANA01) |
-| 129 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) |
-| 129 | [Iya Franzene L. Hufancia](https://www.worldcubeassociation.org/persons/2019HUFA01) |
 | 129 | [Justin John Navarro](https://www.worldcubeassociation.org/persons/2016NAVA07) |
-| 128 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
-| 128 | [Smrz Dancel](https://www.worldcubeassociation.org/persons/2015DANC02) |
+| 129 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) |
+| 129 | [James Benedict Cañares](https://www.worldcubeassociation.org/persons/2007CANA01) |
+| 129 | [Iya Franzene L. Hufancia](https://www.worldcubeassociation.org/persons/2019HUFA01) |
+| 129 | [Ethan Gabriel R. Lao](https://www.worldcubeassociation.org/persons/2016LAOE01) |
 | 128 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) |
-| 125 | [Charl Jovan Borromeo](https://www.worldcubeassociation.org/persons/2012BORR01) |
+| 128 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
 | 125 | [Nathaniel Ortega](https://www.worldcubeassociation.org/persons/2015ORTE02) |
+| 125 | [Charl Jovan Borromeo](https://www.worldcubeassociation.org/persons/2012BORR01) |
 | 123 | [Jem Poon](https://www.worldcubeassociation.org/persons/2018POON02) |
 | 122 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) |
 | 121 | [Leigh Anne Nijel Guibani](https://www.worldcubeassociation.org/persons/2018GUIB01) |

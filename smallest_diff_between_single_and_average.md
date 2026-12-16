@@ -1,7 +1,7 @@
 ## Smallest difference between a single and an average
 
 *Note: FMC is ignored because values are integers, thus it's likely to get the same single and average.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Rubik's Cube
@@ -31,8 +31,8 @@
 | 0.06 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | 2.59 | 2.65 | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026/results/by_person#2017GONZ21) |
 | 0.06 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | 2.94 | 3.00 | [GAN Los Baños Open 2026](https://www.worldcubeassociation.org/competitions/LosBanosSpeedcubingOpen2026/results/by_person#2015YOSH01) |
 | 0.06 | [Eillon Amancio](https://www.worldcubeassociation.org/persons/2017AMAN02) | 4.27 | 4.33 | [Visayas Championship 2019](https://www.worldcubeassociation.org/competitions/VisayasChampionship2019/results/by_person#2017AMAN02) |
+| 0.07 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 1.54 | 1.61 | [Caloocan Cube Open I 2026](https://www.worldcubeassociation.org/competitions/CaloocanCubeOpenI2026/results/by_person#2017WONG01) |
 | 0.07 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 2.58 | 2.65 | [Luzon Championship 2019](https://www.worldcubeassociation.org/competitions/LuzonChampionship2019/results/by_person#2010VILL03) |
-| 0.07 | [Ramon Antonio Simon Valdestamon](https://www.worldcubeassociation.org/persons/2014VALD02) | 4.36 | 4.43 | [Imus Speedcubing Open 2024](https://www.worldcubeassociation.org/competitions/ImusSpeedcubingOpen2024/results/by_person#2014VALD02) |
 
 ### 4x4x4 Cube
 

@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Competition
@@ -32,9 +32,9 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **10227** | 10572 |
-| [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **6539** | 6579 |
-| [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **6038** | 6204 |
+| [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **10265** | 10610 |
+| [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **6572** | 6612 |
+| [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **6078** | 6245 |
 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **5042** | 5142 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **4546** | 4614 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **4501** | 4633 |
@@ -42,7 +42,7 @@
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **3729** | 3778 |
 | [John Edison Ubaldo (ᜇ᜔ᜌᜓ︀ᜈ᜔ ᜁᜇᜒᜐᜓ︀ᜈ᜔ ᜂᜊᜎ᜔ᜇᜓ︀)](https://www.worldcubeassociation.org/persons/2010UBAL01) | **3500** | 3789 |
 | [Kirby Jay Caragan](https://www.worldcubeassociation.org/persons/2017CARA04) | **3315** | 3438 |
-| [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | **3160** | 3228 |
+| [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | **3203** | 3271 |
 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | **3160** | 3254 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | **3144** | 3238 |
 | [Ace Djun T. Aguirre Jr.](https://www.worldcubeassociation.org/persons/2016JRAC01) | **3035** | 3088 |
@@ -57,7 +57,7 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Philippines | **539637** | 560110 |
+| Philippines | **541152** | 561662 |
 | United States | **12499** | 12950 |
 | New Zealand | **3349** | 3501 |
 | Singapore | **2755** | 2874 |
@@ -82,7 +82,7 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Asia | **549032** | 569875 |
+| Asia | **550547** | 571427 |
 | North America | **14533** | 15066 |
 | Oceania | **5370** | 5577 |
 | Europe | **1771** | 1835 |
@@ -95,7 +95,7 @@
 | :--- | ---: | ---: |
 | 2024 | **100792** | 104445 |
 | 2025 | **83114** | 86133 |
-| 2026 | **78461** | 81178 |
+| 2026 | **79976** | 82730 |
 | 2023 | **64893** | 67009 |
 | 2017 | **47116** | 49016 |
 | 2018 | **44774** | 46448 |
@@ -118,18 +118,18 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **193629** | 197235 |
-| 2x2x2 Cube | **91908** | 93984 |
-| Pyraminx | **56137** | 57471 |
+| 3x3x3 Cube | **194338** | 197955 |
+| 2x2x2 Cube | **92208** | 94294 |
+| Pyraminx | **56332** | 57671 |
 | 3x3x3 One-Handed | **56008** | 57683 |
 | 4x4x4 Cube | **50896** | 52305 |
-| Skewb | **36307** | 37098 |
-| 5x5x5 Cube | **26707** | 27183 |
+| Skewb | **36434** | 37228 |
+| 5x5x5 Cube | **26804** | 27282 |
 | Clock | **17607** | 20123 |
-| Megaminx | **15149** | 15545 |
+| Megaminx | **15211** | 15612 |
 | Square-1 | **9415** | 9723 |
 | 6x6x6 Cube | **5243** | 5368 |
-| 7x7x7 Cube | **5135** | 5278 |
+| 7x7x7 Cube | **5160** | 5304 |
 | 3x3x3 Blindfolded | **2824** | 7796 |
 | 3x3x3 Fewest Moves | **1311** | 1817 |
 | 3x3x3 With Feet | **1014** | 1101 |
