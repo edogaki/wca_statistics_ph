@@ -1,7 +1,7 @@
 ## Longest competitions path
 
 *Note: Calculated as the sum of direct distance between subsequent competitions.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Person | Distance |
 | :--- | ---: |
@@ -139,6 +139,7 @@
 | [Gibran Kwan](https://www.worldcubeassociation.org/persons/2019KWAN01) | 6 136 km |
 | [Josef Elisha B. Cagbabanua](https://www.worldcubeassociation.org/persons/2022CAGB01) | 5 988 km |
 | [Zion Wyatt Rentillo Catalan](https://www.worldcubeassociation.org/persons/2023CATA11) | 5 886 km |
+| [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | 5 851 km |
 | [Kritzz Nathan Ladera](https://www.worldcubeassociation.org/persons/2022LADE01) | 5 806 km |
 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | 5 717 km |
 | [Savion Romeo Matula](https://www.worldcubeassociation.org/persons/2019MATU03) | 5 677 km |
@@ -151,7 +152,6 @@
 | [Jhazmine Lacsamana](https://www.worldcubeassociation.org/persons/2024LACS01) | 5 297 km |
 | [Zeus Kian N. Fajardo](https://www.worldcubeassociation.org/persons/2026FAJA01) | 5 294 km |
 | [Aadhi Ishrael G. Gurav](https://www.worldcubeassociation.org/persons/2025GURA03) | 5 092 km |
-| [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | 5 091 km |
 | [Ethan Gabriel R. Lao](https://www.worldcubeassociation.org/persons/2016LAOE01) | 5 001 km |
 | [Marcus Garcia](https://www.worldcubeassociation.org/persons/2016GARC40) | 4 837 km |
 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) | 4 824 km |
@@ -189,8 +189,8 @@
 | [Alfonso Gabriel Gavan](https://www.worldcubeassociation.org/persons/2024GAVA01) | 3 057 km |
 | [Earl Bien D. Celestino](https://www.worldcubeassociation.org/persons/2019CELE01) | 2 903 km |
 | [Sebastian Louis E. Madriaga](https://www.worldcubeassociation.org/persons/2024MADR08) | 2 851 km |
-| [Aaron Josh C. Wong](https://www.worldcubeassociation.org/persons/2023WONG11) | 2 848 km |
 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 2 848 km |
+| [Aaron Josh C. Wong](https://www.worldcubeassociation.org/persons/2023WONG11) | 2 848 km |
 | [Iya Franzene L. Hufancia](https://www.worldcubeassociation.org/persons/2019HUFA01) | 2 833 km |
 | [Jasper Lee Marbella](https://www.worldcubeassociation.org/persons/2016MARB01) | 2 811 km |
 | [Franz Gerard Matunding](https://www.worldcubeassociation.org/persons/2016MATU01) | 2 808 km |

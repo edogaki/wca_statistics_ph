@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -8,7 +8,7 @@
 | 50 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) |
 | 39 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) |
 | 38 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
-| 29 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) |
+| 30 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) |
 | 25 | [Rafael Daniella Gabinete](https://www.worldcubeassociation.org/persons/2022GABI01) |
 | 21 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
 | 16 | [Nevign Angelique Besas](https://www.worldcubeassociation.org/persons/2018BESA02) |

@@ -1,6 +1,6 @@
 ## DNF rate by event
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | DNF rate | Event | DNFs | Attempts |
 | ---: | :--- | ---: | ---: |
@@ -14,16 +14,16 @@
 | 12.49 % | Rubik's Clock | 2537 | 20316 |
 | 7.90 % | 3x3x3 With Feet | 87 | 1101 |
 | 5.00 % | Master Magic | 12 | 240 |
-| 3.16 % | Square-1 | 315 | 9978 |
-| 2.90 % | 3x3x3 One-Handed | 1682 | 57999 |
+| 3.15 % | Square-1 | 315 | 9988 |
+| 2.90 % | 3x3x3 One-Handed | 1682 | 58004 |
 | 2.76 % | 7x7x7 Cube | 147 | 5331 |
-| 2.71 % | 4x4x4 Cube | 1426 | 52683 |
-| 2.58 % | Megaminx | 407 | 15766 |
+| 2.71 % | 4x4x4 Cube | 1426 | 52688 |
+| 2.58 % | Megaminx | 407 | 15771 |
 | 2.36 % | 6x6x6 Cube | 128 | 5414 |
-| 2.32 % | Pyraminx | 1348 | 58166 |
-| 2.21 % | 2x2x2 Cube | 2094 | 94859 |
-| 2.12 % | Skewb | 797 | 37519 |
-| 1.83 % | Rubik's Cube | 3643 | 199425 |
+| 2.32 % | Pyraminx | 1348 | 58176 |
+| 2.21 % | 2x2x2 Cube | 2094 | 94869 |
+| 2.12 % | Skewb | 797 | 37529 |
+| 1.83 % | Rubik's Cube | 3643 | 199435 |
 | 1.74 % | 5x5x5 Cube | 479 | 27464 |
 
 
