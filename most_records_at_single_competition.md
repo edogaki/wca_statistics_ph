@@ -1,6 +1,6 @@
 ## Most records at a single competition
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### World
@@ -8,8 +8,8 @@
 | Records | Person | Results |
 | ---: | :--- | :--- |
 | 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Quezon City Open II 2024](https://www.worldcubeassociation.org/competitions/QuezonCityOpenII2024/results/by_person#2017VILL41) |
-| 1 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) | [PNExpress Open 2014](https://www.worldcubeassociation.org/competitions/PangasinanOpen2014/results/by_person#2012AMPO01) |
 | 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Clocked in Quezon City 2024](https://www.worldcubeassociation.org/competitions/ClockedinQuezonCity2024/results/by_person#2017VILL41) |
+| 1 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) | [PNExpress Open 2014](https://www.worldcubeassociation.org/competitions/PangasinanOpen2014/results/by_person#2012AMPO01) |
 | 0 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | [Cebu New Year Open 2026](https://www.worldcubeassociation.org/competitions/CebuNewYearOpen2026/results/by_person#2016AQUI02) |
 | 0 | [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/by_person#2016AQUI02) |
 | 0 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) | [Manila Metropolitan 2016](https://www.worldcubeassociation.org/competitions/ManilaMetropolitan2016/results/by_person#2016CATR01) |
@@ -57,7 +57,7 @@
 | 0 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Caloocan Cube Craze 2024](https://www.worldcubeassociation.org/competitions/CaloocanCubeCraze2024/results/by_person#2017WONG01) |
 | 0 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/by_person#2017WONG01) |
 | 0 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Makati Speedcubing Open 2024](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpen2024/results/by_person#2017WONG01) |
-| 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Manila Sides Standoff 2024](https://www.worldcubeassociation.org/competitions/ManilaSidesStandoff2024/results/by_person#2018ALVA16) |
+| 0 | [Gabriel Gaza](https://www.worldcubeassociation.org/persons/2017GAZA01) | [Cube Ala-Eh III 2018](https://www.worldcubeassociation.org/competitions/CubeAlaEhIII2018/results/by_person#2017GAZA01) |
 | 0 | [Clyde Dencer Tutor](https://www.worldcubeassociation.org/persons/2016TUTO01) | [Tagum Speedcubing Masters 2023](https://www.worldcubeassociation.org/competitions/TagumSpeedCubingMasters2023/results/by_person#2016TUTO01) |
 | 0 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | [Baguio City Open 2023](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2023/results/by_person#2016NAGU02) |
 | 0 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | [Baguio Speedcubing Open 2023](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingOpen2023/results/by_person#2016NAGU02) |
@@ -91,7 +91,7 @@
 | 0 | [Genesis Vertudez](https://www.worldcubeassociation.org/persons/2014VERT01) | [Metro Speedcubing Open II 2017](https://www.worldcubeassociation.org/competitions/MetroSpeedcubingOpenII2017/results/by_person#2014VERT01) |
 | 0 | [Genesis Vertudez](https://www.worldcubeassociation.org/persons/2014VERT01) | [Cavite Speedcubing Open 2017](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpen2017/results/by_person#2014VERT01) |
 | 0 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cebu Summer Open 2023](https://www.worldcubeassociation.org/competitions/CebuSummerOpen2023/results/by_person#2015BORR01) |
-| 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Cube Ala-Eh III 2018](https://www.worldcubeassociation.org/competitions/CubeAlaEhIII2018/results/by_person#2013RIGO01) |
+| 0 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008PANG01) |
 | 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Cube-A-POOLooza 2018](https://www.worldcubeassociation.org/competitions/CubeAPOOLooza2018/results/by_person#2013RIGO01) |
 | 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Fairview Cube Day 2018](https://www.worldcubeassociation.org/competitions/FairviewCubeDay2018/results/by_person#2013RIGO01) |
 | 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [PSC Open 2018](https://www.worldcubeassociation.org/competitions/PSCOpen2018/results/by_person#2013RIGO01) |
@@ -141,7 +141,7 @@
 | 0 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cube Ta Bai sa Cebu 2022](https://www.worldcubeassociation.org/competitions/CubeTaBaisaCebu2022/results/by_person#2015BORR01) |
 | 0 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [WCA Oceanic Championship 2022](https://www.worldcubeassociation.org/competitions/OC2022/results/by_person#2015BORR01) |
 | 0 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cebu New Year Open 2023](https://www.worldcubeassociation.org/competitions/CebuNewYearOpen2023/results/by_person#2015BORR01) |
-| 0 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/by_person#2022PADU02) |
+| 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Valenzuela Sides Challenge 2024](https://www.worldcubeassociation.org/competitions/ValenzuelaSidesChallenge2024/results/by_person#2018ALVA16) |
 | 0 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) | [South Luzon Championship 2025](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2025/results/by_person#2022PRIN08) |
 | 0 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | [Caloocan Cube Craze 2024](https://www.worldcubeassociation.org/competitions/CaloocanCubeCraze2024/results/by_person#2022PRIN09) |
 | 0 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | [Cavite Open VIII 2024](https://www.worldcubeassociation.org/competitions/CaviteOpenVIII2024/results/by_person#2022PRIN09) |
@@ -157,7 +157,7 @@
 | 0 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | [Capiz Cube Craze 2024](https://www.worldcubeassociation.org/competitions/CapizCubeCraze2024/results/by_person#2023WONG12) |
 | 0 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/by_person#2023WONG12) |
 | 0 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026/results/by_person#2023ARRA01) |
-| 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Valenzuela Sides Challenge 2024](https://www.worldcubeassociation.org/competitions/ValenzuelaSidesChallenge2024/results/by_person#2018ALVA16) |
+| 0 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [GAN Tarlac Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/TarlacSpeedcubingOpen2026/results/by_person#2023ARRA01) |
 | 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Manila's Blindsided 2024](https://www.worldcubeassociation.org/competitions/ManilasBlindsided2024/results/by_person#2018ALVA16) |
 | 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/by_person#2018ALVA16) |
 | 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Davao City Open 2026](https://www.worldcubeassociation.org/competitions/DavaoCityOpen2026/results/by_person#2018ALVA16) |
@@ -173,8 +173,8 @@
 | 0 | [Renaud B. Manansala](https://www.worldcubeassociation.org/persons/2022MANA02) | [Marikina City ReMINX 2023](https://www.worldcubeassociation.org/competitions/MarikinaCityReMINX2023/results/by_person#2022MANA02) |
 | 0 | [Gabriel Angelo V. Hilado](https://www.worldcubeassociation.org/persons/2022HILA02) | [Mira Labs in Bacolod 2025](https://www.worldcubeassociation.org/competitions/MiraLabsinBacolod2025/results/by_person#2022HILA02) |
 | 0 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) | [Cavite Speedcubing Open XII 2025](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXII2025/results/by_person#2022MERC04) |
-| 0 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [GAN Tarlac Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/TarlacSpeedcubingOpen2026/results/by_person#2023ARRA01) |
-| 0 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Greenwoods Summer Overtime 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsSummerOvertime2026/results/by_person#2023ABAR02) |
+| 0 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/by_person#2022PADU02) |
+| 0 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [Makati Heroes Speedcubing 2026](https://www.worldcubeassociation.org/competitions/MakatiHeroesSpeedcubing2026/results/by_person#2023ARRA01) |
 | 0 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | [Caloocan Cube Fest 2023](https://www.worldcubeassociation.org/competitions/CaloocanCubeFest2023/results/by_person#2023GONZ18) |
 | 0 | [Gavriel Johann Arcilla](https://www.worldcubeassociation.org/persons/2023ARCI02) | [Luzon Championship 2025](https://www.worldcubeassociation.org/competitions/LuzonChampionship2025/results/by_person#2023ARCI02) |
 | 0 | [Gavriel Johann Arcilla](https://www.worldcubeassociation.org/persons/2023ARCI02) | [Rizal Raise a Silence 2025](https://www.worldcubeassociation.org/competitions/RizalRaiseaSilence2025/results/by_person#2023ARCI02) |
@@ -183,6 +183,7 @@
 | 0 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | [Cool Down Berkeley 2025](https://www.worldcubeassociation.org/competitions/CoolDownBerkeley2025/results/by_person#2023CUAR03) |
 | 0 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Bulacan Speedcubing Open 2024](https://www.worldcubeassociation.org/competitions/BulacanSpeedcubingOpen2024/results/by_person#2023MAGA09) |
 | 0 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Cavite Speedcubing Open XI 2025](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXI2025/results/by_person#2023MAGA09) |
+| 0 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026/results/by_person#2023MAGA09) |
 | 0 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) | [MnM Cube Cup 2024](https://www.worldcubeassociation.org/competitions/MnMCubeCup2024/results/by_person#2024SANT11) |
 | 0 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) | [TahimiKubing in MultiLupa 2024](https://www.worldcubeassociation.org/competitions/TahimiKubinginMultiLupa2024/results/by_person#2024SANT11) |
 | 0 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) | [Pampanga Speedcubing Open 2024](https://www.worldcubeassociation.org/competitions/PampangaSpeedcubingOpen2024/results/by_person#2024SANT11) |
@@ -190,7 +191,6 @@
 | 0 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) | [Lights Out Diliman 2024](https://www.worldcubeassociation.org/competitions/LightsOutDiliman2024/results/by_person#2024SANT11) |
 | 0 | [Ian Guevarra Santos](https://www.worldcubeassociation.org/persons/2024SANT11) | [QC Speedcubing Open 2025](https://www.worldcubeassociation.org/competitions/QCSpeedcubingOpen2025/results/by_person#2024SANT11) |
 | 0 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | [Algorithms in Antipolo III 2025](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIII2025/results/by_person#2024SUBI01) |
-| 0 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [Makati Heroes Speedcubing 2026](https://www.worldcubeassociation.org/competitions/MakatiHeroesSpeedcubing2026/results/by_person#2023ARRA01) |
 | 0 | [Rigil Carolino](https://www.worldcubeassociation.org/persons/2023CARO02) | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/by_person#2023CARO02) |
 | 0 | [John Axel B. Gordo](https://www.worldcubeassociation.org/persons/2023GORD04) | [TahimiKubing in MultiLupa 2024](https://www.worldcubeassociation.org/competitions/TahimiKubinginMultiLupa2024/results/by_person#2023GORD04) |
 | 0 | [John Axel B. Gordo](https://www.worldcubeassociation.org/persons/2023GORD04) | [Sikat ng Taon Blitz 2025](https://www.worldcubeassociation.org/competitions/SikatngTaonBlitz2025/results/by_person#2023GORD04) |
@@ -206,8 +206,8 @@
 | 0 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Rizal Raise a Silence 2025](https://www.worldcubeassociation.org/competitions/RizalRaiseaSilence2025/results/by_person#2023ABAR02) |
 | 0 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Algorithms in Antipolo III 2025](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIII2025/results/by_person#2023ABAR02) |
 | 0 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026/results/by_person#2023ABAR02) |
-| 0 | [Gabriel Gaza](https://www.worldcubeassociation.org/persons/2017GAZA01) | [Cube Ala-Eh III 2018](https://www.worldcubeassociation.org/competitions/CubeAlaEhIII2018/results/by_person#2017GAZA01) |
-| 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Dasmariñas Speedcubing Open 2023](https://www.worldcubeassociation.org/competitions/DasmarinasSpeedcubingOpen2023/results/by_person#2017PALI04) |
+| 0 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Greenwoods Summer Overtime 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsSummerOvertime2026/results/by_person#2023ABAR02) |
+| 0 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | [Antipolo City Cube Open II 2019](https://www.worldcubeassociation.org/competitions/AntipoloCityCubeOpenII2019/results/by_person#2017CARI02) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Baguio Speedcubing Open 2023](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingOpen2023/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Let's Cube Laguna 2023](https://www.worldcubeassociation.org/competitions/LetsCubeLaguna2023/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Visayas Championship 2023](https://www.worldcubeassociation.org/competitions/VisayasChampionship2023/results/by_person#2017PALI04) |
@@ -223,7 +223,7 @@
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Cavite Speedcubing Open X 2024](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenX2024/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Luzon Championship 2025](https://www.worldcubeassociation.org/competitions/LuzonChampionship2025/results/by_person#2017PALI04) |
-| 0 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | [Antipolo City Cube Open II 2019](https://www.worldcubeassociation.org/competitions/AntipoloCityCubeOpenII2019/results/by_person#2017CARI02) |
+| 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Pinoy Big Cubes Open 2025](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2025/results/by_person#2017PALI04) |
 | 0 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | [Philippine Championship 2019](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2019/results/by_person#2017CARI02) |
 | 0 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | [Makati Speedcubing Open 2024](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpen2024/results/by_person#2017CARI02) |
 | 0 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | [MassKara Cubing Festival 2026](https://www.worldcubeassociation.org/competitions/MassKaraCubingFestival2026/results/by_person#2017CARI02) |
@@ -239,8 +239,8 @@
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Luzon Championship 2023](https://www.worldcubeassociation.org/competitions/LuzonChampionship2023/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Laguna Speedcubing Open II 2023](https://www.worldcubeassociation.org/competitions/LagunaSpeedcubingOpenII2023/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [San Mateo Speedcubing Open 2023](https://www.worldcubeassociation.org/competitions/SanMateoSpeedcubingOpen2023/results/by_person#2017PALI04) |
-| 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Pinoy Big Cubes Open 2025](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2025/results/by_person#2017PALI04) |
-| 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Visayas Championship 2023](https://www.worldcubeassociation.org/competitions/VisayasChampionship2023/results/by_person#2017VILL41) |
+| 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Dasmariñas Speedcubing Open 2023](https://www.worldcubeassociation.org/competitions/DasmarinasSpeedcubingOpen2023/results/by_person#2017PALI04) |
+| 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [South Luzon Championship 2025](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2025/results/by_person#2017PALI04) |
 | 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Santa Cruz Speedcubing 2024](https://www.worldcubeassociation.org/competitions/SantaCruzSpeedcubing2024/results/by_person#2017VILL41) |
 | 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Beginner's SampaLuck 2024](https://www.worldcubeassociation.org/competitions/BeginnersSampaLuck2024/results/by_person#2017VILL41) |
 | 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Gen. Trias Open III 2024](https://www.worldcubeassociation.org/competitions/GenTriasSpeedcubingOpenIII2024/results/by_person#2017VILL41) |
@@ -256,7 +256,7 @@
 | 0 | [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) | [San Mateo Speedcubing Open 2023](https://www.worldcubeassociation.org/competitions/SanMateoSpeedcubingOpen2023/results/by_person#2018LITI01) |
 | 0 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) | [Summer Warm Up Mangaldan 2022](https://www.worldcubeassociation.org/competitions/SummerWarmUpMangaldan2022/results/by_person#2018MARI04) |
 | 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [South Luzon Championship 2022](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2022/results/by_person#2018ALVA16) |
-| 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [South Luzon Championship 2025](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2025/results/by_person#2017PALI04) |
+| 0 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Manila Sides Standoff 2024](https://www.worldcubeassociation.org/competitions/ManilaSidesStandoff2024/results/by_person#2018ALVA16) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Makati Speedcubing Open IV 2025](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenIV2025/results/by_person#2017PALI04) |
 | 0 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Laguna Speedcubing Open VII 2025](https://www.worldcubeassociation.org/competitions/LagunaSpeedcubingOpenVII2025/results/by_person#2017PALI04) |
@@ -272,8 +272,7 @@
 | 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [West Visayas Championship 2023](https://www.worldcubeassociation.org/competitions/WestVisayasChampionship2023/results/by_person#2017VILL41) |
 | 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [WCC Speedcubing Open 2023](https://www.worldcubeassociation.org/competitions/WCCSpeedcubingOpen2023/results/by_person#2017VILL41) |
 | 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Valenzuela Cubing Open 2023](https://www.worldcubeassociation.org/competitions/ValenzuelaCubingOpen2023/results/by_person#2017VILL41) |
-| 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014/results/by_person#2008LIMS01) |
-| 0 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008PANG01) |
+| 0 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Visayas Championship 2023](https://www.worldcubeassociation.org/competitions/VisayasChampionship2023/results/by_person#2017VILL41) |
 | 0 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Philippines Open 2009](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2009/results/by_person#2008PANG01) |
 | 0 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Pinoy Big Cubes Open 2009](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2009/results/by_person#2008PANG01) |
 | 0 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) | [Cubetcha 2012](https://www.worldcubeassociation.org/competitions/Cubetcha2012/results/by_person#2008REMO01) |
@@ -289,6 +288,8 @@
 | 0 | [Kevin Zerzes Sapo](https://www.worldcubeassociation.org/persons/2008SAPO01) | [Philippine Open 2011](https://www.worldcubeassociation.org/competitions/PhilippineOpen2011/results/by_person#2008SAPO01) |
 | 0 | [Brian Nicole Uy](https://www.worldcubeassociation.org/persons/2008UYBR01) | [Cebu Open 2008](https://www.worldcubeassociation.org/competitions/CebuOpen2008/results/by_person#2008UYBR01) |
 | 0 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [Philippines Open 2008](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2008/results/by_person#2008VIRT01) |
+| 0 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | [Negros Speedcubing Open 2016](https://www.worldcubeassociation.org/competitions/NegrosSpeedcubingOpen2016/results/by_person#2009ALFA01) |
+| 0 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) | [Cebu Open 2008](https://www.worldcubeassociation.org/competitions/CebuOpen2008/results/by_person#2007PAPA01) |
 | 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [360 DWO 2015](https://www.worldcubeassociation.org/competitions/360DegreesWellnessOpen2015/results/by_person#2008LIMS01) |
 | 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [RCPO 2015](https://www.worldcubeassociation.org/competitions/PhilippineOpen2015/results/by_person#2008LIMS01) |
 | 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [Singapore Open 2016](https://www.worldcubeassociation.org/competitions/SingaporeOpen2016/results/by_person#2008LIMS01) |
@@ -305,8 +306,6 @@
 | 0 | [Allan Ortega](https://www.worldcubeassociation.org/persons/2008ORTE02) | [Quezon Megaminx Open 2009](https://www.worldcubeassociation.org/competitions/QuezonMegaminxOpen2009/results/by_person#2008ORTE02) |
 | 0 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009/results/by_person#2008PANG01) |
 | 0 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009/results/by_person#2008PANG01) |
-| 0 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009/results/by_person#2008VIRT01) |
-| 0 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | [Negros Speedcubing Open 2016](https://www.worldcubeassociation.org/competitions/NegrosSpeedcubingOpen2016/results/by_person#2009ALFA01) |
 | 0 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | [Maxx Open 2017](https://www.worldcubeassociation.org/competitions/MaxxOpen2017/results/by_person#2009ALFA01) |
 | 0 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | [Bacolod Speedcubing Open 2017](https://www.worldcubeassociation.org/competitions/BacolodSpeedcubingChallenge2017/results/by_person#2009ALFA01) |
 | 0 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | [Visayas Championship 2017](https://www.worldcubeassociation.org/competitions/VisayasChampionship2017/results/by_person#2009ALFA01) |
@@ -322,6 +321,8 @@
 | 0 | [Franz Jedo Penullar Brillo](https://www.worldcubeassociation.org/persons/2009BRIL01) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009/results/by_person#2009BRIL01) |
 | 0 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009/results/by_person#2009CAYE01) |
 | 0 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2009CAYE01) |
+| 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [DFW Quiet Qualifier 2024](https://www.worldcubeassociation.org/competitions/DFWQuietQualifier2024/results/by_person#2010VILL03) |
+| 0 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009/results/by_person#2008VIRT01) |
 | 0 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [World Championship 2009](https://www.worldcubeassociation.org/competitions/WC2009/results/by_person#2008VIRT01) |
 | 0 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [Cyber Open 2011](https://www.worldcubeassociation.org/competitions/CyberOpen2011/results/by_person#2008VIRT01) |
 | 0 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [Philippine Open 2011](https://www.worldcubeassociation.org/competitions/PhilippineOpen2011/results/by_person#2008VIRT01) |
@@ -338,8 +339,6 @@
 | 0 | [Michael Angelo Zafra](https://www.worldcubeassociation.org/persons/2008ZAFR01) | [Best Open 2017](https://www.worldcubeassociation.org/competitions/BestOpen2017/results/by_person#2008ZAFR01) |
 | 0 | [Michael Angelo Zafra](https://www.worldcubeassociation.org/persons/2008ZAFR01) | [Metro Speedcubing Open II 2017](https://www.worldcubeassociation.org/competitions/MetroSpeedcubingOpenII2017/results/by_person#2008ZAFR01) |
 | 0 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | [Speedcubing Year End 2016](https://www.worldcubeassociation.org/competitions/SpeedcubingYearEnd2016/results/by_person#2009ALFA01) |
-| 0 | [Jan Jerome Bautista](https://www.worldcubeassociation.org/persons/2007BAUT01) | [Diliman Open 2008](https://www.worldcubeassociation.org/competitions/DilimanOpen2008/results/by_person#2007BAUT01) |
-| 0 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) | [Cebu Open 2008](https://www.worldcubeassociation.org/competitions/CebuOpen2008/results/by_person#2007PAPA01) |
 | 0 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) | [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009/results/by_person#2007PAPA01) |
 | 0 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2007PAPA01) |
 | 0 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) | [Philippines Open 2007](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2007/results/by_person#2007PAPA01) |
@@ -355,6 +354,8 @@
 | 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009/results/by_person#2008BONO01) |
 | 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009/results/by_person#2008BONO01) |
 | 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008BONO01) |
+| 0 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | [Bulacan Open 2010](https://www.worldcubeassociation.org/competitions/BulacanOpen2010/results/by_person#2008LIMR01) |
+| 0 | [Jan Jerome Bautista](https://www.worldcubeassociation.org/persons/2007BAUT01) | [Diliman Open 2008](https://www.worldcubeassociation.org/competitions/DilimanOpen2008/results/by_person#2007BAUT01) |
 | 0 | [Jan Jerome Bautista](https://www.worldcubeassociation.org/persons/2007BAUT01) | [Philippines Open 2008](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2008/results/by_person#2007BAUT01) |
 | 0 | [Jan Jerome Bautista](https://www.worldcubeassociation.org/persons/2007BAUT01) | [Philippines Open 2007](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2007/results/by_person#2007BAUT01) |
 | 0 | [Lonald Belviz](https://www.worldcubeassociation.org/persons/2007BELV01) | [Canadian Open 2007](https://www.worldcubeassociation.org/competitions/CanadianOpen2007/results/by_person#2007BELV01) |
@@ -371,8 +372,6 @@
 | 0 | [Jeremy Nable](https://www.worldcubeassociation.org/persons/2007NABL01) | [Philippines Open 2008](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2008/results/by_person#2007NABL01) |
 | 0 | [Jeremy Nable](https://www.worldcubeassociation.org/persons/2007NABL01) | [Philippines Open 2007](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2007/results/by_person#2007NABL01) |
 | 0 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) | [Diliman Open 2008](https://www.worldcubeassociation.org/competitions/DilimanOpen2008/results/by_person#2007PAPA01) |
-| 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Hong Kong Open 2009](https://www.worldcubeassociation.org/competitions/HongKongOpen2009/results/by_person#2008BONO01) |
-| 0 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | [Bulacan Open 2010](https://www.worldcubeassociation.org/competitions/BulacanOpen2010/results/by_person#2008LIMR01) |
 | 0 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | [Cubing sa Tag-Init 2010](https://www.worldcubeassociation.org/competitions/CubingSaTagInit2010/results/by_person#2008LIMR01) |
 | 0 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | [Philippines Open 2010](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2010/results/by_person#2008LIMR01) |
 | 0 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | [Valenzuela Summer 2011](https://www.worldcubeassociation.org/competitions/ValenzuelaSummer2011/results/by_person#2008LIMR01) |
@@ -388,6 +387,8 @@
 | 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [Marikina City 2 Open 2014](https://www.worldcubeassociation.org/competitions/MarikinaCity2014/results/by_person#2008LIMS01) |
 | 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [360 DWO 2014](https://www.worldcubeassociation.org/competitions/360DegreeWellnessOpen2014/results/by_person#2008LIMS01) |
 | 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [RCPO 2014](https://www.worldcubeassociation.org/competitions/PhilippineOpen2014/results/by_person#2008LIMS01) |
+| 0 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014/results/by_person#2008LIMS01) |
+| 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Hong Kong Open 2009](https://www.worldcubeassociation.org/competitions/HongKongOpen2009/results/by_person#2008BONO01) |
 | 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Philippines Open 2009](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2009/results/by_person#2008BONO01) |
 | 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Quezon Megaminx Open 2009](https://www.worldcubeassociation.org/competitions/QuezonMegaminxOpen2009/results/by_person#2008BONO01) |
 | 0 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Jakarta Open 2010](https://www.worldcubeassociation.org/competitions/JakartaOpen2010/results/by_person#2008BONO01) |
@@ -404,8 +405,6 @@
 | 0 | [Russell Angelo Fernandez](https://www.worldcubeassociation.org/persons/2008FERN03) | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009/results/by_person#2008FERN03) |
 | 0 | [Henry Jade](https://www.worldcubeassociation.org/persons/2008JADE01) | [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009/results/by_person#2008JADE01) |
 | 0 | [Reymar Jusay](https://www.worldcubeassociation.org/persons/2008JUSA02) | [Iligan Open 2008](https://www.worldcubeassociation.org/competitions/IliganOpen2008/results/by_person#2008JUSA02) |
-| 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Metro Speedcubing Open 2016](https://www.worldcubeassociation.org/competitions/MetroSpeedcubingOpen2016/results/by_person#2010VILL03) |
-| 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [DFW Quiet Qualifier 2024](https://www.worldcubeassociation.org/competitions/DFWQuietQualifier2024/results/by_person#2010VILL03) |
 | 0 | [Dexter Estolonio](https://www.worldcubeassociation.org/persons/2011ESTO01) | [Valenzuela Summer 2011](https://www.worldcubeassociation.org/competitions/ValenzuelaSummer2011/results/by_person#2011ESTO01) |
 | 0 | [Dexter Estolonio](https://www.worldcubeassociation.org/persons/2011ESTO01) | [Philippine Open 2011](https://www.worldcubeassociation.org/competitions/PhilippineOpen2011/results/by_person#2011ESTO01) |
 | 0 | [Dexter Estolonio](https://www.worldcubeassociation.org/persons/2011ESTO01) | [RCPO 2015](https://www.worldcubeassociation.org/competitions/PhilippineOpen2015/results/by_person#2011ESTO01) |
@@ -421,6 +420,8 @@
 | 0 | [Cel Adriane Lalo](https://www.worldcubeassociation.org/persons/2012LALO01) | [Singapore Open 2016](https://www.worldcubeassociation.org/competitions/SingaporeOpen2016/results/by_person#2012LALO01) |
 | 0 | [Cel Adriane Lalo](https://www.worldcubeassociation.org/persons/2012LALO01) | [Pahiyas Open 2016](https://www.worldcubeassociation.org/competitions/PahiyasSpeedcubingOpen2016/results/by_person#2012LALO01) |
 | 0 | [Renz Alexander Lumban](https://www.worldcubeassociation.org/persons/2012LUMB01) | [Philippine Championship 2017](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2017/results/by_person#2012LUMB01) |
+| 0 | [Glenn Mark Salgado](https://www.worldcubeassociation.org/persons/2012SALG01) | [PNExpress Open 2014](https://www.worldcubeassociation.org/competitions/PangasinanOpen2014/results/by_person#2012SALG01) |
+| 0 | [Janilo Ocampo](https://www.worldcubeassociation.org/persons/2009OCAM01) | [Pinoy Big Cubes Open 2009](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2009/results/by_person#2009OCAM01) |
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Manila Metropolitan 2016](https://www.worldcubeassociation.org/competitions/ManilaMetropolitan2016/results/by_person#2010VILL03) |
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Philippine Championship 2016](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2016/results/by_person#2010VILL03) |
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Best Open 2017](https://www.worldcubeassociation.org/competitions/BestOpen2017/results/by_person#2010VILL03) |
@@ -437,8 +438,6 @@
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [DFW Cubing Winter 2024](https://www.worldcubeassociation.org/competitions/DFWCubingWinter2024/results/by_person#2010VILL03) |
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Cube in Denton 2024](https://www.worldcubeassociation.org/competitions/CubeWithRetentioninDenton2024/results/by_person#2010VILL03) |
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [DFW Eclipse Cubing 2024](https://www.worldcubeassociation.org/competitions/DFWEclipseCubing2024/results/by_person#2010VILL03) |
-| 0 | [Renz Alexander Lumban](https://www.worldcubeassociation.org/persons/2012LUMB01) | [Cagayan de Oro Open 2017](https://www.worldcubeassociation.org/competitions/CagayandeOroOpen2017/results/by_person#2012LUMB01) |
-| 0 | [Glenn Mark Salgado](https://www.worldcubeassociation.org/persons/2012SALG01) | [PNExpress Open 2014](https://www.worldcubeassociation.org/competitions/PangasinanOpen2014/results/by_person#2012SALG01) |
 | 0 | [Glenn Mark Salgado](https://www.worldcubeassociation.org/persons/2012SALG01) | [Urdaneta CFO 2014](https://www.worldcubeassociation.org/competitions/UrdanetaCityFiesta2014/results/by_person#2012SALG01) |
 | 0 | [Glenn Mark Salgado](https://www.worldcubeassociation.org/persons/2012SALG01) | [Urdaneta City RCT 2015](https://www.worldcubeassociation.org/competitions/UrdanetaCity2015/results/by_person#2012SALG01) |
 | 0 | [Glenn Mark Salgado](https://www.worldcubeassociation.org/persons/2012SALG01) | [Salgado Open 2016](https://www.worldcubeassociation.org/competitions/SalgadoOpen2016/results/by_person#2012SALG01) |
@@ -454,6 +453,8 @@
 | 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Baguio Speedcubing Weekend 2017](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingWeekend2017/results/by_person#2013RIGO01) |
 | 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Metro Speedcubing Open II 2017](https://www.worldcubeassociation.org/competitions/MetroSpeedcubingOpenII2017/results/by_person#2013RIGO01) |
 | 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Pinoy Big Cubes Open 2017](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2017/results/by_person#2013RIGO01) |
+| 0 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Cube Ala-Eh III 2018](https://www.worldcubeassociation.org/competitions/CubeAlaEhIII2018/results/by_person#2013RIGO01) |
+| 0 | [Renz Alexander Lumban](https://www.worldcubeassociation.org/persons/2012LUMB01) | [Cagayan de Oro Open 2017](https://www.worldcubeassociation.org/competitions/CagayandeOroOpen2017/results/by_person#2012LUMB01) |
 | 0 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [CGJV Speedcubing Rush 2016](https://www.worldcubeassociation.org/competitions/CGJVSpeedcubingRush2016/results/by_person#2012QUIB01) |
 | 0 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Philippine Championship 2016](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2016/results/by_person#2012QUIB01) |
 | 0 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Baguio City Open 2016](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2016/results/by_person#2012QUIB01) |
@@ -470,8 +471,6 @@
 | 0 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | [Las Piñas Open 2016](https://www.worldcubeassociation.org/competitions/LasPinasOpen2016/results/by_person#2012REYE04) |
 | 0 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | [Urdaneta City Fiesta Open 2016](https://www.worldcubeassociation.org/competitions/UrdanetaCityFiestaOpen2016/results/by_person#2012REYE04) |
 | 0 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | [Pinoy Big Cubes Open 2017](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2017/results/by_person#2012REYE04) |
-| 0 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Philippines Open 2009](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2009/results/by_person#2009CAYE01) |
-| 0 | [Janilo Ocampo](https://www.worldcubeassociation.org/persons/2009OCAM01) | [Pinoy Big Cubes Open 2009](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2009/results/by_person#2009OCAM01) |
 | 0 | [Janilo Ocampo](https://www.worldcubeassociation.org/persons/2009OCAM01) | [Philippines Open 2010](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2010/results/by_person#2009OCAM01) |
 | 0 | [Leonard Oliveros](https://www.worldcubeassociation.org/persons/2009OLIV04) | [Cubing sa Tag-Init 2010](https://www.worldcubeassociation.org/competitions/CubingSaTagInit2010/results/by_person#2009OLIV04) |
 | 0 | [Jervis Jade Revalde](https://www.worldcubeassociation.org/persons/2009REVA01) | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009/results/by_person#2009REVA01) |
@@ -487,6 +486,8 @@
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Robinsons Galleria Open 2011](https://www.worldcubeassociation.org/competitions/RobinsonsGalleriaOpen2011/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Philippine Open 2011](https://www.worldcubeassociation.org/competitions/PhilippineOpen2011/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Fiesta Open 2012](https://www.worldcubeassociation.org/competitions/FiestaOpen2012/results/by_person#2010APAG01) |
+| 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [BASC 8 2016](https://www.worldcubeassociation.org/competitions/BASC82016/results/by_person#2010APAG01) |
+| 0 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Philippines Open 2009](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2009/results/by_person#2009CAYE01) |
 | 0 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Quezon Megaminx Open 2009](https://www.worldcubeassociation.org/competitions/QuezonMegaminxOpen2009/results/by_person#2009CAYE01) |
 | 0 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Cubing sa Tag-Init 2010](https://www.worldcubeassociation.org/competitions/CubingSaTagInit2010/results/by_person#2009CAYE01) |
 | 0 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Philippines Open 2010](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2010/results/by_person#2009CAYE01) |
@@ -503,8 +504,6 @@
 | 0 | [Gian Sebastian Lucero](https://www.worldcubeassociation.org/persons/2009LUCE01) | [Cebu Open 2011](https://www.worldcubeassociation.org/competitions/CebuOpen2011/results/by_person#2009LUCE01) |
 | 0 | [Janilo Ocampo](https://www.worldcubeassociation.org/persons/2009OCAM01) | [Philippines Open 2009](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2009/results/by_person#2009OCAM01) |
 | 0 | [Janilo Ocampo](https://www.worldcubeassociation.org/persons/2009OCAM01) | [Quezon Megaminx Open 2009](https://www.worldcubeassociation.org/competitions/QuezonMegaminxOpen2009/results/by_person#2009OCAM01) |
-| 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Bayani 2012](https://www.worldcubeassociation.org/competitions/Bayani2012/results/by_person#2010APAG01) |
-| 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [BASC 8 2016](https://www.worldcubeassociation.org/competitions/BASC82016/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Berkeley Spring 2017](https://www.worldcubeassociation.org/competitions/BerkeleySpring2017/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Metro Speedcubing Open II 2017](https://www.worldcubeassociation.org/competitions/MetroSpeedcubingOpenII2017/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Pangasinan Speedcubing Open 2017](https://www.worldcubeassociation.org/competitions/PangasinanSpeedcubingOpen2017/results/by_person#2010APAG01) |
@@ -520,6 +519,8 @@
 | 0 | [John Edison Ubaldo (ᜇ᜔ᜌᜓ︀ᜈ᜔ ᜁᜇᜒᜐᜓ︀ᜈ᜔ ᜂᜊᜎ᜔ᜇᜓ︀)](https://www.worldcubeassociation.org/persons/2010UBAL01) | [Please Be Quiet Philippines 2018](https://www.worldcubeassociation.org/competitions/PleaseBeQuietPhilippines2018/results/by_person#2010UBAL01) |
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [VCS 2015](https://www.worldcubeassociation.org/competitions/ValenzuelaCubingSummit2015/results/by_person#2010VILL03) |
 | 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [US Nationals 2015](https://www.worldcubeassociation.org/competitions/USNationals2015/results/by_person#2010VILL03) |
+| 0 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Metro Speedcubing Open 2016](https://www.worldcubeassociation.org/competitions/MetroSpeedcubingOpen2016/results/by_person#2010VILL03) |
+| 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Bayani 2012](https://www.worldcubeassociation.org/competitions/Bayani2012/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Asian Championship 2012](https://www.worldcubeassociation.org/competitions/AsianChampionship2012/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [San Pablo City Open 2013](https://www.worldcubeassociation.org/competitions/SanPabloCityOpen2013/results/by_person#2010APAG01) |
 | 0 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Marikina City Open 2013](https://www.worldcubeassociation.org/competitions/MarikinaCityOpen2013/results/by_person#2010APAG01) |
@@ -541,36 +542,36 @@
 
 | Records | Person | Results |
 | ---: | :--- | :--- |
-| 2 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026/results/by_person#2023ABAR02) |
 | 2 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Makati Heroes Speedcubing 2025](https://www.worldcubeassociation.org/competitions/MakatiHeroesSpeedcubing2025/results/by_person#2023ABAR02) |
+| 2 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026/results/by_person#2023ABAR02) |
+| 1 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Philippines Open 2010](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2010/results/by_person#2009CAYE01) |
+| 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Sikat ng Taon Blitz 2025](https://www.worldcubeassociation.org/competitions/SikatngTaonBlitz2025/results/by_person#2023ABAR02) |
+| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Baguio City Open 2018](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2018/results/by_person#2012QUIB01) |
+| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Cube-A-POOLooza 2018](https://www.worldcubeassociation.org/competitions/CubeAPOOLooza2018/results/by_person#2012QUIB01) |
+| 1 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | [Ateneo Pi Day Plus 1 2025](https://www.worldcubeassociation.org/competitions/AteneoPiDayPlus12025/results/by_person#2022PRIN09) |
+| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Baguio City Open 2017](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2017/results/by_person#2012QUIB01) |
+| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Baguio Speedcubing Weekend 2017](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingWeekend2017/results/by_person#2012QUIB01) |
+| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Bonifacio Memorial 2018](https://www.worldcubeassociation.org/competitions/BonifacioMemorial2018/results/by_person#2015BORR01) |
+| 1 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) | [South Luzon Championship 2025](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2025/results/by_person#2022PRIN08) |
+| 1 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Berkeley Summer 2014](https://www.worldcubeassociation.org/competitions/BerkeleySummer2014/results/by_person#2010APAG01) |
+| 1 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) | [Philippine Championship 2017](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2017/results/by_person#2012AMPO01) |
+| 1 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) | [PNExpress Open 2014](https://www.worldcubeassociation.org/competitions/PangasinanOpen2014/results/by_person#2012AMPO01) |
+| 1 | [Edgar Elevado Jr.](https://www.worldcubeassociation.org/persons/2016ELEV01) | [Philippine Championship 2017](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2017/results/by_person#2016ELEV01) |
+| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cube Ta Bai sa Cebu 2022](https://www.worldcubeassociation.org/competitions/CubeTaBaisaCebu2022/results/by_person#2015BORR01) |
+| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cebu New Year Open 2023](https://www.worldcubeassociation.org/competitions/CebuNewYearOpen2023/results/by_person#2015BORR01) |
+| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Makati Speedcubing Open IV 2025](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenIV2025/results/by_person#2015BORR01) |
+| 1 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) | [Caloocan Cube Craze 2024](https://www.worldcubeassociation.org/competitions/CaloocanCubeCraze2024/results/by_person#2018ANGE01) |
 | 1 | [Reynaldo Mape Jr.](https://www.worldcubeassociation.org/persons/2008MAPE01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008MAPE01) |
+| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Marikina City Open II 2019](https://www.worldcubeassociation.org/competitions/MarikinaCityOpenII2019/results/by_person#2017VILL41) |
+| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Clocked in Quezon City 2024](https://www.worldcubeassociation.org/competitions/ClockedinQuezonCity2024/results/by_person#2017VILL41) |
+| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Quezon City Open II 2024](https://www.worldcubeassociation.org/competitions/QuezonCityOpenII2024/results/by_person#2017VILL41) |
+| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Santa Cruz Speedcubing 2024](https://www.worldcubeassociation.org/competitions/SantaCruzSpeedcubing2024/results/by_person#2017VILL41) |
+| 1 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Valenzuela Summer 2011](https://www.worldcubeassociation.org/competitions/ValenzuelaSummer2011/results/by_person#2009CAYE01) |
+| 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Greenwoods Summer Overtime 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsSummerOvertime2026/results/by_person#2023ABAR02) |
 | 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Rizal Raise a Silence 2025](https://www.worldcubeassociation.org/competitions/RizalRaiseaSilence2025/results/by_person#2023ABAR02) |
 | 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Please Don't Flip Katipunan 2025](https://www.worldcubeassociation.org/competitions/PleaseDontFlipKatipunan2025/results/by_person#2023ABAR02) |
-| 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [SM Manila Warm-Up 2025](https://www.worldcubeassociation.org/competitions/ManilaSpeedcubingWarmUp2025/results/by_person#2023ABAR02) |
 | 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Luzon Multi-Mega Madness 2025](https://www.worldcubeassociation.org/competitions/LuzonMultiMegaMadness2025/results/by_person#2023ABAR02) |
-| 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Sikat ng Taon Blitz 2025](https://www.worldcubeassociation.org/competitions/SikatngTaonBlitz2025/results/by_person#2023ABAR02) |
-| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Baguio Speedcubing Weekend 2017](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingWeekend2017/results/by_person#2012QUIB01) |
-| 1 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) | [Caloocan Cube Craze 2024](https://www.worldcubeassociation.org/competitions/CaloocanCubeCraze2024/results/by_person#2018ANGE01) |
-| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Baguio City Open 2017](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2017/results/by_person#2012QUIB01) |
-| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Cube-A-POOLooza 2018](https://www.worldcubeassociation.org/competitions/CubeAPOOLooza2018/results/by_person#2012QUIB01) |
-| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Makati Speedcubing Open IV 2025](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenIV2025/results/by_person#2015BORR01) |
-| 1 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | [Ateneo Pi Day Plus 1 2025](https://www.worldcubeassociation.org/competitions/AteneoPiDayPlus12025/results/by_person#2022PRIN09) |
-| 1 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | [Baguio City Open 2018](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2018/results/by_person#2012QUIB01) |
-| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cebu New Year Open 2023](https://www.worldcubeassociation.org/competitions/CebuNewYearOpen2023/results/by_person#2015BORR01) |
-| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cube Ta Bai sa Cebu 2022](https://www.worldcubeassociation.org/competitions/CubeTaBaisaCebu2022/results/by_person#2015BORR01) |
-| 1 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) | [Philippine Championship 2017](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2017/results/by_person#2012AMPO01) |
-| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Santa Cruz Speedcubing 2024](https://www.worldcubeassociation.org/competitions/SantaCruzSpeedcubing2024/results/by_person#2017VILL41) |
-| 1 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Berkeley Summer 2014](https://www.worldcubeassociation.org/competitions/BerkeleySummer2014/results/by_person#2010APAG01) |
-| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Quezon City Open II 2024](https://www.worldcubeassociation.org/competitions/QuezonCityOpenII2024/results/by_person#2017VILL41) |
-| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Clocked in Quezon City 2024](https://www.worldcubeassociation.org/competitions/ClockedinQuezonCity2024/results/by_person#2017VILL41) |
-| 1 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Bonifacio Memorial 2018](https://www.worldcubeassociation.org/competitions/BonifacioMemorial2018/results/by_person#2015BORR01) |
-| 1 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Valenzuela Summer 2011](https://www.worldcubeassociation.org/competitions/ValenzuelaSummer2011/results/by_person#2009CAYE01) |
-| 1 | [Giuliano Cayetano](https://www.worldcubeassociation.org/persons/2009CAYE01) | [Philippines Open 2010](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2010/results/by_person#2009CAYE01) |
-| 1 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) | [South Luzon Championship 2025](https://www.worldcubeassociation.org/competitions/SouthLuzonChampionship2025/results/by_person#2022PRIN08) |
-| 1 | [Edgar Elevado Jr.](https://www.worldcubeassociation.org/persons/2016ELEV01) | [Philippine Championship 2017](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2017/results/by_person#2016ELEV01) |
-| 1 | [Mharr Justhinne Ampong](https://www.worldcubeassociation.org/persons/2012AMPO01) | [PNExpress Open 2014](https://www.worldcubeassociation.org/competitions/PangasinanOpen2014/results/by_person#2012AMPO01) |
-| 1 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [Marikina City Open II 2019](https://www.worldcubeassociation.org/competitions/MarikinaCityOpenII2019/results/by_person#2017VILL41) |
-| 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Greenwoods Summer Overtime 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsSummerOvertime2026/results/by_person#2023ABAR02) |
+| 1 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [SM Manila Warm-Up 2025](https://www.worldcubeassociation.org/competitions/ManilaSpeedcubingWarmUp2025/results/by_person#2023ABAR02) |
 
 ### National
 
@@ -579,25 +580,25 @@
 | 8 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | [Marikina City Open 2013](https://www.worldcubeassociation.org/competitions/MarikinaCityOpen2013/results/by_person#2010APAG01) |
 | 8 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [Cebu Open 2009](https://www.worldcubeassociation.org/competitions/CebuOpen2009/results/by_person#2008VIRT01) |
 | 6 | [James Benedict Cañares](https://www.worldcubeassociation.org/persons/2007CANA01) | [Philippines Open 2007](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2007/results/by_person#2007CANA01) |
-| 5 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [Asian Championship 2012](https://www.worldcubeassociation.org/competitions/AsianChampionship2012/results/by_person#2008LIMS01) |
 | 5 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [Asian Championship 2010](https://www.worldcubeassociation.org/competitions/AsianChampionship2010/results/by_person#2008LIMS01) |
-| 4 | [Stephen Christopher Suba](https://www.worldcubeassociation.org/persons/2014SUBA02) | [Pinoy Big Cubes Open 2016](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2016/results/by_person#2014SUBA02) |
-| 4 | [Kevin Zerzes Sapo](https://www.worldcubeassociation.org/persons/2008SAPO01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008SAPO01) |
-| 4 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026/results/by_person#2017PALI04) |
-| 4 | [Kevin Zerzes Sapo](https://www.worldcubeassociation.org/persons/2008SAPO01) | [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009/results/by_person#2008SAPO01) |
-| 4 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | [Bulacan Open 2010](https://www.worldcubeassociation.org/competitions/BulacanOpen2010/results/by_person#2008LIMR01) |
+| 5 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | [Asian Championship 2012](https://www.worldcubeassociation.org/competitions/AsianChampionship2012/results/by_person#2008LIMS01) |
 | 4 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [Melbourne Cube Day 2011](https://www.worldcubeassociation.org/competitions/MelbourneCubeDay2011/results/by_person#2008VIRT01) |
-| 4 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [US Nationals 2015](https://www.worldcubeassociation.org/competitions/USNationals2015/results/by_person#2010VILL03) |
 | 4 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) | [Cebu Open 2008](https://www.worldcubeassociation.org/competitions/CebuOpen2008/results/by_person#2007PAPA01) |
-| 4 | [Jeremy Nable](https://www.worldcubeassociation.org/persons/2007NABL01) | [Philippines Open 2007](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2007/results/by_person#2007NABL01) |
-| 4 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Singapore Open 2009](https://www.worldcubeassociation.org/competitions/SingaporeOpen2009/results/by_person#2008BONO01) |
-| 4 | [Marvin Llaneta](https://www.worldcubeassociation.org/persons/2009LLAN01) | [Valenzuela Summer 2011](https://www.worldcubeassociation.org/competitions/ValenzuelaSummer2011/results/by_person#2009LLAN01) |
-| 4 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Mindanao Championships 2018](https://www.worldcubeassociation.org/competitions/MindanaoChampionships2018/results/by_person#2010VILL03) |
-| 4 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Parity at Charis 2020](https://www.worldcubeassociation.org/competitions/ParityatCharis2020/results/by_person#2013RIGO01) |
-| 4 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008PANG01) |
+| 4 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026/results/by_person#2017PALI04) |
 | 4 | [Durben Joun Virtucio](https://www.worldcubeassociation.org/persons/2008VIRT01) | [World Championship 2009](https://www.worldcubeassociation.org/competitions/WC2009/results/by_person#2008VIRT01) |
+| 4 | [Kevin Zerzes Sapo](https://www.worldcubeassociation.org/persons/2008SAPO01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008SAPO01) |
+| 4 | [Kevin Zerzes Sapo](https://www.worldcubeassociation.org/persons/2008SAPO01) | [Rizal Open 2009](https://www.worldcubeassociation.org/competitions/RizalOpen2009/results/by_person#2008SAPO01) |
+| 4 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | [Singapore Open 2009](https://www.worldcubeassociation.org/competitions/SingaporeOpen2009/results/by_person#2008BONO01) |
+| 4 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008PANG01) |
+| 4 | [Richmond Mico Rigor](https://www.worldcubeassociation.org/persons/2013RIGO01) | [Parity at Charis 2020](https://www.worldcubeassociation.org/competitions/ParityatCharis2020/results/by_person#2013RIGO01) |
+| 4 | [Stephen Christopher Suba](https://www.worldcubeassociation.org/persons/2014SUBA02) | [Pinoy Big Cubes Open 2016](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2016/results/by_person#2014SUBA02) |
 | 4 | [Reynaldo Mape Jr.](https://www.worldcubeassociation.org/persons/2008MAPE01) | [Bulacan Open 2009](https://www.worldcubeassociation.org/competitions/BulacanOpen2009/results/by_person#2008MAPE01) |
+| 4 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | [Bulacan Open 2010](https://www.worldcubeassociation.org/competitions/BulacanOpen2010/results/by_person#2008LIMR01) |
+| 4 | [Jeremy Nable](https://www.worldcubeassociation.org/persons/2007NABL01) | [Philippines Open 2007](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2007/results/by_person#2007NABL01) |
 | 4 | [Jan Jerome Bautista](https://www.worldcubeassociation.org/persons/2007BAUT01) | [Philippines Open 2008](https://www.worldcubeassociation.org/competitions/PhilippinesOpen2008/results/by_person#2007BAUT01) |
+| 4 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [Mindanao Championships 2018](https://www.worldcubeassociation.org/competitions/MindanaoChampionships2018/results/by_person#2010VILL03) |
+| 4 | [Marvin Llaneta](https://www.worldcubeassociation.org/persons/2009LLAN01) | [Valenzuela Summer 2011](https://www.worldcubeassociation.org/competitions/ValenzuelaSummer2011/results/by_person#2009LLAN01) |
+| 4 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | [US Nationals 2015](https://www.worldcubeassociation.org/competitions/USNationals2015/results/by_person#2010VILL03) |
 
 
 <a href="https://github.com/edogaki/wca_statistics_ph" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

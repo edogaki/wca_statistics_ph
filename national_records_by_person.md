@@ -1,6 +1,6 @@
 ## National records count by person
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | NRs | Person |
 | ---: | :--- |
@@ -70,6 +70,7 @@
 | 3 | [James Matthew Young](https://www.worldcubeassociation.org/persons/2018YOUN09) |
 | 3 | [John Axel B. Gordo](https://www.worldcubeassociation.org/persons/2023GORD04) |
 | 3 | [John Paul Custodio](https://www.worldcubeassociation.org/persons/2008CUST01) |
+| 3 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) |
 | 3 | [Phil Patrick F. Isidro](https://www.worldcubeassociation.org/persons/2016ISID01) |
 | 3 | [Ramble Tandar](https://www.worldcubeassociation.org/persons/2009TAND01) |
 | 3 | [Robert Allen Santayana](https://www.worldcubeassociation.org/persons/2009SANT03) |
@@ -82,7 +83,6 @@
 | 2 | [Jervis Jade Revalde](https://www.worldcubeassociation.org/persons/2009REVA01) |
 | 2 | [John Lexel Alejandrino](https://www.worldcubeassociation.org/persons/2014ALEJ01) |
 | 2 | [John Robert Anguluan](https://www.worldcubeassociation.org/persons/2008ANGU01) |
-| 2 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) |
 | 2 | [Lonald Belviz](https://www.worldcubeassociation.org/persons/2007BELV01) |
 | 2 | [Marlente Baloro Jr.](https://www.worldcubeassociation.org/persons/2015BALO02) |
 | 2 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) |

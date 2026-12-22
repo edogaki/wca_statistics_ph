@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube
@@ -17,15 +17,15 @@
 | 5.84 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 6.72, 5.98, 5.71, 5.83, 5.51 |
 | 6.32 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 6.59, 5.94, 6.30, 10.17, 6.07 |
 | 6.35 | [Dylan Yosef O. Valenzuela](https://www.worldcubeassociation.org/persons/2023VALE37) | 6.63, 6.45, 9.12, 5.70, 5.97 |
-| 6.47 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) | 6.30, 8.85, 6.37, 6.58, 6.46 |
+| 6.46 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 6.34, 6.73, 7.21, 5.48, 6.32 |
 
 ### 2x2x2 Cube
 
 | Ao5 | Person | Times |
 | ---: | :--- | :--- |
+| 1.19 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 1.11, 1.17, 1.29, 1.92, 1.12 |
 | 1.25 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 1.15, 0.98, 2.62, 1.62, 0.98 |
 | 1.32 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 1.29, 2.66, 1.16, 1.15, 1.50 |
-| 1.33 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 1.27, 0.97, 2.52, 1.16, 1.56 |
 | 1.44 | [Khayll Paolo Sandukan](https://www.worldcubeassociation.org/persons/2018SAND07) | 1.58, 1.68, 1.34, 1.40, 1.27 |
 | 1.49 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | 1.32, 1.61, 1.53, 2.42, 1.07 |
 | 1.53 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | 1.57, 1.37, 4.14, 1.41, 1.61 |
@@ -133,8 +133,8 @@
 | 7.92 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | 7.03, 7.31, 9.02, 10.64, 7.42 |
 | 8.77 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) | 11.06, 8.35, 8.48, 8.73, 9.11 |
 | 9.47 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 10.95, 8.84, 11.36, 7.84, 8.62 |
+| 9.56 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 9.62, 11.41, 7.77, 9.35, 9.71 |
 | 10.33 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | 9.85, 9.37, 10.78, 12.06, 10.36 |
-| 10.45 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 9.78, 11.50, 9.78, 12.79, 10.08 |
 | 10.55 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 11.14, 8.81, 14.04, 9.61, 10.90 |
 | 10.63 | [Gavriel Johann Arcilla](https://www.worldcubeassociation.org/persons/2023ARCI02) | 10.28, 10.34, 15.27, 11.02, 10.52 |
 | 10.70 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) | 10.80, 11.01, 13.10, 9.78, 10.28 |
@@ -160,9 +160,9 @@
 | ---: | :--- | :--- |
 | 1.56 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 1.45, 1.51, 1.26, 3.50, 1.73 |
 | 1.82 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) | 8.92, 1.76, 1.83, 1.88, 1.28 |
+| 1.94 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 2.12, 5.65, 1.71, 1.45, 1.99 |
 | 2.01 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 2.06, 1.77, 3.45, 2.05, 1.93 |
 | 2.02 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | 2.15, 1.94, 4.86, 1.98, 1.68 |
-| 2.12 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 2.14, 6.14, 2.28, 1.62, 1.94 |
 | 2.34 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | 3.15, 2.32, 2.22, 1.18, 2.49 |
 | 2.34 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | 1.84, 2.59, 2.95, 2.47, 1.95 |
 | 2.35 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) | 2.36, 4.06, 1.99, 2.32, 2.38 |
@@ -177,11 +177,11 @@
 | 2.71 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | 4.42, 2.40, 2.72, 2.46, 2.96 |
 | 3.23 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) | 4.77, 3.65, 2.80, 3.17, 2.88 |
 | 3.88 | [Dylan Arteims N. Fernandez](https://www.worldcubeassociation.org/persons/2022FERN27) | 3.41, 4.01, DNF, 4.14, 3.50 |
+| 3.99 | [Anne Gwyneth P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL02) | 4.41, 4.93, 3.80, 3.60, 3.76 |
 | 4.10 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | 3.92, 3.96, DNF, 3.36, 4.41 |
 | 4.16 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 4.10, 4.68, 3.69, 4.20, 4.18 |
 | 4.25 | [Renaud B. Manansala](https://www.worldcubeassociation.org/persons/2022MANA02) | 4.73, 3.88, DNF, 4.13, 3.85 |
 | 4.26 | [Keith Liam H. Rasco](https://www.worldcubeassociation.org/persons/2022RASC01) | 3.35, 3.37, 8.80, 4.09, 5.31 |
-| 4.32 | [Anne Gwyneth P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL02) | 3.58, 4.01, 5.16, 6.83, 3.79 |
 | 4.34 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) | 4.10, 3.08, DNF, 4.50, 4.42 |
 
 ### Skewb

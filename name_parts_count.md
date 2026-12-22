@@ -1,15 +1,15 @@
 ## Name parts count
 
 *Note: Local names within parentheses are ignored.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Parts | People | Countries of origin |
 | :--: | ---: | :--- |
 | 1 | 5 |
-| 2 | 1656 |
-| 3 | 2951 |
-| 4 | 2022 |
-| 5 | 200 |
+| 2 | 1661 |
+| 3 | 2971 |
+| 4 | 2048 |
+| 5 | 202 |
 | 6 | 6 |
 
 

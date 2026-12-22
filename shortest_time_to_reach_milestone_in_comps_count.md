@@ -1,6 +1,6 @@
 ## Shortest amount of time to reach a milestone in competitions count
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### 200 Competitions
@@ -45,6 +45,7 @@
 | 1135 | [Elijah Francis Jagonio](https://www.worldcubeassociation.org/persons/2022JAGO02) |
 | 1177 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) |
 | 1311 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) |
+| 1429 | [Angelito Jabez G. Macatulad](https://www.worldcubeassociation.org/persons/2023MACA01) |
 | 1486 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 2030 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) |
 | 2144 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) |
@@ -54,7 +55,6 @@
 | 2368 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) |
 | 2505 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) |
 | 2508 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) |
-| 2508 | [Savion Romeo Matula](https://www.worldcubeassociation.org/persons/2019MATU03) |
 
 ### 25 Competitions
 
@@ -85,16 +85,16 @@
 
 | Days | Person |
 | ---: | :--- |
-| 113 | [Michael Paul Romero](https://www.worldcubeassociation.org/persons/2024ROME27) |
 | 113 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
+| 113 | [Michael Paul Romero](https://www.worldcubeassociation.org/persons/2024ROME27) |
 | 113 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) |
 | 118 | [Rane Yuan A. Dipon](https://www.worldcubeassociation.org/persons/2025DIPO01) |
 | 121 | [Izaak Ridge I. Aguirre](https://www.worldcubeassociation.org/persons/2025AGUI10) |
 | 155 | [Kevin Franco Cual Morales](https://www.worldcubeassociation.org/persons/2026MORA01) |
 | 156 | [Kyle Capiral](https://www.worldcubeassociation.org/persons/2022CAPI02) |
 | 176 | [Steve Godoy](https://www.worldcubeassociation.org/persons/2024GODO08) |
-| 184 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) |
 | 184 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) |
+| 184 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) |
 | 188 | [Jhazmine Lacsamana](https://www.worldcubeassociation.org/persons/2024LACS01) |
 | 190 | [Elyjah Andres](https://www.worldcubeassociation.org/persons/2025ANDR22) |
 | 196 | [Berna Grace Tonido](https://www.worldcubeassociation.org/persons/2025TONI01) |
@@ -112,10 +112,11 @@
 | ---: | :--- |
 | 23 | [Steve Godoy](https://www.worldcubeassociation.org/persons/2024GODO08) |
 | 29 | [Michael Paul Romero](https://www.worldcubeassociation.org/persons/2024ROME27) |
+| 42 | [Clayton Matty T. Buenaventura](https://www.worldcubeassociation.org/persons/2026BUEN04) |
 | 51 | [Rane Yuan A. Dipon](https://www.worldcubeassociation.org/persons/2025DIPO01) |
 | 58 | [Izaak Ridge I. Aguirre](https://www.worldcubeassociation.org/persons/2025AGUI10) |
-| 70 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 70 | [Kevin Franco Cual Morales](https://www.worldcubeassociation.org/persons/2026MORA01) |
+| 70 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) |
 | 71 | [JZ Lyle Dexter Wamar](https://www.worldcubeassociation.org/persons/2023WAMA01) |
 | 71 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) |
 | 72 | [Ethan Z-Jon B. Potpotan](https://www.worldcubeassociation.org/persons/2023POTP01) |
@@ -123,11 +124,10 @@
 | 79 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) |
 | 84 | [Joshua B. Elca](https://www.worldcubeassociation.org/persons/2024ELCA01) |
 | 85 | [Elyjah Andres](https://www.worldcubeassociation.org/persons/2025ANDR22) |
-| 85 | [Elijah Gabriel Ortonio](https://www.worldcubeassociation.org/persons/2023ORTO01) |
 | 85 | [Berna Grace Tonido](https://www.worldcubeassociation.org/persons/2025TONI01) |
+| 85 | [Elijah Gabriel Ortonio](https://www.worldcubeassociation.org/persons/2023ORTO01) |
 | 85 | [Kyle Capiral](https://www.worldcubeassociation.org/persons/2022CAPI02) |
 | 86 | [Azariah Danielle E. Cruz](https://www.worldcubeassociation.org/persons/2024CRUZ33) |
-| 92 | [Xian Forasteros](https://www.worldcubeassociation.org/persons/2023FORA01) |
 | 92 | [Seff Rylee Tilbe](https://www.worldcubeassociation.org/persons/2024TILB01) |
 | 92 | [Liam Capulong](https://www.worldcubeassociation.org/persons/2024CAPU02) |
 

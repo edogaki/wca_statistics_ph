@@ -1,7 +1,7 @@
 ## Winned week count
 
 *Note: In other words it's the number of weeks when the given person got the fastest single in the given event.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube
@@ -136,7 +136,7 @@
 
 | Person | Winned weeks |
 | :--- | ---: |
-| [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 7 |
+| [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 8 |
 | [Paolo Jose Panganiban](https://www.worldcubeassociation.org/persons/2008PANG01) | 2 |
 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 2 |
 | [Ranz Norwin Lim](https://www.worldcubeassociation.org/persons/2008LIMR01) | 1 |

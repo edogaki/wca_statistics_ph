@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube
@@ -32,7 +32,7 @@
 | 1.80 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 2.03, 1.48, 1.57, 1.79, 1.37, 2.10, 2.53, 1.09, 1.91, 1.81, 2.27, 1.64 |
 | 1.84 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 1.53, 1.86, 1.68, 2.27, 3.73, 0.89, 1.51, 1.80, 2.22, 1.93, 2.04, 1.51 |
 | 1.99 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 1.85, 5.82, 1.88, 2.59, 2.39, 2.00, 2.02, 1.20, 2.53, 1.55, 1.81, 1.31 |
-| 2.06 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | 2.80, 2.24, 2.38, 1.56, 1.99, 1.58, 2.04, 1.90, 1.66, 4.24, 2.27, 1.76 |
+| 1.99 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | 1.95, 1.80, 1.83, 1.45, 4.24, 1.71, 2.15, 2.16, 2.30, 2.22, 1.93, 1.89 |
 
 ### 4x4x4 Cube
 
@@ -131,8 +131,8 @@
 | 8.77 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | 8.94, 9.38, 7.71, 6.60, 7.63, 7.34, 10.32, 7.29, 10.40, 8.40, 13.75, 10.31 |
 | 9.28 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) | 9.58, 8.58, 10.76, 7.71, 14.83, 7.59, 9.54, 11.13, 9.36, 7.93, 9.78, 8.39 |
 | 10.33 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 7.78, 11.83, DNF, 11.43, 10.95, 8.84, 11.36, 7.84, 8.62, 11.31, 10.74, 10.37 |
+| 10.60 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 11.50, 9.78, 12.79, 10.08, 11.48, 11.91, 11.17, 9.62, 11.41, 7.77, 9.35, 9.71 |
 | 10.98 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | 9.23, 12.41, 10.59, 9.45, 12.82, 11.83, 12.54, 10.92, 9.85, 9.37, 10.78, 12.06 |
-| 11.04 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 8.86, 10.54, 12.27, 11.92, 10.21, 13.21, 9.78, 11.50, 9.78, 12.79, 10.08, 11.48 |
 | 11.13 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 9.74, 13.48, 11.03, 11.84, 8.81, 9.81, 12.03, 14.01, 12.16, 10.69, 9.55, 11.01 |
 | 11.20 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) | 10.95, 12.80, 11.17, 11.00, 10.60, 12.01, 11.23, 11.54, 9.90, 12.19, 10.04, 11.23 |
 | 11.61 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) | 10.00, 10.32, 12.04, 11.36, 14.88, 10.53, 11.92, 12.79, 10.45, 12.72, 12.50, 11.50 |
@@ -146,9 +146,9 @@
 | 37.32 | [Crysky Ralph R. Sapitula](https://www.worldcubeassociation.org/persons/2024SAPI01) | 35.95, 39.91, 39.57, 33.74, 38.16, 35.59, 39.55, 30.56, 36.48, 35.55, 38.80, 39.79 |
 | 43.85 | [Andrew Thomas Salazar Pacilan](https://www.worldcubeassociation.org/persons/2022PACI02) | 41.95, 53.08, 40.53, 44.19, 42.09, 44.69, 41.04, 42.58, 44.61, 48.75, 46.69, 41.92 |
 | 44.21 | [Enika Aubrey Maninang](https://www.worldcubeassociation.org/persons/2017MANI04) | 55.25, 42.35, 53.81, 45.10, 40.42, 44.53, 45.64, 42.94, 40.36, 43.79, 40.83, 42.65 |
-| 45.00 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 44.85, 47.25, 46.92, 46.39, 43.28, 52.42, 42.75, 41.94, 42.32, 44.89, 45.79, 45.58 |
+| 44.36 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 46.92, 46.39, 43.28, 52.42, 42.75, 41.94, 42.32, 44.89, 45.79, 45.58, 43.72, 40.34 |
+| 44.46 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) | 44.25, 44.01, 40.41, 44.41, 40.59, 53.36, 53.04, 47.85, 36.41, 45.80, 42.64, 41.57 |
 | 46.06 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 40.54, 48.42, 50.64, 44.04, 42.54, 42.97, 54.15, 46.98, 45.95, 48.46, 44.90, 45.69 |
-| 47.68 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) | 55.25, 47.91, 1:08.60, 41.89, 52.09, 44.25, 44.01, 40.41, 44.41, 40.59, 53.36, 53.04 |
 | 47.86 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 47.77, 47.92, 53.36, 49.75, 45.56, 43.04, 54.55, 52.16, 47.30, 44.42, 44.92, 45.47 |
 | 48.37 | [Armax Zander Guevara](https://www.worldcubeassociation.org/persons/2023GUEV06) | 49.12, 49.60, 48.07, 45.59, 51.92, 48.76, 47.26, 51.36, 51.90, 49.46, 42.56, 40.92 |
 
@@ -173,14 +173,14 @@
 | ---: | :--- | :--- |
 | 2.59 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 2.14, 3.27, 2.75, 2.82, 2.46, 2.48, 2.35, 2.57, 2.68, 2.85, 2.70, 2.25 |
 | 3.24 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | 3.24, 3.25, 3.59, 3.42, 3.02, 5.89, 3.70, 3.39, 2.71, 2.94, 2.64, 3.16 |
-| 4.13 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) | 5.52, 4.51, 4.35, 2.71, 4.01, 4.23, 2.83, 4.92, 3.37, 3.86, DNF, 3.72 |
+| 3.98 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) | 3.42, 4.00, 3.33, 2.97, 4.70, 4.09, 3.36, 4.51, DNF, 4.57, 2.82, 4.85 |
 | 4.35 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 4.25, 4.60, 4.35, 4.60, 4.10, 4.68, 3.69, 4.20, 4.18, 5.01, 4.39, 4.13 |
 | 4.44 | [Dylan Arteims N. Fernandez](https://www.worldcubeassociation.org/persons/2022FERN27) | 5.93, 6.76, 3.84, 4.15, 4.83, 3.78, 3.41, 4.01, DNF, 4.14, 3.50, 3.17 |
+| 4.66 | [Anne Gwyneth P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL02) | 6.80, 4.81, 3.89, 9.55, 4.24, 5.89, 4.10, 4.41, 4.93, 3.80, 3.60, 3.76 |
 | 4.87 | [Renaud B. Manansala](https://www.worldcubeassociation.org/persons/2022MANA02) | 4.32, 5.26, 4.39, 3.41, 5.58, 7.38, 5.57, 4.12, 5.56, 3.95, 4.15, 5.76 |
 | 5.01 | [Nicole Santos](https://www.worldcubeassociation.org/persons/2023SANT45) | 5.14, 5.10, 3.75, 6.20, 4.33, DNF, 4.67, 5.39, 5.24, 4.80, 4.54, 4.70 |
 | 5.03 | [Dimetri De La Rea](https://www.worldcubeassociation.org/persons/2023READ04) | 5.28, 5.18, 4.68, 4.18, 5.55, 4.89, 4.98, 4.75, 4.88, DNF, 4.91, 5.21 |
 | 5.04 | [Elijah Francis Jagonio](https://www.worldcubeassociation.org/persons/2022JAGO02) | 6.08, 5.37, 4.78, 5.65, 5.05, 4.05, 6.78, 4.34, 5.04, 4.35, 4.45, 5.31 |
-| 5.16 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) | 5.74, 5.00, 4.41, 8.10, 3.66, 6.22, 4.74, 6.87, 4.55, 5.00, 4.81, 4.22 |
 
 ### Skewb
 

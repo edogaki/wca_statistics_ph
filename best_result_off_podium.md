@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube
@@ -25,6 +25,7 @@
 | :--- | ---: | ---: | :--- | :--: |
 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | 1.01 | **1.72** | [Christchurch Winter 2026](https://www.worldcubeassociation.org/competitions/ChristchurchWinter2026/results/all#e222_f) | 5 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 1.45 | **1.82** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#e222_f) | 9 |
+| [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 1.04 | **1.86** | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026/results/all#e222_f) | 4 |
 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | 1.37 | **1.90** | [GA Cuber Jackets Fall 2025](https://www.worldcubeassociation.org/competitions/GACuberJacketsFall2025/results/all#e222_f) | 6 |
 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 1.41 | **2.00** | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026/results/all#e222_f) | 4 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 1.34 | **2.14** | [Las Piñas Open IV 2026](https://www.worldcubeassociation.org/competitions/LasPinasSpeedcubingOpenIV2026/results/all#e222_c) | 4 |
@@ -32,7 +33,6 @@
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 1.75 | **2.16** | [BGC Newcomer 2025](https://www.worldcubeassociation.org/competitions/BGCNewcomer2025/results/all#e222_f) | 4 |
 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | 1.92 | **2.16** | [Lyttelton Spring 2023](https://www.worldcubeassociation.org/competitions/LytteltonSpring2023/results/all#e222_f) | 4 |
 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | 1.29 | **2.17** | [NZ South Island Champs 2026](https://www.worldcubeassociation.org/competitions/NZSouthIslandChamps2026/results/all#e222_f) | 8 |
-| [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 1.34 | **2.17** | [GAN Odd-yssey Ortigas 2025](https://www.worldcubeassociation.org/competitions/GANOddysseyOrtigas2025/results/all#e222_f) | 4 |
 
 ### 4x4x4 Cube
 
@@ -190,14 +190,14 @@
 | :--- | ---: | ---: | :--- | :--: |
 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 0.98 | **3.67** | [Algorithms in Antipolo III 2025](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIII2025/results/all#eskewb_f) | 4 |
 | [Dylan Arteims N. Fernandez](https://www.worldcubeassociation.org/persons/2022FERN27) | 2.38 | **3.74** | [MnM Cube Cup Malolos 2026](https://www.worldcubeassociation.org/competitions/MnMCubeCup2026/results/all#eskewb_c) | 4 |
+| [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) | 2.94 | **3.79** | [Little Cubes in Bacolod 2026](https://www.worldcubeassociation.org/competitions/LittleCubesinBacolod2026/results/all#eskewb_f) | 4 |
 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) | 2.76 | **3.83** | [Temecula Valley BTS 2026](https://www.worldcubeassociation.org/competitions/TemeculaValleyBackToSchool2026/results/all#eskewb_f) | 5 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 2.54 | **3.85** | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026/results/all#eskewb_c) | 4 |
+| [Cielo Beatriz P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL03) | 3.41 | **3.87** | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026/results/all#eskewb_f) | 4 |
 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 2.56 | **3.95** | [Singapore Championship 2025](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2025/results/all#eskewb_f) | 6 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | 2.91 | **3.95** | [Bago Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BagoSpeedcubingOpen2026/results/all#eskewb_c) | 4 |
 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) | 3.48 | **3.99** | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/all#eskewb_c) | 4 |
 | [Cielo Beatriz P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL03) | 3.22 | **4.06** | [Cavite Side Events Open 2025](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2025/results/all#eskewb_c) | 4 |
-| [Jose Polorhenzo Aquino](https://www.worldcubeassociation.org/persons/2016AQUI02) | 3.46 | **4.07** | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/all#eskewb_c) | 5 |
-| [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 3.71 | **4.07** | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026/results/all#eskewb_c) | 5 |
 
 ### Square-1
 

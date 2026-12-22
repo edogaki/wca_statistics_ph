@@ -1,20 +1,20 @@
 ## Most competitions abroad
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
 | 79 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) |
 | 50 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) |
 | 39 | [Reuel Franz Ramirez Magracia (刘埃尔)](https://www.worldcubeassociation.org/persons/2019RAMI14) |
-| 38 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
+| 39 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
 | 30 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) |
 | 25 | [Rafael Daniella Gabinete](https://www.worldcubeassociation.org/persons/2022GABI01) |
 | 21 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) |
 | 16 | [Nevign Angelique Besas](https://www.worldcubeassociation.org/persons/2018BESA02) |
 | 15 | [Ren Randolph Olarte](https://www.worldcubeassociation.org/persons/2014OLAR03) |
+| 14 | [Mateo Domini Lubuguin](https://www.worldcubeassociation.org/persons/2025LUBU01) |
 | 14 | [Wonder Dygico](https://www.worldcubeassociation.org/persons/2012DYGI01) |
-| 13 | [Mateo Domini Lubuguin](https://www.worldcubeassociation.org/persons/2025LUBU01) |
 | 13 | [Matteo Ortiz](https://www.worldcubeassociation.org/persons/2018ORTI07) |
 | 12 | [Marion Gerard Bulanhagui](https://www.worldcubeassociation.org/persons/2010BULA01) |
 | 12 | [Daryl Aliben](https://www.worldcubeassociation.org/persons/2017ALIB02) |

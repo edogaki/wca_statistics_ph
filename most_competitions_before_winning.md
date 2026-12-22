@@ -1,7 +1,7 @@
 ## Most competitions before winning
 
 *Note: Only those competitions count, which held the given event.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube
@@ -167,7 +167,7 @@
 | 13 | [John Paul Custodio](https://www.worldcubeassociation.org/persons/2008CUST01) | [Cagayan Valley Open 2016](https://www.worldcubeassociation.org/competitions/CagayanValleyOpen2016) |
 | 12 | [Justin Andrew Dee](https://www.worldcubeassociation.org/persons/2015DEEJ02) | [Baguio Speedcubing Weekend 2017](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingWeekend2017) |
 | 11 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) | [Pinoy Big Cubes Open 2024](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2024) |
-| 10 | [Gabriel Angelo V. Hilado](https://www.worldcubeassociation.org/persons/2022HILA02) | [Cebu Cube Preview 2024](https://www.worldcubeassociation.org/competitions/CebuCubePreview2024) |
+| 10 | [Marc Arvinson J. Padilla](https://www.worldcubeassociation.org/persons/2022PADI02) | [Elyu Sides 2024](https://www.worldcubeassociation.org/competitions/ElyuSides2024) |
 
 ### Rubik's Clock
 
@@ -176,13 +176,13 @@
 | 39 | [Javier Ignacio](https://www.worldcubeassociation.org/persons/2019IGNA05) | [GAN Los Baños Open 2026](https://www.worldcubeassociation.org/competitions/LosBanosSpeedcubingOpen2026) |
 | 30 | [Anne Gwyneth P. Villaseran](https://www.worldcubeassociation.org/persons/2024VILL02) | [Cavite Speedcubing Open XIV 2026](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXIV2026) |
 | 20 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | [Gen. Trias Open III 2024](https://www.worldcubeassociation.org/competitions/GenTriasSpeedcubingOpenIII2024) |
-| 18 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | [Cavite Side Events Open 2023](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2023) |
 | 18 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | [West Visayas Cube Masters 2024](https://www.worldcubeassociation.org/competitions/WestVisayasCubeMasters2024) |
+| 18 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | [Cavite Side Events Open 2023](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2023) |
 | 17 | [Nicole Santos](https://www.worldcubeassociation.org/persons/2023SANT45) | [Turn 'N Solve CaMaNaVa 2024](https://www.worldcubeassociation.org/competitions/TurnNSolveCaMaNaVa2024) |
 | 16 | [Kyle Capiral](https://www.worldcubeassociation.org/persons/2022CAPI02) | [Iloilo City of Love Open 2024](https://www.worldcubeassociation.org/competitions/IloiloCityofLoveOpen2024) |
 | 14 | [Chris Padua](https://www.worldcubeassociation.org/persons/2022PADU02) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026) |
+| 14 | [Azariah Danielle E. Cruz](https://www.worldcubeassociation.org/persons/2024CRUZ33) | [Little Cubes in Bacolod 2026](https://www.worldcubeassociation.org/competitions/LittleCubesinBacolod2026) |
 | 12 | [John Edison Ubaldo (ᜇ᜔ᜌᜓ︀ᜈ᜔ ᜁᜇᜒᜐᜓ︀ᜈ᜔ ᜂᜊᜎ᜔ᜇᜓ︀)](https://www.worldcubeassociation.org/persons/2010UBAL01) | [Please Be Quiet Philippines 2018](https://www.worldcubeassociation.org/competitions/PleaseBeQuietPhilippines2018) |
-| 11 | [Zian Principe](https://www.worldcubeassociation.org/persons/2022PRIN08) | [MnM Caloocan Cubing Fest 2024](https://www.worldcubeassociation.org/competitions/MnMCaloocanCubingFest2024) |
 
 ### Skewb
 
@@ -209,8 +209,8 @@
 | 11 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | [Side Fest in Smile City 2023](https://www.worldcubeassociation.org/competitions/SideFestinSmileCity2023) |
 | 11 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Algorithms in Antipolo 2023](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipolo2023) |
 | 10 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026) |
-| 10 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | [Philippine Championship 2019](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2019) |
 | 10 | [Lorenzo Franco Kasilag](https://www.worldcubeassociation.org/persons/2016KASI01) | [CaMaNaVa Open 2018](https://www.worldcubeassociation.org/competitions/CaMaNaVaOpen2018) |
+| 10 | [Lorenzo Layug](https://www.worldcubeassociation.org/persons/2016LAYU01) | [Philippine Championship 2019](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2019) |
 | 7 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | [Kyub sa Hapon Masskara 2024](https://www.worldcubeassociation.org/competitions/KyubsaHaponMasskara2024) |
 | 6 | [John Paul Custodio](https://www.worldcubeassociation.org/persons/2008CUST01) | [Baguio City Open 2015](https://www.worldcubeassociation.org/competitions/BaguioCityOpen2015) |
 

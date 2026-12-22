@@ -1,12 +1,12 @@
 ## Most records delegated
 
 *Note: Counts World Records (WR), Continental Records (CR), and National Records (NR) achieved in competitions where the person was the official delegate.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Records | WR | CR | NR | Delegate |
 | ---: | ---: | ---: | ---: | :--- |
 | 347 | 0 | 1 | 346 | [Lester Santos](https://www.worldcubeassociation.org/persons/2007SANT01) |
-| 323 | 3 | 24 | 296 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
+| 324 | 3 | 24 | 297 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 216 | 0 | 10 | 206 | [John Edison Ubaldo (ᜇ᜔ᜌᜓ︀ᜈ᜔ ᜁᜇᜒᜐᜓ︀ᜈ᜔ ᜂᜊᜎ᜔ᜇᜓ︀)](https://www.worldcubeassociation.org/persons/2010UBAL01) |
 | 166 | 3 | 5 | 158 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) |
 | 134 | 0 | 2 | 132 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) |
@@ -18,11 +18,11 @@
 | 50 | 1 | 1 | 48 | [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) |
 | 48 | 0 | 6 | 42 | [Rodolfo Jepte Lutrania Mabanta](https://www.worldcubeassociation.org/persons/2015MABA01) |
 | 37 | 0 | 2 | 35 | [Perry Nathaniel Gonzales](https://www.worldcubeassociation.org/persons/2017GONZ39) |
+| 37 | 0 | 2 | 35 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
 | 33 | 0 | 2 | 31 | [Edrian Oralde Tepait](https://www.worldcubeassociation.org/persons/2012TEPA01) |
 | 27 | 0 | 2 | 25 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) |
 | 24 | 0 | 0 | 24 | [Xavier De Vera](https://www.worldcubeassociation.org/persons/2018VERA06) |
 | 22 | 0 | 1 | 21 | [James Stephen Sarmiento Cubarol](https://www.worldcubeassociation.org/persons/2016CUBA02) |
-| 22 | 0 | 0 | 22 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
 | 16 | 1 | 0 | 15 | [Glenn Mark Salgado](https://www.worldcubeassociation.org/persons/2012SALG01) |
 | 11 | 0 | 0 | 11 | [Renz Alexander Lumban](https://www.worldcubeassociation.org/persons/2012LUMB01) |
 | 2 | 0 | 0 | 2 | [Zeus Miles Campilla](https://www.worldcubeassociation.org/persons/2014CAMP04) |
