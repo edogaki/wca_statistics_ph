@@ -1,7 +1,7 @@
 ## Smallest difference between a single and an average
 
 *Note: FMC is ignored because values are integers, thus it's likely to get the same single and average.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 
 ### Rubik's Cube
@@ -176,7 +176,7 @@
 | 0.05 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 4.38 | 4.43 | [Turn 'N Solve Marikina 2024](https://www.worldcubeassociation.org/competitions/TurnNSolveMarikina2024/results/by_person#2018ALVA16) |
 | 0.08 | [Kenneth Carlos](https://www.worldcubeassociation.org/persons/2016CARL11) | 3.38 | 3.46 | [Greenwoods BigBlind&Beyond 2026](https://www.worldcubeassociation.org/competitions/GBBB2026/results/by_person#2016CARL11) |
 | 0.09 | [Kirby Jay Caragan](https://www.worldcubeassociation.org/persons/2017CARA04) | 3.90 | 3.99 | [Cebu Speedcubing Year End 2019](https://www.worldcubeassociation.org/competitions/CebuSpeedcubingYearEnd2019/results/by_person#2017CARA04) |
-| 0.11 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | 3.27 | 3.38 | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowToCubeinLaguna2026/results/by_person#2017CARI02) |
+| 0.11 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | 3.27 | 3.38 | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026/results/by_person#2017CARI02) |
 | 0.11 | [Ivan Keith Cariaga](https://www.worldcubeassociation.org/persons/2017CARI02) | 3.97 | 4.08 | [Sikat ng Taon Blitz 2025](https://www.worldcubeassociation.org/competitions/SikatngTaonBlitz2025/results/by_person#2017CARI02) |
 | 0.11 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 4.38 | 4.49 | [GAN Iloilo Summer Open 2026](https://www.worldcubeassociation.org/competitions/GANIloiloSummerOpen2026/results/by_person#2023WONG12) |
 | 0.14 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 3.40 | 3.54 | [Laguna Speedcubing Open IV 2024](https://www.worldcubeassociation.org/competitions/LagunaSpeedcubingOpenIV2024/results/by_person#2023ABAR02) |

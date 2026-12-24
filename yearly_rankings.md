@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -13,7 +13,7 @@
 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | **4.45** | Philippines | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 4.45, 5.59, 7.23, 6.56, 6.53 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **4.48** | Philippines | [GAN Twist & Turn in Pasig 2026](https://www.worldcubeassociation.org/competitions/GANTwistTurninPasig2026) | 6.48, 6.22, 7.54, 6.10, 4.48 |
 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | **4.64** | Philippines | [Makati Speedcubing Open IX 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenIX2026) | 10.09, 6.06, DNF, 7.37, 4.64 |
-| [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) | **4.75** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowToCubeinLaguna2026) | 6.97, 4.75, 6.65, 7.56, 5.91 |
+| [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) | **4.75** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026) | 6.97, 4.75, 6.65, 7.56, 5.91 |
 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) | **5.07** | Philippines | [Hillister Cube Hustle 2026](https://www.worldcubeassociation.org/competitions/HillisterCubeHustle2026) | 8.03, 8.76, 5.07, 7.80, 8.04 |
 | [Dylan Yosef O. Valenzuela](https://www.worldcubeassociation.org/persons/2023VALE37) | **5.10** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 7.67, 5.72, 9.02, 5.10, 7.02 |
 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | **5.28** | Philippines | [Cavite Speedcubing Open XIV 2026](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXIV2026) | 6.28, 7.35, 5.28, 8.75, 7.31 |
@@ -28,7 +28,7 @@
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **5.79** | Philippines | [Algorithms in Antipolo IV 2026](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIV2026) | 5.32, 5.67, 6.14, 5.57, 7.07 |
 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | **5.84** | Philippines | [3x3x3 Cubes Only in Timog 2026](https://www.worldcubeassociation.org/competitions/3x3x3CubesOnlyinTimog2026) | 5.98, 5.71, 5.83, 5.51, 6.71 |
 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | **6.02** | Philippines | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 5.75, 7.64, 6.73, 5.58, 4.57 |
-| [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) | **6.12** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowToCubeinLaguna2026) | 6.83, 10.65, 5.38, 6.04, 5.50 |
+| [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) | **6.12** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026) | 6.83, 10.65, 5.38, 6.04, 5.50 |
 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | **6.58** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 6.72, 6.34, 6.68, 5.61, 10.46 |
 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | **6.60** | Philippines | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026) | 6.69, 6.40, 6.44, 6.68, 7.18 |
 | [Dylan Yosef O. Valenzuela](https://www.worldcubeassociation.org/persons/2023VALE37) | **6.80** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 7.67, 5.72, 9.02, 5.10, 7.02 |
@@ -45,7 +45,7 @@
 | [Ralph Danielle P. Amparo](https://www.worldcubeassociation.org/persons/2017AMPA03) | **0.99** | Philippines | [Cube-bers in Iloilo 2026](https://www.worldcubeassociation.org/competitions/CubebersinIloilo2026) | 0.99, 2.64, 2.03, 2.90, 2.64 |
 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | **1.01** | Philippines | [Christchurch Winter 2026](https://www.worldcubeassociation.org/competitions/ChristchurchWinter2026) | 1.91, 1.32, 2.07, 1.01, 1.92 |
 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | **1.02** | Philippines | [GAN Los Baños Open 2026](https://www.worldcubeassociation.org/competitions/LosBanosSpeedcubingOpen2026) | 3.06, 2.35, 1.98, 2.32, 1.02 |
-| [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | **1.02** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowToCubeinLaguna2026) | 1.02, 2.09, 1.93, 1.48, 1.12 |
+| [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | **1.02** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026) | 1.02, 2.09, 1.93, 1.48, 1.12 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **1.10** | Philippines | [Cube-bers in Iloilo 2026](https://www.worldcubeassociation.org/competitions/CubebersinIloilo2026) | 1.10, DNF, 3.17, 2.75, 2.56 |
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **1.12** | Philippines | [Legazpi Multi Days 2026](https://www.worldcubeassociation.org/competitions/LegazpiMultiDays2026) | 3.62, 3.18, 3.35, 1.12, 2.58 |
 
@@ -332,7 +332,7 @@
 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) | **2.85** | Philippines | [Pasig Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/PasigSpeedcubingOpen2026) | 2.85, 3.21, 2.92, 2.41, 2.79 |
 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | **2.92** | Philippines | [Cavite Side Events Open 2026](https://www.worldcubeassociation.org/competitions/CaviteSideEventsOpen2026) | 2.90, 3.50, 2.27, 2.36, 3.73 |
 | [Bella Shanell Clementir Frial](https://www.worldcubeassociation.org/persons/2023FRIA01) | **2.93** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 3.15, 3.27, 3.57, 2.38, 2.33 |
-| [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) | **2.97** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowToCubeinLaguna2026) | 3.21, 3.50, 2.53, 2.32, 3.18 |
+| [Ian Padua](https://www.worldcubeassociation.org/persons/2022PADU01) | **2.97** | Philippines | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026) | 3.21, 3.50, 2.53, 2.32, 3.18 |
 
 ### Rubik's Clock - Single
 
