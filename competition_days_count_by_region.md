@@ -1,22 +1,22 @@
 ## Competition days count by region
 
-*Updated on 23 December 2026*
+*Updated on 24 December 2026*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19366 |
+| 1.45 | World | 19373 |
 
 ### Continents
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.71 | Europe | 6291 |
-| 1.48 | Oceania | 839 |
-| 1.45 | South America | 2464 |
-| 1.40 | Asia | 3903 |
+| 1.71 | Europe | 6292 |
+| 1.48 | Oceania | 840 |
+| 1.45 | South America | 2465 |
+| 1.40 | Asia | 3907 |
 | 1.31 | Africa | 271 |
 | 1.21 | North America | 5598 |
 
@@ -56,11 +56,11 @@
 | 1.75 | Ukraine | 165 |
 | 1.74 | Czech Republic | 121 |
 | 1.74 | Guatemala | 74 |
-| 1.70 | Poland | 695 |
+| 1.70 | Poland | 696 |
 | 1.67 | Madagascar | 6 |
 | 1.65 | Argentina | 147 |
 | 1.65 | Italy | 308 |
-| 1.64 | Brazil | 771 |
+| 1.64 | Brazil | 772 |
 | 1.64 | Belgium | 118 |
 | 1.62 | Dominican Republic | 32 |
 | 1.61 | Indonesia | 267 |
@@ -68,7 +68,7 @@
 | 1.60 | Iran | 43 |
 | 1.59 | Netherlands | 158 |
 | 1.59 | Bulgaria | 32 |
-| 1.58 | Nepal | 26 |
+| 1.59 | Nepal | 27 |
 | 1.57 | North Macedonia | 7 |
 | 1.57 | San Marino | 7 |
 | 1.56 | New Zealand | 193 |
@@ -76,7 +76,7 @@
 | 1.56 | Andorra | 9 |
 | 1.55 | Denmark | 264 |
 | 1.54 | Greece | 59 |
-| 1.53 | India | 824 |
+| 1.53 | India | 826 |
 | 1.52 | Malaysia | 145 |
 | 1.52 | Bolivia | 195 |
 | 1.52 | South Africa | 126 |
@@ -84,7 +84,7 @@
 | 1.50 | Montenegro | 8 |
 | 1.48 | Sweden | 449 |
 | 1.48 | Peru | 275 |
-| 1.45 | Australia | 643 |
+| 1.45 | Australia | 644 |
 | 1.42 | Vietnam | 85 |
 | 1.41 | Costa Rica | 37 |
 | 1.40 | Israel | 89 |
@@ -100,8 +100,8 @@
 | 1.33 | Belize | 3 |
 | 1.33 | Ghana | 3 |
 | 1.33 | Tajikistan | 3 |
-| 1.30 | Bangladesh | 33 |
 | 1.30 | Jordan | 30 |
+| 1.29 | Bangladesh | 34 |
 | 1.27 | El Salvador | 44 |
 | 1.27 | Portugal | 81 |
 | 1.27 | Uruguay | 67 |
