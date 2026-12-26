@@ -1,6 +1,6 @@
 ## DNF rate by event
 
-*Updated on 24 December 2026*
+*Updated on 25 December 2026*
 
 | DNF rate | Event | DNFs | Attempts |
 | ---: | :--- | ---: | ---: |
@@ -23,7 +23,7 @@
 | 2.31 % | Pyraminx | 1359 | 58721 |
 | 2.21 % | 2x2x2 Cube | 2116 | 95806 |
 | 2.11 % | Skewb | 801 | 37924 |
-| 1.83 % | Rubik's Cube | 3666 | 200795 |
+| 1.83 % | Rubik's Cube | 3666 | 200805 |
 | 1.74 % | 5x5x5 Cube | 479 | 27464 |
 
 

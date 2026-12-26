@@ -1,22 +1,22 @@
 ## Best medal collection from abroad by country
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 24 December 2026*
+*Updated on 25 December 2026*
 
 | Country | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |
-| United States | **1707** | 1345 | 1149 | 4201 |
+| United States | **1708** | 1345 | 1151 | 4204 |
 | Hungary | **1607** | 1382 | 1177 | 4166 |
 | Russia | **1554** | 831 | 595 | 2980 |
 | Germany | **1538** | 1455 | 1414 | 4407 |
-| China | **1307** | 1228 | 1073 | 3608 |
+| China | **1312** | 1228 | 1073 | 3613 |
 | France | **1201** | 1071 | 922 | 3194 |
 | Netherlands | **1097** | 903 | 791 | 2791 |
 | Poland | **996** | 672 | 542 | 2210 |
 | Hong Kong, China | **601** | 563 | 468 | 1632 |
 | Canada | **596** | 589 | 628 | 1813 |
 | Switzerland | **568** | 581 | 462 | 1611 |
-| United Kingdom | **530** | 577 | 541 | 1648 |
+| United Kingdom | **531** | 578 | 541 | 1650 |
 | Malaysia | **530** | 573 | 543 | 1646 |
 | India | **528** | 528 | 499 | 1555 |
 | Italy | **511** | 511 | 519 | 1541 |
