@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -134,7 +134,7 @@
 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) | **1:30.51** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:34.90, 1:51.56, 1:30.51 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **1:31.26** | Philippines | [Las Piñas Open IV 2026](https://www.worldcubeassociation.org/competitions/LasPinasSpeedcubingOpenIV2026) | 1:42.10, 1:52.11, 1:31.26 |
 | [Jaden Lim](https://www.worldcubeassociation.org/persons/2017LIMJ02) | **1:31.72** | Philippines | [GAN Philippine Championship 2026](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2026) | 1:31.72, 1:41.77, 1:38.06 |
-| [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **1:37.84** | Philippines | [Pinoy Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2026) | 1:43.97, 1:49.48, 1:37.84 |
+| [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **1:36.88** | Philippines | [Gapan Christmas Open 2026](https://www.worldcubeassociation.org/competitions/GapanChristmasOpen2026) | 1:52.31, 1:50.34, 1:36.88 |
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **1:39.51** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 1:48.15, 1:48.38, 1:39.51 |
 | [Jhon Leinard M. Agcaoili](https://www.worldcubeassociation.org/persons/2023AGCA01) | **1:40.35** | Philippines | [Makati Big Cubes Open 2026](https://www.worldcubeassociation.org/competitions/MakatiBigCubesOpen2026) | 1:46.56, 1:59.25, 1:40.35 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | **1:42.70** | Philippines | [GAN Manila Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/GANManilaSpeedcubingOpen2026) | 1:42.70, 2:16.32, 2:00.46 |

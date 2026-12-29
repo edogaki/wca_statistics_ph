@@ -1,6 +1,6 @@
 ## Best single counting into an average of 5
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Rubik's Cube
@@ -28,10 +28,10 @@
 | 1.11 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026/results/by_person#2023MAGA09) |
 | 1.12 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026/results/by_person#2023CERT01) |
 | 1.12 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026/results/by_person#2023CERT01) |
-| 1.15 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026/results/by_person#2023MAGA09) |
 | 1.15 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | [MassKara Cubing Festival 2026](https://www.worldcubeassociation.org/competitions/MassKaraCubingFestival2026/results/by_person#2023WONG12) |
+| 1.15 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026/results/by_person#2023MAGA09) |
+| 1.16 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Cavite Speedcubing Open XI 2025](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXI2025/results/by_person#2023MAGA09) |
 | 1.16 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026/results/by_person#2017WONG01) |
-| 1.16 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Makati Speedcubing Open IX 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenIX2026/results/by_person#2023MAGA09) |
 
 ### 4x4x4 Cube
 
@@ -121,7 +121,7 @@
 | 2.42 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Algorithms in Antipolo III 2025](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIII2025/results/by_person#2023ABAR02) |
 | 2.44 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Please Don't Flip Katipunan 2025](https://www.worldcubeassociation.org/competitions/PleaseDontFlipKatipunan2025/results/by_person#2023ABAR02) |
 | 2.46 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Pinoy Side Events Open 2026](https://www.worldcubeassociation.org/competitions/PinoySideEventsOpen2026/results/by_person#2023ABAR02) |
-| 2.46 | [Zoei Principe](https://www.worldcubeassociation.org/persons/2022PRIN09) | [Quezon City Cubing Sides 2025](https://www.worldcubeassociation.org/competitions/QuezonCityCubingSides2025/results/by_person#2022PRIN09) |
+| 2.46 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | [Please Don't Flip Katipunan 2025](https://www.worldcubeassociation.org/competitions/PleaseDontFlipKatipunan2025/results/by_person#2023ABAR02) |
 
 ### Skewb
 

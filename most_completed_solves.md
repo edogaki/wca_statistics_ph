@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Competition
@@ -35,7 +35,7 @@
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | **10341** | 10688 |
 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **6605** | 6645 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **6078** | 6245 |
-| [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **5042** | 5142 |
+| [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **5075** | 5175 |
 | [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **4688** | 4757 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **4501** | 4633 |
 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | **3785** | 3850 |
@@ -57,8 +57,8 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Philippines | **545032** | 565657 |
-| United States | **12528** | 12980 |
+| Philippines | **546166** | 566828 |
+| United States | **12544** | 12996 |
 | New Zealand | **3414** | 3566 |
 | Singapore | **2755** | 2874 |
 | United Arab Emirates | **2171** | 2240 |
@@ -82,8 +82,8 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Asia | **554427** | 575422 |
-| North America | **14565** | 15099 |
+| Asia | **555561** | 576593 |
+| North America | **14581** | 15115 |
 | Oceania | **5435** | 5642 |
 | Europe | **1771** | 1835 |
 | Multiple Continents | **54** | 71 |
@@ -94,7 +94,7 @@
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
 | 2024 | **100792** | 104445 |
-| 2026 | **83953** | 86823 |
+| 2026 | **85103** | 88010 |
 | 2025 | **83114** | 86133 |
 | 2023 | **64893** | 67009 |
 | 2017 | **47116** | 49016 |
@@ -118,18 +118,18 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **195695** | 199335 |
-| 2x2x2 Cube | **93133** | 95241 |
+| 3x3x3 Cube | **196429** | 200080 |
+| 2x2x2 Cube | **93342** | 95456 |
 | Pyraminx | **56876** | 58226 |
 | 3x3x3 One-Handed | **56390** | 58082 |
-| 4x4x4 Cube | **50901** | 52310 |
+| 4x4x4 Cube | **50906** | 52315 |
 | Skewb | **36835** | 37633 |
-| 5x5x5 Cube | **26804** | 27282 |
-| Clock | **17869** | 20424 |
-| Megaminx | **15273** | 15674 |
+| 5x5x5 Cube | **26862** | 27344 |
+| Clock | **17951** | 20521 |
+| Megaminx | **15314** | 15715 |
 | Square-1 | **9425** | 9733 |
-| 6x6x6 Cube | **5243** | 5368 |
-| 7x7x7 Cube | **5186** | 5330 |
+| 6x6x6 Cube | **5261** | 5387 |
+| 7x7x7 Cube | **5189** | 5333 |
 | 3x3x3 Blindfolded | **2824** | 7796 |
 | 3x3x3 Fewest Moves | **1314** | 1820 |
 | 3x3x3 With Feet | **1014** | 1101 |

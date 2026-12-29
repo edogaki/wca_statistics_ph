@@ -1,6 +1,6 @@
 ## Longest time to achieve sub 10 3x3x3 average
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 | Person | Years |
 | :--- | ---: |
@@ -55,9 +55,9 @@
 | [Mark Aeron Santos](https://www.worldcubeassociation.org/persons/2017SANT67) | 5.81 |
 | [Jan Michael U. Quiling](https://www.worldcubeassociation.org/persons/2018UQUI01) | 5.75 |
 | [Aaron Yuzon](https://www.worldcubeassociation.org/persons/2018YUZO01) | 5.71 |
-| [Russel Manlupig](https://www.worldcubeassociation.org/persons/2017MANL04) | 5.69 |
-| [Ricmar Leo P. Salar](https://www.worldcubeassociation.org/persons/2017SALA17) | 5.69 |
 | [Michael Adrian P. Labrador](https://www.worldcubeassociation.org/persons/2017LABR01) | 5.69 |
+| [Ricmar Leo P. Salar](https://www.worldcubeassociation.org/persons/2017SALA17) | 5.69 |
+| [Russel Manlupig](https://www.worldcubeassociation.org/persons/2017MANL04) | 5.69 |
 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 5.69 |
 | [Pete Carlo M. Gracia](https://www.worldcubeassociation.org/persons/2017GRAC03) | 5.69 |
 | [Bea Alexandra Marie Flores](https://www.worldcubeassociation.org/persons/2019FLOR12) | 5.65 |
@@ -73,16 +73,16 @@
 | [Michael Mirasol](https://www.worldcubeassociation.org/persons/2018MIRA06) | 4.99 |
 | [James Michael R. Salise](https://www.worldcubeassociation.org/persons/2019SALI05) | 4.98 |
 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) | 4.85 |
-| [Kirby Jay Caragan](https://www.worldcubeassociation.org/persons/2017CARA04) | 4.73 |
 | [Gian Carlo C. Catambay](https://www.worldcubeassociation.org/persons/2019CATA02) | 4.73 |
+| [Kirby Jay Caragan](https://www.worldcubeassociation.org/persons/2017CARA04) | 4.73 |
 | [Sean Zowie Cuaresma](https://www.worldcubeassociation.org/persons/2018CUAR02) | 4.62 |
 | [Jamila Raine C. Espiritu](https://www.worldcubeassociation.org/persons/2018ESPI05) | 4.58 |
 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | 4.56 |
 | [Xyruss Gatchalian](https://www.worldcubeassociation.org/persons/2019GATC01) | 4.41 |
 | [France Bautista](https://www.worldcubeassociation.org/persons/2018BAUT02) | 4.33 |
 | [John Redney Carpio](https://www.worldcubeassociation.org/persons/2019CARP03) | 4.18 |
-| [Leigh Anne Nijel Guibani](https://www.worldcubeassociation.org/persons/2018GUIB01) | 4.18 |
 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) | 4.18 |
+| [Leigh Anne Nijel Guibani](https://www.worldcubeassociation.org/persons/2018GUIB01) | 4.18 |
 | [Kyle Andrei Pasion Sioco](https://www.worldcubeassociation.org/persons/2018SIOC01) | 4.14 |
 | [Stephen Mathew Buencuchillo](https://www.worldcubeassociation.org/persons/2018BUEN03) | 4.13 |
 | [Kenneth Mathew F. Halago](https://www.worldcubeassociation.org/persons/2018HALA03) | 4.13 |

@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
@@ -55,6 +55,7 @@
 | 15 | [Marc Arvinson J. Padilla](https://www.worldcubeassociation.org/persons/2022PADI02) |
 | 14 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) |
 | 14 | [Leigh Anne Nijel Guibani](https://www.worldcubeassociation.org/persons/2018GUIB01) |
+| 14 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) |
 | 14 | [Savion Romeo Matula](https://www.worldcubeassociation.org/persons/2019MATU03) |
 | 14 | [Inna Perez](https://www.worldcubeassociation.org/persons/2024PERE03) |
 | 14 | [James Benedict Cañares](https://www.worldcubeassociation.org/persons/2007CANA01) |
@@ -72,10 +73,9 @@
 | 12 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) |
 | 12 | [Elijah Francis Jagonio](https://www.worldcubeassociation.org/persons/2022JAGO02) |
 | 12 | [Nicole Jnus Macalalad](https://www.worldcubeassociation.org/persons/2018MACA02) |
-| 12 | [Stephen Mark V. Mariñas](https://www.worldcubeassociation.org/persons/2018MARI04) |
+| 12 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) |
 | 12 | [Jonathan Papa](https://www.worldcubeassociation.org/persons/2007PAPA01) |
 | 11 | [Julian Miguel Bata](https://www.worldcubeassociation.org/persons/2017BATA02) |
-| 11 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) |
 | 11 | [Toby Litiatco](https://www.worldcubeassociation.org/persons/2018LITI01) |
 | 11 | [Bea Alexandra Marie Flores](https://www.worldcubeassociation.org/persons/2019FLOR12) |
 | 11 | [Charl Jovan Borromeo](https://www.worldcubeassociation.org/persons/2012BORR01) |

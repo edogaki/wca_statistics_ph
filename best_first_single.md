@@ -1,7 +1,7 @@
 ## Best first single
 
 *Note: In other words, it's the best first time done when participating for the first time in the given event.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Rubik's Cube
@@ -147,12 +147,12 @@
 | 45.81 | [CJ Garon](https://www.worldcubeassociation.org/persons/2026GARO01) |
 | 53.50 | [Armax Zander Guevara](https://www.worldcubeassociation.org/persons/2023GUEV06) |
 | 57.43 | [Lundrin Achas](https://www.worldcubeassociation.org/persons/2018ACHA01) |
+| 59.40 | [Eldwyn Charles Gonzales](https://www.worldcubeassociation.org/persons/2024GONZ30) |
 | 1:00.50 | [Julian Miguel Bata](https://www.worldcubeassociation.org/persons/2017BATA02) |
 | 1:01.86 | [Christian Anthony B. Cubio](https://www.worldcubeassociation.org/persons/2024CUBI01) |
 | 1:05.14 | [Elijandre Calara Emnil](https://www.worldcubeassociation.org/persons/2026EMNI01) |
 | 1:05.70 | [Caleb Flaviano](https://www.worldcubeassociation.org/persons/2022FLAV01) |
 | 1:06.13 | [Ethan Andrew O. Pineda](https://www.worldcubeassociation.org/persons/2020PINE02) |
-| 1:06.22 | [Sean Zowie Cuaresma](https://www.worldcubeassociation.org/persons/2018CUAR02) |
 
 ### Pyraminx
 

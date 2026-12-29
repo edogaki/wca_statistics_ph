@@ -1,7 +1,7 @@
 ## Most competitions before winning
 
 *Note: Only those competitions count, which held the given event.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Rubik's Cube
@@ -149,8 +149,8 @@
 | 22 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [GAN Iloilo Summer Open 2026](https://www.worldcubeassociation.org/competitions/GANIloiloSummerOpen2026) |
 | 20 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) | [Caloocan Speedcubing Open 2025](https://www.worldcubeassociation.org/competitions/CaloocanSpeedcubingOpen2025) |
 | 18 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | [Marikina City ReMINX 2023](https://www.worldcubeassociation.org/competitions/MarikinaCityReMINX2023) |
-| 15 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) | [Marikina City ReMINX II 2025](https://www.worldcubeassociation.org/competitions/MarikinaCityReMINXII2025) |
 | 15 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Caloocan Cube Fest 2023](https://www.worldcubeassociation.org/competitions/CaloocanCubeFest2023) |
+| 15 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) | [Marikina City ReMINX II 2025](https://www.worldcubeassociation.org/competitions/MarikinaCityReMINXII2025) |
 | 14 | [Francis Yuel B. Merced](https://www.worldcubeassociation.org/persons/2022MERC04) | [Imus Speedcubing Open II 2025](https://www.worldcubeassociation.org/competitions/ImusSpeedcubingOpenII2025) |
 | 13 | [Michael Paul Romero](https://www.worldcubeassociation.org/persons/2024ROME27) | [Algorithms in Antipolo III 2025](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIII2025) |
 

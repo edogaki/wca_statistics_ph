@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -22,12 +22,12 @@
 | 11 | [France Bautista](https://www.worldcubeassociation.org/persons/2018BAUT02) |
 | 10 | [Gabriel Gnilo](https://www.worldcubeassociation.org/persons/2022GNIL01) |
 | 10 | [Rafael Romulo Lopez](https://www.worldcubeassociation.org/persons/2022LOPE10) |
+| 9 | [Lyron Joshua De Castro](https://www.worldcubeassociation.org/persons/2024CAST99) |
 | 9 | [Karl Sebastien Haw](https://www.worldcubeassociation.org/persons/2023HAWK03) |
 | 9 | [Corbin Aquino](https://www.worldcubeassociation.org/persons/2013AQUI02) |
 | 9 | [Armax Zander Guevara](https://www.worldcubeassociation.org/persons/2023GUEV06) |
 | 9 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) |
 | 9 | [Kairos Tingson](https://www.worldcubeassociation.org/persons/2024TING06) |
-| 8 | [Lyron Joshua De Castro](https://www.worldcubeassociation.org/persons/2024CAST99) |
 | 7 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) |
 | 7 | [Ralph Dominic](https://www.worldcubeassociation.org/persons/2025DOMI07) |
 | 7 | [Chloe Jalijali](https://www.worldcubeassociation.org/persons/2018JALI01) |
