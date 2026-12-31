@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Rubik's Cube
@@ -163,7 +163,7 @@
 | 1.94 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | 2.12, 5.65, 1.71, 1.45, 1.99 |
 | 2.01 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 2.06, 1.77, 3.45, 2.05, 1.93 |
 | 2.02 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | 2.15, 1.94, 4.86, 1.98, 1.68 |
-| 2.34 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | 3.15, 2.32, 2.22, 1.18, 2.49 |
+| 2.25 | [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | 1.65, 2.27, 2.17, 3.34, 2.30 |
 | 2.34 | [Isaiah Benedict S. Feria](https://www.worldcubeassociation.org/persons/2022FERI01) | 1.84, 2.59, 2.95, 2.47, 1.95 |
 | 2.35 | [Psyron Eubert Catral](https://www.worldcubeassociation.org/persons/2016CATR01) | 2.36, 4.06, 1.99, 2.32, 2.38 |
 | 2.35 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) | 2.53, 1.98, 3.04, 2.30, 2.23 |

@@ -1,14 +1,14 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Rubik's Cube - Single
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
-| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **4.30** | Philippines | [Zhanjiang Open 2026](https://www.worldcubeassociation.org/competitions/ZhanjiangOpen2026) | 4.30, 7.47, 6.26, 5.35, 4.39 |
+| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | **3.85** | Philippines | [10 Years in Negros 2026](https://www.worldcubeassociation.org/competitions/10YearsinNegros2026) | 5.69, DNF, 6.30, 5.36, 3.85 |
 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | **4.45** | Philippines | [Makati Heroes Speedcubing 2026](https://www.worldcubeassociation.org/competitions/MakatiHeroesSpeedcubing2026) | 4.45, 6.12, 8.61, 7.58, 5.67 |
 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | **4.45** | Philippines | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 4.45, 5.59, 7.23, 6.56, 6.53 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **4.48** | Philippines | [GAN Twist & Turn in Pasig 2026](https://www.worldcubeassociation.org/competitions/GANTwistTurninPasig2026) | 6.48, 6.22, 7.54, 6.10, 4.48 |
@@ -41,7 +41,7 @@
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **0.86** | Philippines | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026) | 1.20, 2.12, 1.64, 1.49, 0.86 |
 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | **0.88** | Philippines | [Makati Speedcubing Open VII 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenVII2026) | 1.07, 2.93, 0.88, 1.72, 1.35 |
 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | **0.89** | Philippines | [GAN Los Baños Open 2026](https://www.worldcubeassociation.org/competitions/LosBanosSpeedcubingOpen2026) | 1.86, 1.68, 2.27, 3.73, 0.89 |
-| [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | **0.98** | Philippines | [MassKara Cubing Festival 2026](https://www.worldcubeassociation.org/competitions/MassKaraCubingFestival2026) | 0.98, 2.62, 1.62, 0.98, 4.66 |
+| [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | **0.95** | Philippines | [10 Years in Negros 2026](https://www.worldcubeassociation.org/competitions/10YearsinNegros2026) | 0.95, 1.52, 1.41, 1.60, 1.48 |
 | [Ralph Danielle P. Amparo](https://www.worldcubeassociation.org/persons/2017AMPA03) | **0.99** | Philippines | [Cube-bers in Iloilo 2026](https://www.worldcubeassociation.org/competitions/CubebersinIloilo2026) | 0.99, 2.64, 2.03, 2.90, 2.64 |
 | [Zee Capangpangan](https://www.worldcubeassociation.org/persons/2018CAPA01) | **1.01** | Philippines | [Christchurch Winter 2026](https://www.worldcubeassociation.org/competitions/ChristchurchWinter2026) | 1.91, 1.32, 2.07, 1.01, 1.92 |
 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | **1.02** | Philippines | [GAN Los Baños Open 2026](https://www.worldcubeassociation.org/competitions/LosBanosSpeedcubingOpen2026) | 3.06, 2.35, 1.98, 2.32, 1.02 |
@@ -54,8 +54,8 @@
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | **1.26** | Philippines | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026) | 0.89, 1.51, 1.51, 1.11, 1.17 |
+| [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | **1.41** | Philippines | [10 Years in Negros 2026](https://www.worldcubeassociation.org/competitions/10YearsinNegros2026) | 1.12, 1.37, 1.60, 1.56, 1.31 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **1.42** | Philippines | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026) | 1.80, 1.29, 2.66, 1.16, 1.15 |
-| [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | **1.49** | Philippines | [GAN Warm Up Iloilo 2026](https://www.worldcubeassociation.org/competitions/WarmUpIloilo2026) | 1.53, 1.30, 1.16, 1.65, 1.89 |
 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | **1.49** | Philippines | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026) | 1.32, 1.61, 1.53, 2.42, 1.07 |
 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | **1.61** | Philippines | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026) | 2.03, 1.48, 1.57, 1.79, 1.37 |
 | [Gabriel Subion](https://www.worldcubeassociation.org/persons/2024SUBI01) | **1.68** | Philippines | [Cavite Speedcubing Open XIV 2026](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXIV2026) | 1.51, 1.95, 3.84, 1.50, 1.58 |

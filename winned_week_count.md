@@ -1,16 +1,16 @@
 ## Winned week count
 
 *Note: In other words it's the number of weeks when the given person got the fastest single in the given event.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Rubik's Cube
 
 | Person | Winned weeks |
 | :--- | ---: |
+| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 3 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 3 |
 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | 2 |
-| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 2 |
 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | 2 |
 | [James Benedict Cañares](https://www.worldcubeassociation.org/persons/2007CANA01) | 1 |
 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | 1 |
@@ -27,6 +27,7 @@
 | [Lorenzo Bonoan](https://www.worldcubeassociation.org/persons/2008BONO01) | 2 |
 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | 2 |
 | [Isagani Esteron](https://www.worldcubeassociation.org/persons/2007ESTE01) | 1 |
+| [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 1 |
 
 ### 4x4x4 Cube
 
@@ -94,8 +95,8 @@
 | :--- | ---: |
 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | 7 |
 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | 4 |
+| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 3 |
 | [Kevin Zerzes Sapo](https://www.worldcubeassociation.org/persons/2008SAPO01) | 2 |
-| [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | 2 |
 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | 2 |
 | [Jeremy Nable](https://www.worldcubeassociation.org/persons/2007NABL01) | 1 |
 | [Simon Lim (林少秋)](https://www.worldcubeassociation.org/persons/2008LIMS01) | 1 |
@@ -130,6 +131,7 @@
 | [Marvin Llaneta](https://www.worldcubeassociation.org/persons/2009LLAN01) | 1 |
 | [Jervis Jade Revalde](https://www.worldcubeassociation.org/persons/2009REVA01) | 1 |
 | [Richard Jay S. Apagar](https://www.worldcubeassociation.org/persons/2010APAG01) | 1 |
+| [Mars Daniel Kudemus](https://www.worldcubeassociation.org/persons/2017KUDE02) | 1 |
 | [Karl Matthew Angeles](https://www.worldcubeassociation.org/persons/2018ANGE01) | 1 |
 
 ### Rubik's Clock

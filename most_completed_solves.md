@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Competition
@@ -36,7 +36,7 @@
 | [Niño Francis S. Reyes](https://www.worldcubeassociation.org/persons/2012REYE04) | **6605** | 6645 |
 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | **6078** | 6245 |
 | [Louie Jay Quibote](https://www.worldcubeassociation.org/persons/2012QUIB01) | **5075** | 5175 |
-| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **4688** | 4757 |
+| [Miguel Gonzaga](https://www.worldcubeassociation.org/persons/2017GONZ21) | **4738** | 4807 |
 | [Dale Palmares](https://www.worldcubeassociation.org/persons/2016STEP05) | **4501** | 4633 |
 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | **3785** | 3850 |
 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | **3729** | 3778 |
@@ -57,8 +57,8 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Philippines | **546166** | 566828 |
-| United States | **12544** | 12996 |
+| Philippines | **548091** | 568790 |
+| United States | **12584** | 13036 |
 | New Zealand | **3414** | 3566 |
 | Singapore | **2755** | 2874 |
 | United Arab Emirates | **2171** | 2240 |
@@ -82,8 +82,8 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Asia | **555561** | 576593 |
-| North America | **14581** | 15115 |
+| Asia | **557486** | 578555 |
+| North America | **14621** | 15155 |
 | Oceania | **5435** | 5642 |
 | Europe | **1771** | 1835 |
 | Multiple Continents | **54** | 71 |
@@ -94,7 +94,7 @@
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
 | 2024 | **100792** | 104445 |
-| 2026 | **85103** | 88010 |
+| 2026 | **87068** | 90012 |
 | 2025 | **83114** | 86133 |
 | 2023 | **64893** | 67009 |
 | 2017 | **47116** | 49016 |
@@ -118,13 +118,13 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **196429** | 200080 |
-| 2x2x2 Cube | **93342** | 95456 |
-| Pyraminx | **56876** | 58226 |
-| 3x3x3 One-Handed | **56390** | 58082 |
-| 4x4x4 Cube | **50906** | 52315 |
+| 3x3x3 Cube | **197495** | 201160 |
+| 2x2x2 Cube | **93765** | 95891 |
+| Pyraminx | **56988** | 58341 |
+| 3x3x3 One-Handed | **56650** | 58347 |
+| 4x4x4 Cube | **51005** | 52417 |
 | Skewb | **36835** | 37633 |
-| 5x5x5 Cube | **26862** | 27344 |
+| 5x5x5 Cube | **26867** | 27349 |
 | Clock | **17951** | 20521 |
 | Megaminx | **15314** | 15715 |
 | Square-1 | **9425** | 9733 |

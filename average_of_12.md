@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Rubik's Cube
@@ -24,7 +24,7 @@
 | Ao12 | Person | Times |
 | ---: | :--- | :--- |
 | 1.37 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | 1.35, 1.10, 1.41, 1.31, 1.46, 1.26, 2.14, 1.38, 1.49, 1.78, 1.16, 0.97 |
-| 1.55 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 1.40, 1.14, 1.62, 1.69, 1.63, 1.49, 1.68, 2.02, 1.64, 1.75, 1.25, 1.36 |
+| 1.45 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | 1.92, 1.57, 0.95, 1.52, 1.41, 1.60, 1.48, 1.12, 1.37, 1.60, 1.56, 1.31 |
 | 1.64 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | 1.50, 1.48, 1.68, 1.96, 2.45, 1.02, 2.09, 1.93, 1.48, 1.12, 1.51, 1.65 |
 | 1.72 | [Khayll Paolo Sandukan](https://www.worldcubeassociation.org/persons/2018SAND07) | 1.64, 1.44, 3.43, 1.82, 1.19, 3.69, 1.58, 1.68, 1.34, 1.40, 1.27, 1.57 |
 | 1.73 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | 1.20, 2.12, 1.64, 1.49, 0.86, 1.65, 1.80, 1.59, 2.19, 1.56, 2.34, 2.05 |
@@ -135,7 +135,7 @@
 | 10.98 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | 9.23, 12.41, 10.59, 9.45, 12.82, 11.83, 12.54, 10.92, 9.85, 9.37, 10.78, 12.06 |
 | 11.13 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) | 9.74, 13.48, 11.03, 11.84, 8.81, 9.81, 12.03, 14.01, 12.16, 10.69, 9.55, 11.01 |
 | 11.20 | [Maverick Sua](https://www.worldcubeassociation.org/persons/2016SUAM01) | 10.95, 12.80, 11.17, 11.00, 10.60, 12.01, 11.23, 11.54, 9.90, 12.19, 10.04, 11.23 |
-| 11.61 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) | 10.00, 10.32, 12.04, 11.36, 14.88, 10.53, 11.92, 12.79, 10.45, 12.72, 12.50, 11.50 |
+| 11.53 | [Kat Gonzalez](https://www.worldcubeassociation.org/persons/2023GONZ15) | 10.45, 12.72, 12.50, 11.50, 11.48, 11.47, 11.69, 10.80, 11.88, 12.24, 10.47, 11.30 |
 
 ### Megaminx
 

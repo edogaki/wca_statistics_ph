@@ -1,6 +1,6 @@
 ## Best single counting into an average of 5
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Rubik's Cube
@@ -13,10 +13,10 @@
 | 4.76 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Visayas Championship 2025](https://www.worldcubeassociation.org/competitions/VisayasChampionship2025/results/by_person#2015BORR01) |
 | 4.82 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Visayas Championship 2025](https://www.worldcubeassociation.org/competitions/VisayasChampionship2025/results/by_person#2015BORR01) |
 | 4.84 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [CentralVisayasChampionship 2025](https://www.worldcubeassociation.org/competitions/CentralVisayasChampionship2025/results/by_person#2015BORR01) |
+| 4.85 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [10 Years in Negros 2026](https://www.worldcubeassociation.org/competitions/10YearsinNegros2026/results/by_person#2015BORR01) |
 | 4.85 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026/results/by_person#2015BORR01) |
 | 4.86 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Little Cubes in Bacolod 2026](https://www.worldcubeassociation.org/competitions/LittleCubesinBacolod2026/results/by_person#2015BORR01) |
 | 4.87 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/by_person#2015BORR01) |
-| 4.89 | [Leo Borromeo](https://www.worldcubeassociation.org/persons/2015BORR01) | [Cube-bers in Iloilo 2026](https://www.worldcubeassociation.org/competitions/CubebersinIloilo2026/results/by_person#2015BORR01) |
 
 ### 2x2x2 Cube
 
@@ -26,10 +26,10 @@
 | 0.98 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | [MassKara Cubing Festival 2026](https://www.worldcubeassociation.org/competitions/MassKaraCubingFestival2026/results/by_person#2023WONG12) |
 | 1.07 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Makati Speedcubing Open VII 2026](https://www.worldcubeassociation.org/competitions/MakatiSpeedcubingOpenVII2026/results/by_person#2023MAGA09) |
 | 1.11 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026/results/by_person#2023MAGA09) |
-| 1.12 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026/results/by_person#2023CERT01) |
 | 1.12 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | [Bacoor OLL-Stars Cup 2026](https://www.worldcubeassociation.org/competitions/BacoorOLLStarsCup2026/results/by_person#2023CERT01) |
-| 1.15 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | [MassKara Cubing Festival 2026](https://www.worldcubeassociation.org/competitions/MassKaraCubingFestival2026/results/by_person#2023WONG12) |
+| 1.12 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | [Learn How to Cube in Laguna 2026](https://www.worldcubeassociation.org/competitions/LearnHowtoCubeinLaguna2026/results/by_person#2023CERT01) |
 | 1.15 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026/results/by_person#2023MAGA09) |
+| 1.15 | [Ace Christian C. Wong](https://www.worldcubeassociation.org/persons/2023WONG12) | [MassKara Cubing Festival 2026](https://www.worldcubeassociation.org/competitions/MassKaraCubingFestival2026/results/by_person#2023WONG12) |
 | 1.16 | [Juan Miguel Y. Magallanes](https://www.worldcubeassociation.org/persons/2023MAGA09) | [Cavite Speedcubing Open XI 2025](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXI2025/results/by_person#2023MAGA09) |
 | 1.16 | [Brenton Angelo Lo Wong](https://www.worldcubeassociation.org/persons/2017WONG01) | [Calamba Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/CalambaSpeedcubingOpen2026/results/by_person#2017WONG01) |
 
@@ -57,8 +57,8 @@
 | 40.50 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026/results/by_person#2017PALI04) |
 | 40.71 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Big n' Blind Caloocan 2024](https://www.worldcubeassociation.org/competitions/BignBlindCaloocan2024/results/by_person#2017PALI04) |
 | 40.80 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Cavite Speedcubing Open XII 2025](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenXII2025/results/by_person#2017PALI04) |
-| 41.53 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Pinoy Big Cubes Open 2025](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2025/results/by_person#2017PALI04) |
 | 41.53 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026/results/by_person#2017PALI04) |
+| 41.53 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Pinoy Big Cubes Open 2025](https://www.worldcubeassociation.org/competitions/PinoyBigCubesOpen2025/results/by_person#2017PALI04) |
 | 41.85 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [BiNxNdo 2025](https://www.worldcubeassociation.org/competitions/BiNxNdo2025/results/by_person#2017PALI04) |
 | 42.09 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026/results/by_person#2017PALI04) |
 | 42.15 | [Inigo Miguel B. Palisoc](https://www.worldcubeassociation.org/persons/2017PALI04) | [Cavite Speedcubing Open X 2024](https://www.worldcubeassociation.org/competitions/CaviteSpeedcubingOpenX2024/results/by_person#2017PALI04) |
@@ -70,8 +70,8 @@
 | 7.00 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [MnM CaMaNaVa Majors 2026](https://www.worldcubeassociation.org/competitions/MnMCaMaNaVaMajors2026/results/by_person#2023ARRA01) |
 | 7.14 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [Makati Heroes Speedcubing 2026](https://www.worldcubeassociation.org/competitions/MakatiHeroesSpeedcubing2026/results/by_person#2023ARRA01) |
 | 7.16 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [GAN Tarlac Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/TarlacSpeedcubingOpen2026/results/by_person#2023ARRA01) |
-| 7.31 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [Baguio Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingOpen2026/results/by_person#2023ARRA01) |
 | 7.31 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | [Berkeley November Weekday 2025](https://www.worldcubeassociation.org/competitions/BerkeleyNovemberWeekday2025/results/by_person#2023CUAR03) |
+| 7.31 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [Baguio Speedcubing Open 2026](https://www.worldcubeassociation.org/competitions/BaguioSpeedcubingOpen2026/results/by_person#2023ARRA01) |
 | 7.32 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [Luzon Championship 2026](https://www.worldcubeassociation.org/competitions/LuzonChampionship2026/results/by_person#2023ARRA01) |
 | 7.34 | [Sean Patrick Villanueva](https://www.worldcubeassociation.org/persons/2017VILL41) | [San Jose del Monte Open II 2024](https://www.worldcubeassociation.org/competitions/SanJosedelMonteOpenII2024/results/by_person#2017VILL41) |
 | 7.39 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | [Ayat-Ti Cubing Elyu Fest 2024](https://www.worldcubeassociation.org/competitions/AyatTiCubingElyuFest2024/results/by_person#2023ARRA01) |
@@ -106,7 +106,7 @@
 | 1.66 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Imus Under Seven 2024](https://www.worldcubeassociation.org/competitions/ImusUnderSeven2024/results/by_person#2018ALVA16) |
 | 1.68 | [James Certeza](https://www.worldcubeassociation.org/persons/2023CERT01) | [Algorithms in Antipolo IV 2026](https://www.worldcubeassociation.org/competitions/AlgorithmsinAntipoloIV2026/results/by_person#2023CERT01) |
 | 1.69 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Mix-up in Lucena 2024](https://www.worldcubeassociation.org/competitions/MixupinLucena2024/results/by_person#2018ALVA16) |
-| 1.71 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/by_person#2018ALVA16) |
+| 1.71 | [Jansen Alvarez](https://www.worldcubeassociation.org/persons/2018ALVA16) | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/by_person#2018ALVA16) |
 
 ### Rubik's Clock
 

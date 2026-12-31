@@ -1,7 +1,7 @@
 ## Best first single
 
 *Note: In other words, it's the best first time done when participating for the first time in the given event.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Rubik's Cube
@@ -115,8 +115,8 @@
 | ---: | :--- |
 | 28 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) |
 | 30 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) |
-| 31 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) |
 | 31 | [Jem Poon](https://www.worldcubeassociation.org/persons/2018POON02) |
+| 31 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) |
 | 32 | [Jacob Miko Tan (陈在元)](https://www.worldcubeassociation.org/persons/2018TANJ05) |
 | 32 | [Joshua David Tan](https://www.worldcubeassociation.org/persons/2020TANJ01) |
 | 33 | [Aragon Martin Gonzales](https://www.worldcubeassociation.org/persons/2023GONZ18) |
