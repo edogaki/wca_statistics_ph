@@ -1,7 +1,7 @@
 ## Most frequent delegate pairs
 
 *Note: Shows the most frequent cases of co-delegation between 2 Delegates*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Names | Competitions Co-Delegated |
 | :--- | ---: |

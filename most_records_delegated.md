@@ -1,7 +1,7 @@
 ## Most records delegated
 
 *Note: Counts World Records (WR), Continental Records (CR), and National Records (NR) achieved in competitions where the person was the official delegate.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Records | WR | CR | NR | Delegate |
 | ---: | ---: | ---: | ---: | :--- |
@@ -18,7 +18,7 @@
 | 50 | 1 | 1 | 48 | [Brian Acuña](https://www.worldcubeassociation.org/persons/2016ACUN04) |
 | 48 | 0 | 6 | 42 | [Rodolfo Jepte Lutrania Mabanta](https://www.worldcubeassociation.org/persons/2015MABA01) |
 | 37 | 0 | 2 | 35 | [Perry Nathaniel Gonzales](https://www.worldcubeassociation.org/persons/2017GONZ39) |
-| 37 | 0 | 2 | 35 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
+| 35 | 0 | 2 | 33 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) |
 | 33 | 0 | 2 | 31 | [Edrian Oralde Tepait](https://www.worldcubeassociation.org/persons/2012TEPA01) |
 | 27 | 0 | 2 | 25 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) |
 | 24 | 0 | 0 | 24 | [Xavier De Vera](https://www.worldcubeassociation.org/persons/2018VERA06) |
